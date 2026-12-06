@@ -1,0 +1,4 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "F280049CPMS") (type "KiCad") (uri "${KIPRJMOD}/LIB_F280049CPMS/KiCad/F280049CPMS.kicad_sym") (options "") (descr ""))
+)

@@ -1,0 +1,9 @@
+Manufacturer=Texas Instruments
+PartNumber=F280049CPMS
+PartCategory=Integrated Circuit
+PackageCategory=Quad Flat Packages
+PinCount=64
+Version=1.1
+Released=2018-03-06 15:32:20
+Downloaded=2026-12-06 07:16:56
+3D=Y
