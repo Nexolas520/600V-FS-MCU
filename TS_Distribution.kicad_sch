@@ -1,0 +1,1500 @@
+(kicad_sch
+	(version 20250114)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "9a12e840-3c51-4a7b-9d1e-88f4c2107b33")
+	(paper "A3")
+	(lib_symbols
+		(symbol "Custom:JFC1032-1100FS"
+				(pin_names (offset 1.016))
+				(exclude_from_sim no)
+				(in_bom yes)
+				(on_board yes)
+				(property "Reference" "F" (at 0 3.81 0) (effects (font (size 1.27 1.27))))
+				(property "Value" "JFC1032-1100FS" (at 0 -3.81 0) (effects (font (size 1.27 1.27))))
+				(property "Footprint" "Custom:Fuse_JDT_JFC1032_10.3x3.2mm" (at 0 0 0) (effects (font (size 1.27 1.27)) hide))
+				(property "Datasheet" "" (at 0 0 0) (effects (font (size 1.27 1.27)) hide))
+				(property "Description" "JDT 600V 1A Fast-Acting SMD Fuse 10.3x3.2mm" (at 0 0 0) (effects (font (size 1.27 1.27)) hide))
+				(symbol "JFC1032-1100FS_0_1"
+					(rectangle (start -3.81 -1.27) (end 3.81 1.27) (stroke (width 0.254) (type default)) (fill (type background)))
+				)
+				(symbol "JFC1032-1100FS_1_1"
+					(pin passive line (at -5.08 0.00 0) (length 1.27) (name "1" (effects (font (size 1.016 1.016)))) (number "1" (effects (font (size 1.016 1.016)))))
+					(pin passive line (at 5.08 0.00 180) (length 1.27) (name "2" (effects (font (size 1.016 1.016)))) (number "2" (effects (font (size 1.016 1.016)))))
+				)
+			)
+		(symbol "Custom:DBT71210"
+				(pin_names (offset 1.016))
+				(exclude_from_sim no)
+				(in_bom yes)
+				(on_board yes)
+				(property "Reference" "K" (at 0 8.89 0) (effects (font (size 1.27 1.27))))
+				(property "Value" "DBT71210" (at 0 -8.89 0) (effects (font (size 1.27 1.27))))
+				(property "Footprint" "Custom:Sensata_DBT71210_HV_Reed_Relay" (at 0 0 0) (effects (font (size 1.27 1.27)) hide))
+				(property "Datasheet" "" (at 0 0 0) (effects (font (size 1.27 1.27)) hide))
+				(property "Description" "Sensata Cynergy3 1000VDC 12V-Coil Form-B NC Reed Relay" (at 0 0 0) (effects (font (size 1.27 1.27)) hide))
+				(symbol "DBT71210_0_1"
+					(rectangle (start -8.89 -6.35) (end 8.89 6.35) (stroke (width 0.254) (type default)) (fill (type background)))
+				)
+				(symbol "DBT71210_1_1"
+					(pin passive line (at -12.70 2.54 0) (length 3.81) (name "COIL+" (effects (font (size 1.016 1.016)))) (number "1" (effects (font (size 1.016 1.016)))))
+					(pin passive line (at -12.70 -2.54 0) (length 3.81) (name "COIL-" (effects (font (size 1.016 1.016)))) (number "2" (effects (font (size 1.016 1.016)))))
+					(pin passive line (at 12.70 2.54 180) (length 3.81) (name "NC_1" (effects (font (size 1.016 1.016)))) (number "3" (effects (font (size 1.016 1.016)))))
+					(pin passive line (at 12.70 -2.54 180) (length 3.81) (name "NC_2" (effects (font (size 1.016 1.016)))) (number "4" (effects (font (size 1.016 1.016)))))
+				)
+			)
+		(symbol "Jumper:Jumper_2_Open"
+				(pin_numbers
+					(hide yes)
+				)
+				(pin_names
+					(offset 0)
+					(hide yes)
+				)
+				(exclude_from_sim no)
+				(in_bom yes)
+				(on_board yes)
+				(in_pos_files yes)
+				(duplicate_pin_numbers_are_jumpers no)
+				(property "Reference" "JP"
+					(at 0 2.794 0)
+					(show_name no)
+					(do_not_autoplace no)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(property "Value" "Jumper_2_Open"
+					(at 0 -2.286 0)
+					(show_name no)
+					(do_not_autoplace no)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(property "Footprint" ""
+					(at 0 0 0)
+					(show_name no)
+					(do_not_autoplace no)
+					(hide yes)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(property "Datasheet" ""
+					(at 0 0 0)
+					(show_name no)
+					(do_not_autoplace no)
+					(hide yes)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(property "Description" "Jumper, 2-pole, open"
+					(at 0 0 0)
+					(show_name no)
+					(do_not_autoplace no)
+					(hide yes)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(property "ki_keywords" "Jumper SPST"
+					(at 0 0 0)
+					(show_name no)
+					(do_not_autoplace no)
+					(hide yes)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(property "ki_fp_filters" "Jumper* TestPoint*2Pads* TestPoint*Bridge*"
+					(at 0 0 0)
+					(show_name no)
+					(do_not_autoplace no)
+					(hide yes)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(symbol "Jumper_2_Open_0_0"
+					(circle
+						(center -2.032 0)
+						(radius 0.508)
+						(stroke
+							(width 0)
+							(type default)
+						)
+						(fill
+							(type none)
+						)
+					)
+					(circle
+						(center 2.032 0)
+						(radius 0.508)
+						(stroke
+							(width 0)
+							(type default)
+						)
+						(fill
+							(type none)
+						)
+					)
+				)
+				(symbol "Jumper_2_Open_0_1"
+					(arc
+						(start -1.524 1.27)
+						(mid 0 1.778)
+						(end 1.524 1.27)
+						(stroke
+							(width 0)
+							(type default)
+						)
+						(fill
+							(type none)
+						)
+					)
+				)
+				(symbol "Jumper_2_Open_1_1"
+					(pin passive line
+						(at -5.08 0 0)
+						(length 2.54)
+						(name "A"
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+						(number "1"
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+					)
+					(pin passive line
+						(at 5.08 0 180)
+						(length 2.54)
+						(name "B"
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+						(number "2"
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+					)
+				)
+				(embedded_fonts no)
+			)
+		(symbol "Device:R"
+				(pin_numbers
+					(hide yes)
+				)
+				(pin_names
+					(offset 0)
+				)
+				(exclude_from_sim no)
+				(in_bom yes)
+				(on_board yes)
+				(in_pos_files yes)
+				(duplicate_pin_numbers_are_jumpers no)
+				(property "Reference" "R"
+					(at 2.032 0 90)
+					(show_name no)
+					(do_not_autoplace no)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(property "Value" "R"
+					(at 0 0 90)
+					(show_name no)
+					(do_not_autoplace no)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(property "Footprint" ""
+					(at -1.778 0 90)
+					(show_name no)
+					(do_not_autoplace no)
+					(hide yes)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(property "Datasheet" ""
+					(at 0 0 0)
+					(show_name no)
+					(do_not_autoplace no)
+					(hide yes)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(property "Description" "Resistor"
+					(at 0 0 0)
+					(show_name no)
+					(do_not_autoplace no)
+					(hide yes)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(property "ki_keywords" "R res resistor"
+					(at 0 0 0)
+					(show_name no)
+					(do_not_autoplace no)
+					(hide yes)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(property "ki_fp_filters" "R_*"
+					(at 0 0 0)
+					(show_name no)
+					(do_not_autoplace no)
+					(hide yes)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(symbol "R_0_1"
+					(rectangle
+						(start -1.016 -2.54)
+						(end 1.016 2.54)
+						(stroke
+							(width 0.254)
+							(type default)
+						)
+						(fill
+							(type none)
+						)
+					)
+				)
+				(symbol "R_1_1"
+					(pin passive line
+						(at 0 3.81 270)
+						(length 1.27)
+						(name ""
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+						(number "1"
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+					)
+					(pin passive line
+						(at 0 -3.81 90)
+						(length 1.27)
+						(name ""
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+						(number "2"
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+					)
+				)
+				(embedded_fonts no)
+			)
+		(symbol "Device:D_Schottky"
+				(pin_numbers
+					(hide yes)
+				)
+				(pin_names
+					(offset 1.016)
+					(hide yes)
+				)
+				(exclude_from_sim no)
+				(in_bom yes)
+				(on_board yes)
+				(in_pos_files yes)
+				(duplicate_pin_numbers_are_jumpers no)
+				(property "Reference" "D"
+					(at 0 2.54 0)
+					(show_name no)
+					(do_not_autoplace no)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(property "Value" "D_Schottky"
+					(at 0 -2.54 0)
+					(show_name no)
+					(do_not_autoplace no)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(property "Footprint" ""
+					(at 0 0 0)
+					(show_name no)
+					(do_not_autoplace no)
+					(hide yes)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(property "Datasheet" ""
+					(at 0 0 0)
+					(show_name no)
+					(do_not_autoplace no)
+					(hide yes)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(property "Description" "Schottky diode"
+					(at 0 0 0)
+					(show_name no)
+					(do_not_autoplace no)
+					(hide yes)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(property "ki_keywords" "diode Schottky"
+					(at 0 0 0)
+					(show_name no)
+					(do_not_autoplace no)
+					(hide yes)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(property "ki_fp_filters" "TO-???* *_Diode_* *SingleDiode* D_*"
+					(at 0 0 0)
+					(show_name no)
+					(do_not_autoplace no)
+					(hide yes)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(symbol "D_Schottky_0_1"
+					(polyline
+						(pts
+							(xy -1.905 0.635) (xy -1.905 1.27) (xy -1.27 1.27) (xy -1.27 -1.27) (xy -0.635 -1.27) (xy -0.635 -0.635)
+						)
+						(stroke
+							(width 0.254)
+							(type default)
+						)
+						(fill
+							(type none)
+						)
+					)
+					(polyline
+						(pts
+							(xy 1.27 1.27) (xy 1.27 -1.27) (xy -1.27 0) (xy 1.27 1.27)
+						)
+						(stroke
+							(width 0.254)
+							(type default)
+						)
+						(fill
+							(type none)
+						)
+					)
+					(polyline
+						(pts
+							(xy 1.27 0) (xy -1.27 0)
+						)
+						(stroke
+							(width 0)
+							(type default)
+						)
+						(fill
+							(type none)
+						)
+					)
+				)
+				(symbol "D_Schottky_1_1"
+					(pin passive line
+						(at -3.81 0 0)
+						(length 2.54)
+						(name "K"
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+						(number "1"
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+					)
+					(pin passive line
+						(at 3.81 0 180)
+						(length 2.54)
+						(name "A"
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+						(number "2"
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+					)
+				)
+				(embedded_fonts no)
+			)
+		(symbol "Connector_Generic:Conn_01x02"
+				(pin_names
+					(offset 1.016)
+					(hide yes)
+				)
+				(exclude_from_sim no)
+				(in_bom yes)
+				(on_board yes)
+				(in_pos_files yes)
+				(duplicate_pin_numbers_are_jumpers no)
+				(property "Reference" "J"
+					(at 0 2.54 0)
+					(show_name no)
+					(do_not_autoplace no)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(property "Value" "Conn_01x02"
+					(at 0 -5.08 0)
+					(show_name no)
+					(do_not_autoplace no)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(property "Footprint" ""
+					(at 0 0 0)
+					(show_name no)
+					(do_not_autoplace no)
+					(hide yes)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(property "Datasheet" ""
+					(at 0 0 0)
+					(show_name no)
+					(do_not_autoplace no)
+					(hide yes)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(property "Description" "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
+					(at 0 0 0)
+					(show_name no)
+					(do_not_autoplace no)
+					(hide yes)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(property "ki_keywords" "connector"
+					(at 0 0 0)
+					(show_name no)
+					(do_not_autoplace no)
+					(hide yes)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(property "ki_fp_filters" "Connector*:*_1x??_*"
+					(at 0 0 0)
+					(show_name no)
+					(do_not_autoplace no)
+					(hide yes)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(symbol "Conn_01x02_1_1"
+					(rectangle
+						(start -1.27 1.27)
+						(end 1.27 -3.81)
+						(stroke
+							(width 0.254)
+							(type default)
+						)
+						(fill
+							(type background)
+						)
+					)
+					(rectangle
+						(start -1.27 0.127)
+						(end 0 -0.127)
+						(stroke
+							(width 0.1524)
+							(type default)
+						)
+						(fill
+							(type none)
+						)
+					)
+					(rectangle
+						(start -1.27 -2.413)
+						(end 0 -2.667)
+						(stroke
+							(width 0.1524)
+							(type default)
+						)
+						(fill
+							(type none)
+						)
+					)
+					(pin passive line
+						(at -5.08 0 0)
+						(length 3.81)
+						(name "Pin_1"
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+						(number "1"
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+					)
+					(pin passive line
+						(at -5.08 -2.54 0)
+						(length 3.81)
+						(name "Pin_2"
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+						(number "2"
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+					)
+				)
+				(embedded_fonts no)
+			)
+	)
+	(text "TRACTION SYSTEM (TS) DISTRIBUTION, FUSED TSMP & FAIL-SAFE DISCHARGE" (exclude_from_sim no) (at 25.40 20.32 0) (effects (font (size 2.5 2.5) (bold yes)) (justify left)) (uuid "a713c719-75af-4480-b447-a7a9a125e7f4")) 
+	(text "Direct DC-Link Taps (+HV_DC / HV_GND) | RefDes 600-series | 600V Creepage & Clearance Enforced" (exclude_from_sim no) (at 25.40 26.67 0) (effects (font (size 1.4 1.4) ) (justify left)) (uuid "1512f5ac-a675-4789-9b0d-dec11d080662")) 
+	(text "1. FUSED + BODY-PROTECTED TRACTIVE SYSTEM MEASURING POINTS (J601)" (exclude_from_sim no) (at 25.40 38.10 0) (effects (font (size 1.8 1.8) (bold yes)) (justify left)) (uuid "e2b49370-7af5-43be-90c1-d02fca35f94d")) 
+	(text "1A/600V Fuses + 15k 25W Ceramic Body-Protection Resistors + DNP Spare Bypass Jumpers" (exclude_from_sim no) (at 25.40 43.18 0) (effects (font (size 1.27 1.27) ) (justify left)) (uuid "60933242-4775-45a1-b18a-9cf88997644b")) 
+	(global_label "+HV_DC" (shape bidirectional) (at 45.72 58.42 180) (fields_autoplaced no) (effects (font (size 1.27 1.27)) (justify right)) (uuid "9d16e6be-176a-4211-8a8b-921b69026b33"))
+	(wire (pts (xy 45.72 58.42) (xy 55.88 58.42)) (stroke (width 0) (type default)) (uuid "f4e88932-e7d7-4bf1-a2bc-41362f04a5cb"))
+	(junction (at 55.88 58.42) (diameter 0) (color 0 0 0 0) (uuid "e88cc8fa-38ab-4fd4-b002-69f9faa6197c"))
+	(symbol
+		(lib_id "Custom:JFC1032-1100FS")
+		(at 71.12 58.42 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced no)
+		(uuid "8942d993-4e6d-4fab-b1af-95dde73809e9")
+		(property "Reference" "F601"
+			(at 66.04 54.61 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "JFC1032-1100FS 1A/600V"
+			(at 60.96 62.23 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Custom:Fuse_JDT_JFC1032_10.3x3.2mm"
+			(at 71.12 58.42 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" ""
+			(at 71.12 58.42 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Description" ""
+			(at 71.12 58.42 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "1"
+			(uuid "6dd3377b-7552-4588-92fb-5ced25a52a79")
+		)
+		(pin "2"
+			(uuid "3d181c80-ce44-4283-8e99-33cf5e9a14fd")
+		)
+		(instances
+			(project "600V-FS-MCU"
+				(path "/ecba41b1-aaea-42ff-974f-d32d31949b5a/9a12e840-3c51-4a7b-9d1e-88f4c2107b33"
+					(reference "F601")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire (pts (xy 55.88 58.42) (xy 66.04 58.42)) (stroke (width 0) (type default)) (uuid "7252a606-bc34-497e-843c-404b1b2e0cc1"))
+	(wire (pts (xy 76.20 58.42) (xy 88.90 58.42)) (stroke (width 0) (type default)) (uuid "c9543eba-9ddd-4263-9fc9-0b2e2284ed5b"))
+	(junction (at 88.90 58.42) (diameter 0) (color 0 0 0 0) (uuid "d94f0314-48f0-49ea-acb5-ab81e84a72c1"))
+	(symbol
+		(lib_id "Jumper:Jumper_2_Open")
+		(at 71.12 76.20 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp yes)
+		(fields_autoplaced no)
+		(uuid "8581d3d3-aa0b-4e83-89b6-52e999af29e3")
+		(property "Reference" "JP601"
+			(at 66.04 72.39 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "SPARE_BYPASS"
+			(at 66.04 80.01 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Jumper:Jumper_Harwin_S1621_P10.9mm"
+			(at 71.12 76.20 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" ""
+			(at 71.12 76.20 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Description" ""
+			(at 71.12 76.20 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "1"
+			(uuid "1d677d6a-44b8-4c1b-af99-f9cbe7c48c43")
+		)
+		(pin "2"
+			(uuid "042e8a98-aef8-4277-bf1f-83bf7730e064")
+		)
+		(instances
+			(project "600V-FS-MCU"
+				(path "/ecba41b1-aaea-42ff-974f-d32d31949b5a/9a12e840-3c51-4a7b-9d1e-88f4c2107b33"
+					(reference "JP601")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire (pts (xy 55.88 58.42) (xy 55.88 76.20)) (stroke (width 0) (type default)) (uuid "d0f50ed7-d83c-42c9-ac5b-0644ce27f1d3"))
+	(wire (pts (xy 55.88 76.20) (xy 66.04 76.20)) (stroke (width 0) (type default)) (uuid "5e034336-ce7a-41f7-851e-01d1c303ddee"))
+	(wire (pts (xy 76.20 76.20) (xy 88.90 76.20)) (stroke (width 0) (type default)) (uuid "4923be26-f0c9-45e2-96a6-5e91ee4131b0"))
+	(wire (pts (xy 88.90 76.20) (xy 88.90 58.42)) (stroke (width 0) (type default)) (uuid "aef86a86-0234-4438-9433-1f37622bbaad"))
+	(symbol
+		(lib_id "Device:R")
+		(at 104.14 58.42 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced no)
+		(uuid "d95c78d7-0869-4a6e-a4df-eef158cae188")
+		(property "Reference" "R601"
+			(at 100.33 54.61 270)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "15k 25W Ceramic"
+			(at 100.33 62.23 270)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Resistor_THT:R_Axial_Power_L25.0mm_W6.4mm_P27.94mm"
+			(at 104.14 58.42 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" ""
+			(at 104.14 58.42 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Description" ""
+			(at 104.14 58.42 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "1"
+			(uuid "ccf99c0f-a263-421a-b323-6364cb58eda9")
+		)
+		(pin "2"
+			(uuid "4be19cad-fb2f-4454-a940-7cf31ac0b84a")
+		)
+		(instances
+			(project "600V-FS-MCU"
+				(path "/ecba41b1-aaea-42ff-974f-d32d31949b5a/9a12e840-3c51-4a7b-9d1e-88f4c2107b33"
+					(reference "R601")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire (pts (xy 88.90 58.42) (xy 100.33 58.42)) (stroke (width 0) (type default)) (uuid "df009362-6952-4a68-903a-50bde6ec39ca"))
+	(global_label "HV_GND" (shape bidirectional) (at 45.72 96.52 180) (fields_autoplaced no) (effects (font (size 1.27 1.27)) (justify right)) (uuid "08b1ed3e-434c-40d2-a514-15af18022bac"))
+	(wire (pts (xy 45.72 96.52) (xy 55.88 96.52)) (stroke (width 0) (type default)) (uuid "7123549a-43ea-452d-b305-c168345511cd"))
+	(junction (at 55.88 96.52) (diameter 0) (color 0 0 0 0) (uuid "f2542d02-fdfa-493c-80fa-f1e3c10c49a1"))
+	(symbol
+		(lib_id "Custom:JFC1032-1100FS")
+		(at 71.12 96.52 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced no)
+		(uuid "c2a5b86c-293e-4beb-bca7-4df8eb91fb68")
+		(property "Reference" "F602"
+			(at 66.04 92.71 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "JFC1032-1100FS 1A/600V"
+			(at 60.96 100.33 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Custom:Fuse_JDT_JFC1032_10.3x3.2mm"
+			(at 71.12 96.52 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" ""
+			(at 71.12 96.52 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Description" ""
+			(at 71.12 96.52 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "1"
+			(uuid "66366276-371e-40f3-90ec-c055ca8999e0")
+		)
+		(pin "2"
+			(uuid "609b35fe-2f08-45ac-87d5-538d07f9a6cb")
+		)
+		(instances
+			(project "600V-FS-MCU"
+				(path "/ecba41b1-aaea-42ff-974f-d32d31949b5a/9a12e840-3c51-4a7b-9d1e-88f4c2107b33"
+					(reference "F602")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire (pts (xy 55.88 96.52) (xy 66.04 96.52)) (stroke (width 0) (type default)) (uuid "6d9b5f6a-26ca-4372-b70d-cf908fb9fb7c"))
+	(wire (pts (xy 76.20 96.52) (xy 88.90 96.52)) (stroke (width 0) (type default)) (uuid "553b2281-f60e-42e3-94a4-9118babe4915"))
+	(junction (at 88.90 96.52) (diameter 0) (color 0 0 0 0) (uuid "0af1f080-2ffd-406e-99de-dd26d164a871"))
+	(symbol
+		(lib_id "Jumper:Jumper_2_Open")
+		(at 71.12 114.30 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp yes)
+		(fields_autoplaced no)
+		(uuid "e5a4cfff-bdfa-4c86-a140-c937e9d9a717")
+		(property "Reference" "JP602"
+			(at 66.04 110.49 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "SPARE_BYPASS"
+			(at 66.04 118.11 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Jumper:Jumper_Harwin_S1621_P10.9mm"
+			(at 71.12 114.30 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" ""
+			(at 71.12 114.30 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Description" ""
+			(at 71.12 114.30 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "1"
+			(uuid "4c1b4d60-291d-426f-8149-f3df0770a5b4")
+		)
+		(pin "2"
+			(uuid "9ac1209f-db6e-4c6f-8d83-68cc8a85864c")
+		)
+		(instances
+			(project "600V-FS-MCU"
+				(path "/ecba41b1-aaea-42ff-974f-d32d31949b5a/9a12e840-3c51-4a7b-9d1e-88f4c2107b33"
+					(reference "JP602")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire (pts (xy 55.88 96.52) (xy 55.88 114.30)) (stroke (width 0) (type default)) (uuid "8ef3fca5-61c0-48c3-9ab2-ea3a6a5f017d"))
+	(wire (pts (xy 55.88 114.30) (xy 66.04 114.30)) (stroke (width 0) (type default)) (uuid "49b0c753-29fc-41f3-9efd-fe6f26a15f7a"))
+	(wire (pts (xy 76.20 114.30) (xy 88.90 114.30)) (stroke (width 0) (type default)) (uuid "84eb8f77-4b45-45b5-a6b2-c9b8ae989f92"))
+	(wire (pts (xy 88.90 114.30) (xy 88.90 96.52)) (stroke (width 0) (type default)) (uuid "3b3e7334-410f-4c3b-a693-0b653d7e35e6"))
+	(symbol
+		(lib_id "Device:R")
+		(at 104.14 96.52 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced no)
+		(uuid "f32c2e6d-2b8a-4e43-8914-fed91afb32b5")
+		(property "Reference" "R602"
+			(at 100.33 92.71 270)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "15k 25W Ceramic"
+			(at 100.33 100.33 270)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Resistor_THT:R_Axial_Power_L25.0mm_W6.4mm_P27.94mm"
+			(at 104.14 96.52 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" ""
+			(at 104.14 96.52 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Description" ""
+			(at 104.14 96.52 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "1"
+			(uuid "e63bbcf3-2837-4571-846e-f84e27e0c283")
+		)
+		(pin "2"
+			(uuid "347ebb49-e08b-4726-ad67-613fb6f72f36")
+		)
+		(instances
+			(project "600V-FS-MCU"
+				(path "/ecba41b1-aaea-42ff-974f-d32d31949b5a/9a12e840-3c51-4a7b-9d1e-88f4c2107b33"
+					(reference "R602")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire (pts (xy 88.90 96.52) (xy 100.33 96.52)) (stroke (width 0) (type default)) (uuid "2ddd49ab-35f6-450d-b245-ffd05f8b510d"))
+	(symbol
+		(lib_id "Connector_Generic:Conn_01x02")
+		(at 152.40 76.20 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced no)
+		(uuid "46fd49b3-9054-4a9e-91fa-fd3ec39e0ad5")
+		(property "Reference" "J601"
+			(at 154.94 72.39 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "TSMP_OUT"
+			(at 154.94 82.55 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Connector_Molex:Molex_Mini-Fit_Jr_5566-02A_2x01_P4.20mm_Vertical"
+			(at 152.40 76.20 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" ""
+			(at 152.40 76.20 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Description" ""
+			(at 152.40 76.20 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "1"
+			(uuid "4b13347a-ece1-4056-9f76-1beaa1573445")
+		)
+		(pin "2"
+			(uuid "c32eaf33-7b38-4771-af23-65140e8fe1aa")
+		)
+		(instances
+			(project "600V-FS-MCU"
+				(path "/ecba41b1-aaea-42ff-974f-d32d31949b5a/9a12e840-3c51-4a7b-9d1e-88f4c2107b33"
+					(reference "J601")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire (pts (xy 107.95 58.42) (xy 137.16 58.42)) (stroke (width 0) (type default)) (uuid "9de3ac7b-b20e-406a-8736-d280825105fc"))
+	(wire (pts (xy 137.16 58.42) (xy 137.16 76.20)) (stroke (width 0) (type default)) (uuid "8fdcfdd1-97a1-4097-a6d8-405fa1358f26"))
+	(wire (pts (xy 137.16 76.20) (xy 147.32 76.20)) (stroke (width 0) (type default)) (uuid "5b9c4651-8c10-4a0a-807e-2eec621af62d"))
+	(label "TSMP+" (at 121.92 58.42 0) (fields_autoplaced no) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "836c101b-35c5-4ea6-a7a9-3beff0880712"))
+	(wire (pts (xy 107.95 96.52) (xy 137.16 96.52)) (stroke (width 0) (type default)) (uuid "f26b49b8-0432-4037-8786-bcd08aa13098"))
+	(wire (pts (xy 137.16 96.52) (xy 137.16 78.74)) (stroke (width 0) (type default)) (uuid "7565a2e0-ccc6-4c8e-9e38-da88293fc246"))
+	(wire (pts (xy 137.16 78.74) (xy 147.32 78.74)) (stroke (width 0) (type default)) (uuid "2fcdd4e5-b2a5-436a-891b-5653d9f6e50a"))
+	(label "TSMP-" (at 121.92 96.52 0) (fields_autoplaced no) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "ece85ea6-db28-40ec-bca4-3efeec6223d6"))
+	(text "Molex Mini-Fit Jr 5566-02A" (exclude_from_sim no) (at 154.94 87.63 0) (effects (font (size 1.27 1.27) ) (justify left)) (uuid "9e34e34c-c37b-4f9b-b27a-f93cf680f16a")) 
+	(text "Pin 1: TSMP+ | Pin 2: TSMP-" (exclude_from_sim no) (at 154.94 91.44 0) (effects (font (size 1.27 1.27) ) (justify left)) (uuid "69c1a3d0-f9ce-4cb6-842f-5bf7b56f67a0")) 
+	(text "2. ONBOARD FAIL-SAFE NC DISCHARGE RELAY & CERAMIC DISCHARGE BANK" (exclude_from_sim no) (at 200.66 38.10 0) (effects (font (size 1.8 1.8) (bold yes)) (justify left)) (uuid "e7cf1513-6ba3-4f28-9109-6127b1d6e01a")) 
+	(text "Unfused TS+/TS- | K601 Form-B NC Reed Relay (1000VDC) + 3x 1.8k 25W Ceramic = 5.4k 75W" (exclude_from_sim no) (at 200.66 43.18 0) (effects (font (size 1.27 1.27) ) (justify left)) (uuid "d10fcf52-1fbe-4470-ad6c-26f98cb3fd21")) 
+	(symbol
+		(lib_id "Custom:DBT71210")
+		(at 271.78 76.20 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced no)
+		(uuid "942a59b0-889a-459f-a29f-50a7b104adf3")
+		(property "Reference" "K601"
+			(at 262.89 67.31 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "DBT71210 1000VDC NC"
+			(at 262.89 85.09 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Custom:Sensata_DBT71210_HV_Reed_Relay"
+			(at 271.78 76.20 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" ""
+			(at 271.78 76.20 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Description" ""
+			(at 271.78 76.20 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "1"
+			(uuid "2f761c58-c47e-41dc-97c1-5465abe2e6de")
+		)
+		(pin "2"
+			(uuid "5fe9a309-9cde-4e2e-8743-9bb94288bc6e")
+		)
+		(pin "3"
+			(uuid "c423e1c2-5b59-4437-ad9e-c188f34b5815")
+		)
+		(pin "4"
+			(uuid "4aa9f5f4-0b72-4620-b903-344cf0a7f596")
+		)
+		(instances
+			(project "600V-FS-MCU"
+				(path "/ecba41b1-aaea-42ff-974f-d32d31949b5a/9a12e840-3c51-4a7b-9d1e-88f4c2107b33"
+					(reference "K601")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(global_label "SDC_12V_P" (shape input) (at 205.74 68.58 180) (fields_autoplaced no) (effects (font (size 1.27 1.27)) (justify right)) (uuid "a1a1e593-b12a-4f8a-a101-431f24b9be08"))
+	(global_label "SDC_12V_N" (shape input) (at 205.74 83.82 180) (fields_autoplaced no) (effects (font (size 1.27 1.27)) (justify right)) (uuid "7c17d379-4a71-4a85-90f9-cf7f4664fc0c"))
+	(wire (pts (xy 205.74 68.58) (xy 231.14 68.58)) (stroke (width 0) (type default)) (uuid "6c596924-7c9f-4f21-a40f-75bfcc483485"))
+	(junction (at 231.14 68.58) (diameter 0) (color 0 0 0 0) (uuid "40cbda46-110f-4ea0-8703-be2105e3c6a2"))
+	(wire (pts (xy 231.14 68.58) (xy 248.92 68.58)) (stroke (width 0) (type default)) (uuid "1bec7b33-d0d4-41d8-9aeb-4b4e2c768947"))
+	(wire (pts (xy 248.92 68.58) (xy 248.92 73.66)) (stroke (width 0) (type default)) (uuid "22f35a62-7738-48a6-a911-aa3df1050278"))
+	(wire (pts (xy 248.92 73.66) (xy 259.08 73.66)) (stroke (width 0) (type default)) (uuid "41daf585-7336-4a7a-b3e2-cb16e92c9396"))
+	(wire (pts (xy 205.74 83.82) (xy 231.14 83.82)) (stroke (width 0) (type default)) (uuid "222420b8-6fda-4a3f-bfc6-4ccf3950c852"))
+	(junction (at 231.14 83.82) (diameter 0) (color 0 0 0 0) (uuid "032c5010-153e-42e7-a552-ec93878dd614"))
+	(wire (pts (xy 231.14 83.82) (xy 248.92 83.82)) (stroke (width 0) (type default)) (uuid "8af85c65-8041-4fc0-a4bb-341dd6b6bec1"))
+	(wire (pts (xy 248.92 83.82) (xy 248.92 78.74)) (stroke (width 0) (type default)) (uuid "ae3fcc13-cfc1-449f-b25f-85448b09371e"))
+	(wire (pts (xy 248.92 78.74) (xy 259.08 78.74)) (stroke (width 0) (type default)) (uuid "abfed9ac-833a-42c8-8468-7515ab9ef4b8"))
+	(symbol
+		(lib_id "Device:D_Schottky")
+		(at 231.14 76.20 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced no)
+		(uuid "1c74da25-f0ae-49e7-b621-baca582eea16")
+		(property "Reference" "D601"
+			(at 210.82 74.93 90)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "SS34 / 1N4007"
+			(at 210.82 78.74 90)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Diode_SMD:D_SMA"
+			(at 231.14 76.20 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" ""
+			(at 231.14 76.20 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Description" ""
+			(at 231.14 76.20 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "1"
+			(uuid "874ba6e1-0088-427e-bbd6-9b7c4740b8ee")
+		)
+		(pin "2"
+			(uuid "23cd546f-f601-4398-b5d5-6577a38b6b12")
+		)
+		(instances
+			(project "600V-FS-MCU"
+				(path "/ecba41b1-aaea-42ff-974f-d32d31949b5a/9a12e840-3c51-4a7b-9d1e-88f4c2107b33"
+					(reference "D601")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire (pts (xy 231.14 68.58) (xy 231.14 72.39)) (stroke (width 0) (type default)) (uuid "9067888d-4967-44cd-bae2-d6bfabbb92ec"))
+	(wire (pts (xy 231.14 80.01) (xy 231.14 83.82)) (stroke (width 0) (type default)) (uuid "7361c346-35d8-483e-99d1-b8954fe6b62f"))
+	(wire (pts (xy 284.48 73.66) (xy 320.04 73.66)) (stroke (width 0) (type default)) (uuid "8a37b2f3-89e7-449a-a541-497c3e8b32ff"))
+	(global_label "+HV_DC" (shape bidirectional) (at 320.04 73.66 0) (fields_autoplaced no) (effects (font (size 1.27 1.27)) (justify left)) (uuid "f2a3d811-5a6e-4b88-8ec0-3fcbe6db3b25"))
+	(symbol
+		(lib_id "Device:R")
+		(at 309.88 91.44 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced no)
+		(uuid "87b8f464-7bd4-4aba-b5e4-6fd6c9c3e719")
+		(property "Reference" "R603"
+			(at 313.69 90.17 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "1.8k 25W Ceramic"
+			(at 313.69 93.98 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Resistor_THT:R_Axial_Power_L25.0mm_W6.4mm_P27.94mm"
+			(at 309.88 91.44 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" ""
+			(at 309.88 91.44 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Description" ""
+			(at 309.88 91.44 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "1"
+			(uuid "627c1abb-4966-4bdb-acf3-771f22ab0232")
+		)
+		(pin "2"
+			(uuid "b4f9978c-e61a-44b9-bbf0-01e916df2b78")
+		)
+		(instances
+			(project "600V-FS-MCU"
+				(path "/ecba41b1-aaea-42ff-974f-d32d31949b5a/9a12e840-3c51-4a7b-9d1e-88f4c2107b33"
+					(reference "R603")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 309.88 106.68 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced no)
+		(uuid "f6bb2783-ce3a-404f-856a-4482ea5aa21a")
+		(property "Reference" "R604"
+			(at 313.69 105.41 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "1.8k 25W Ceramic"
+			(at 313.69 109.22 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Resistor_THT:R_Axial_Power_L25.0mm_W6.4mm_P27.94mm"
+			(at 309.88 106.68 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" ""
+			(at 309.88 106.68 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Description" ""
+			(at 309.88 106.68 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "1"
+			(uuid "61b7607d-404f-44c8-ab48-59777d7c9ae5")
+		)
+		(pin "2"
+			(uuid "b64593ee-d029-492b-b925-31d904efe552")
+		)
+		(instances
+			(project "600V-FS-MCU"
+				(path "/ecba41b1-aaea-42ff-974f-d32d31949b5a/9a12e840-3c51-4a7b-9d1e-88f4c2107b33"
+					(reference "R604")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 309.88 121.92 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced no)
+		(uuid "0e1bf1da-86a6-407a-80ec-aad8d2ab8771")
+		(property "Reference" "R605"
+			(at 313.69 120.65 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "1.8k 25W Ceramic"
+			(at 313.69 124.46 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Resistor_THT:R_Axial_Power_L25.0mm_W6.4mm_P27.94mm"
+			(at 309.88 121.92 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" ""
+			(at 309.88 121.92 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Description" ""
+			(at 309.88 121.92 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "1"
+			(uuid "a8fe2969-38f3-4f97-a59f-797950941aae")
+		)
+		(pin "2"
+			(uuid "41ec0772-983b-4454-b16a-20319f268f5f")
+		)
+		(instances
+			(project "600V-FS-MCU"
+				(path "/ecba41b1-aaea-42ff-974f-d32d31949b5a/9a12e840-3c51-4a7b-9d1e-88f4c2107b33"
+					(reference "R605")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire (pts (xy 284.48 78.74) (xy 309.88 78.74)) (stroke (width 0) (type default)) (uuid "ece4ce71-4efd-4695-933b-eb249208949d"))
+	(wire (pts (xy 309.88 78.74) (xy 309.88 87.63)) (stroke (width 0) (type default)) (uuid "fb96892c-b6e5-4ecb-b1ff-297cee10d494"))
+	(wire (pts (xy 309.88 95.25) (xy 309.88 102.87)) (stroke (width 0) (type default)) (uuid "f78df901-afc7-4ee0-baaa-b1ad6292b5f2"))
+	(wire (pts (xy 309.88 110.49) (xy 309.88 118.11)) (stroke (width 0) (type default)) (uuid "670b8954-4ae6-4fa4-afb1-f81468d227a9"))
+	(wire (pts (xy 309.88 125.73) (xy 309.88 134.62)) (stroke (width 0) (type default)) (uuid "8e026631-0abb-4b7c-b85f-50e3815f4173"))
+	(wire (pts (xy 309.88 134.62) (xy 320.04 134.62)) (stroke (width 0) (type default)) (uuid "8968ab13-f6fa-4513-8c38-890bf872d35d"))
+	(global_label "HV_GND" (shape bidirectional) (at 320.04 134.62 0) (fields_autoplaced no) (effects (font (size 1.27 1.27)) (justify left)) (uuid "f1a40a4c-963e-4e6e-9941-47214a7ebb41"))
+	(text "Fail-Safe Discharge Operation:" (exclude_from_sim no) (at 335.28 96.52 0) (effects (font (size 1.27 1.27) (bold yes)) (justify left)) (uuid "dde44db8-e7f3-4d6f-bf7b-b7f1318adbbc")) 
+	(text "- SDC 12V active -> K601 energized (open)" (exclude_from_sim no) (at 335.28 100.33 0) (effects (font (size 1.27 1.27) ) (justify left)) (uuid "1e109be1-d8ff-4da5-b25d-3700c4fed461")) 
+	(text "- SDC open / 12V lost -> K601 closes" (exclude_from_sim no) (at 335.28 104.14 0) (effects (font (size 1.27 1.27) ) (justify left)) (uuid "6da3bc1e-9420-4cca-b494-6f0441c28b8d")) 
+	(text "- Total Bank: 5.4k Ohm / 75W Continuous" (exclude_from_sim no) (at 335.28 107.95 0) (effects (font (size 1.27 1.27) ) (justify left)) (uuid "5a72faff-ec5c-454a-8f92-65e605e6ea49")) 
+	(text "3. HV-LV DCDC CONVERTER TAP (J602)" (exclude_from_sim no) (at 25.40 154.94 0) (effects (font (size 1.8 1.8) (bold yes)) (justify left)) (uuid "adc5758b-0f73-4301-8995-144fe248aa96")) 
+	(text "Fused +HV_DC (1A/600V) + Unfused HV_GND Return" (exclude_from_sim no) (at 25.40 160.02 0) (effects (font (size 1.27 1.27) ) (justify left)) (uuid "1d838be8-8151-412a-97eb-a38ee1385d7d")) 
+	(global_label "+HV_DC" (shape bidirectional) (at 45.72 175.26 180) (fields_autoplaced no) (effects (font (size 1.27 1.27)) (justify right)) (uuid "c484d302-e461-4741-9dce-ab3670a1e3d0"))
+	(symbol
+		(lib_id "Custom:JFC1032-1100FS")
+		(at 68.58 175.26 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced no)
+		(uuid "c7f13f8c-6f69-44ee-937a-e78a4e0afe61")
+		(property "Reference" "F603"
+			(at 63.50 171.45 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "JFC1032-1100FS 1A/600V"
+			(at 63.50 179.07 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Custom:Fuse_JDT_JFC1032_10.3x3.2mm"
+			(at 68.58 175.26 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" ""
+			(at 68.58 175.26 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Description" ""
+			(at 68.58 175.26 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "1"
+			(uuid "084c590a-4698-4530-89a8-554e07c218c0")
+		)
+		(pin "2"
+			(uuid "206e17ba-096e-49ea-98d7-8417d8ec402e")
+		)
+		(instances
+			(project "600V-FS-MCU"
+				(path "/ecba41b1-aaea-42ff-974f-d32d31949b5a/9a12e840-3c51-4a7b-9d1e-88f4c2107b33"
+					(reference "F603")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire (pts (xy 45.72 175.26) (xy 63.50 175.26)) (stroke (width 0) (type default)) (uuid "732c9b65-579e-4c50-9b47-10a0caeafcfd"))
+	(symbol
+		(lib_id "Connector_Generic:Conn_01x02")
+		(at 119.38 175.26 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced no)
+		(uuid "3468978c-2c51-49c0-881c-ac8a0ded5843")
+		(property "Reference" "J602"
+			(at 121.92 171.45 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "DCDC_HV_TAP"
+			(at 121.92 181.61 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Connector_Molex:Molex_Mini-Fit_Jr_5566-02A_2x01_P4.20mm_Vertical"
+			(at 119.38 175.26 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" ""
+			(at 119.38 175.26 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Description" ""
+			(at 119.38 175.26 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "1"
+			(uuid "4f024145-f0cc-4f83-8ee9-ebbb3f363b6b")
+		)
+		(pin "2"
+			(uuid "bbe8cbfa-5a25-4723-90ae-f010bbe8792a")
+		)
+		(instances
+			(project "600V-FS-MCU"
+				(path "/ecba41b1-aaea-42ff-974f-d32d31949b5a/9a12e840-3c51-4a7b-9d1e-88f4c2107b33"
+					(reference "J602")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire (pts (xy 73.66 175.26) (xy 114.30 175.26)) (stroke (width 0) (type default)) (uuid "63398aca-06c0-4477-9c67-cb66a0faea25"))
+	(label "DCDC_TS+" (at 86.36 175.26 0) (fields_autoplaced no) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "2b8f65c2-9ec6-4cea-a8bd-55a0e09faa59"))
+	(global_label "HV_GND" (shape bidirectional) (at 45.72 193.04 180) (fields_autoplaced no) (effects (font (size 1.27 1.27)) (justify right)) (uuid "99450209-47ae-4e99-ae2d-a2cac3f7954d"))
+	(wire (pts (xy 45.72 193.04) (xy 104.14 193.04)) (stroke (width 0) (type default)) (uuid "3ec2dae5-e431-4448-9b56-3ad62fc96978"))
+	(wire (pts (xy 104.14 193.04) (xy 104.14 177.80)) (stroke (width 0) (type default)) (uuid "5da092a2-ebf3-4270-829b-6e6361be5dc0"))
+	(wire (pts (xy 104.14 177.80) (xy 114.30 177.80)) (stroke (width 0) (type default)) (uuid "90338038-ed79-4ded-ba1d-b2fc853973f9"))
+	(text "Molex Mini-Fit Jr 5566-02A" (exclude_from_sim no) (at 121.92 186.69 0) (effects (font (size 1.27 1.27) ) (justify left)) (uuid "f6a29519-213d-4051-9d0e-f2e93233a4ae")) 
+	(text "Pin 1: DCDC_TS+ (Fused)" (exclude_from_sim no) (at 121.92 190.50 0) (effects (font (size 1.27 1.27) ) (justify left)) (uuid "e5f9d059-779e-4c43-b94e-2d7ea90a0eb4")) 
+	(text "Pin 2: DCDC_TS- (Unfused HV_GND)" (exclude_from_sim no) (at 121.92 194.31 0) (effects (font (size 1.27 1.27) ) (justify left)) (uuid "bbef9144-52d8-4fd7-9a3f-eca4eff901d2")) 
+	(text "4. ENERGY METER TAP (J603)" (exclude_from_sim no) (at 200.66 154.94 0) (effects (font (size 1.8 1.8) (bold yes)) (justify left)) (uuid "e4c4a4c5-09d9-4fd2-8200-5df618e068df")) 
+	(text "Fused +HV_DC (1A/600V) + Unfused HV_GND Return" (exclude_from_sim no) (at 200.66 160.02 0) (effects (font (size 1.27 1.27) ) (justify left)) (uuid "1e386e0e-9115-46b9-a789-211df19e11b0")) 
+	(global_label "+HV_DC" (shape bidirectional) (at 220.98 175.26 180) (fields_autoplaced no) (effects (font (size 1.27 1.27)) (justify right)) (uuid "768c3d3d-7d9b-46ee-b9df-180f8dc7c28c"))
+	(symbol
+		(lib_id "Custom:JFC1032-1100FS")
+		(at 243.84 175.26 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced no)
+		(uuid "e451ffec-2487-4e22-bce8-adb642abf0ce")
+		(property "Reference" "F604"
+			(at 238.76 171.45 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "JFC1032-1100FS 1A/600V"
+			(at 238.76 179.07 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Custom:Fuse_JDT_JFC1032_10.3x3.2mm"
+			(at 243.84 175.26 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" ""
+			(at 243.84 175.26 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Description" ""
+			(at 243.84 175.26 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "1"
+			(uuid "ce0a93e2-d5be-48b7-ab6a-3021b7bdfd83")
+		)
+		(pin "2"
+			(uuid "32ffd835-aaa9-4576-90f8-3eecfbf37845")
+		)
+		(instances
+			(project "600V-FS-MCU"
+				(path "/ecba41b1-aaea-42ff-974f-d32d31949b5a/9a12e840-3c51-4a7b-9d1e-88f4c2107b33"
+					(reference "F604")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire (pts (xy 220.98 175.26) (xy 238.76 175.26)) (stroke (width 0) (type default)) (uuid "c6cc4f38-3f9e-4d88-9e86-9175eed9d8dd"))
+	(symbol
+		(lib_id "Connector_Generic:Conn_01x02")
+		(at 294.64 175.26 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced no)
+		(uuid "2b1da2c6-a93a-422a-b14b-760e47bf56ed")
+		(property "Reference" "J603"
+			(at 297.18 171.45 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "ENERGY_METER_TAP"
+			(at 297.18 181.61 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Connector_Molex:Molex_Mini-Fit_Jr_5566-02A_2x01_P4.20mm_Vertical"
+			(at 294.64 175.26 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" ""
+			(at 294.64 175.26 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Description" ""
+			(at 294.64 175.26 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "1"
+			(uuid "917920e9-735e-4297-a881-60c4d559f9bf")
+		)
+		(pin "2"
+			(uuid "16358557-405b-4fe7-a2c0-03b89b99a8c3")
+		)
+		(instances
+			(project "600V-FS-MCU"
+				(path "/ecba41b1-aaea-42ff-974f-d32d31949b5a/9a12e840-3c51-4a7b-9d1e-88f4c2107b33"
+					(reference "J603")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire (pts (xy 248.92 175.26) (xy 289.56 175.26)) (stroke (width 0) (type default)) (uuid "6bcabb6b-01be-4f26-a539-d6626a505c32"))
+	(label "EM_TS+" (at 261.62 175.26 0) (fields_autoplaced no) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "c9a095bc-d469-4a34-94c3-bcebdada2249"))
+	(global_label "HV_GND" (shape bidirectional) (at 220.98 193.04 180) (fields_autoplaced no) (effects (font (size 1.27 1.27)) (justify right)) (uuid "83a9cc6e-3dcd-49d2-8d2f-6d03fe2612b2"))
+	(wire (pts (xy 220.98 193.04) (xy 279.40 193.04)) (stroke (width 0) (type default)) (uuid "ca442de6-9247-430a-87c4-79f578fea000"))
+	(wire (pts (xy 279.40 193.04) (xy 279.40 177.80)) (stroke (width 0) (type default)) (uuid "036e4f3d-ed01-4c19-8767-84eb156859a4"))
+	(wire (pts (xy 279.40 177.80) (xy 289.56 177.80)) (stroke (width 0) (type default)) (uuid "ab52914d-27ab-4501-92a3-8f7148c61499"))
+	(text "Molex Mini-Fit Jr 5566-02A" (exclude_from_sim no) (at 297.18 186.69 0) (effects (font (size 1.27 1.27) ) (justify left)) (uuid "b3d0dee4-d50f-43bb-a468-56a30e87595f")) 
+	(text "Pin 1: EM_TS+ (Fused)" (exclude_from_sim no) (at 297.18 190.50 0) (effects (font (size 1.27 1.27) ) (justify left)) (uuid "640f6154-c33a-4caa-b637-a5cac7266f2c")) 
+	(text "Pin 2: EM_TS- (Unfused HV_GND)" (exclude_from_sim no) (at 297.18 194.31 0) (effects (font (size 1.27 1.27) ) (justify left)) (uuid "832671ea-b854-4ee3-ac45-e97da669754a")) 
+	(sheet_instances
+		(path "/"
+			(page "7")
+		)
+	)
+	(embedded_fonts no)
+)

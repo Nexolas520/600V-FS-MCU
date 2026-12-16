@@ -1,0 +1,3661 @@
+(kicad_sch
+	(version 20250114)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "56c01f7d-fbb3-4890-a1bf-2494d3c40c85")
+	(paper "A3")
+	(lib_symbols
+		(symbol "Custom:AMC0381D10DFXR"
+				(pin_names (offset 1.016))
+				(exclude_from_sim no)
+				(in_bom yes)
+				(on_board yes)
+				(property "Reference" "U" (at 0 13.97 0) (effects (font (size 1.27 1.27))))
+				(property "Value" "AMC0381D10DFXR" (at 0 -13.97 0) (effects (font (size 1.27 1.27))))
+				(property "Footprint" "Custom:TI_DFX0015A_SSOP-15_P0.65mm" (at 0 0 0) (effects (font (size 1.27 1.27)) hide))
+				(property "Datasheet" "" (at 0 0 0) (effects (font (size 1.27 1.27)) hide))
+				(property "Description" "TI Reinforced Isolated HV Voltage Sensor 1000V Input" (at 0 0 0) (effects (font (size 1.27 1.27)) hide))
+				(symbol "AMC0381D10DFXR_0_1"
+					(rectangle (start -10.16 -11.43) (end 10.16 11.43) (stroke (width 0.254) (type default)) (fill (type background)))
+				)
+				(symbol "AMC0381D10DFXR_1_1"
+					(pin input line (at -15.24 7.62 0) (length 5.08) (name "HVIN" (effects (font (size 1.016 1.016)))) (number "1" (effects (font (size 1.016 1.016)))))
+					(pin input line (at -15.24 5.08 0) (length 5.08) (name "SNSN" (effects (font (size 1.016 1.016)))) (number "2" (effects (font (size 1.016 1.016)))))
+					(pin no_connect line (at -15.24 2.54 0) (length 5.08) (name "NC" (effects (font (size 1.016 1.016)))) (number "3" (effects (font (size 1.016 1.016)))))
+					(pin passive line (at -15.24 0.00 0) (length 5.08) (name "SNSP" (effects (font (size 1.016 1.016)))) (number "4" (effects (font (size 1.016 1.016)))))
+					(pin power_in line (at -15.24 -5.08 0) (length 5.08) (name "VDD1" (effects (font (size 1.016 1.016)))) (number "5" (effects (font (size 1.016 1.016)))))
+					(pin power_in line (at -15.24 -7.62 0) (length 5.08) (name "GND1" (effects (font (size 1.016 1.016)))) (number "6" (effects (font (size 1.016 1.016)))))
+					(pin no_connect line (at -15.24 -10.16 0) (length 5.08) (name "NC" (effects (font (size 1.016 1.016)))) (number "7" (effects (font (size 1.016 1.016)))))
+					(pin no_connect line (at 15.24 -10.16 180) (length 5.08) (name "NC" (effects (font (size 1.016 1.016)))) (number "8" (effects (font (size 1.016 1.016)))))
+					(pin power_in line (at 15.24 -7.62 180) (length 5.08) (name "GND2" (effects (font (size 1.016 1.016)))) (number "9" (effects (font (size 1.016 1.016)))))
+					(pin output line (at 15.24 -2.54 180) (length 5.08) (name "OUTN" (effects (font (size 1.016 1.016)))) (number "10" (effects (font (size 1.016 1.016)))))
+					(pin output line (at 15.24 2.54 180) (length 5.08) (name "OUTP" (effects (font (size 1.016 1.016)))) (number "11" (effects (font (size 1.016 1.016)))))
+					(pin no_connect line (at 15.24 5.08 180) (length 5.08) (name "NC" (effects (font (size 1.016 1.016)))) (number "12" (effects (font (size 1.016 1.016)))))
+					(pin no_connect line (at 15.24 7.62 180) (length 5.08) (name "NC" (effects (font (size 1.016 1.016)))) (number "13" (effects (font (size 1.016 1.016)))))
+					(pin power_in line (at 15.24 10.16 180) (length 5.08) (name "VDD2" (effects (font (size 1.016 1.016)))) (number "14" (effects (font (size 1.016 1.016)))))
+					(pin no_connect line (at 0.00 -15.24 90) (length 3.81) (name "NC" (effects (font (size 1.016 1.016)))) (number "15" (effects (font (size 1.016 1.016)))))
+				)
+			)
+		(symbol "Custom:AMC1302DWVR"
+				(pin_names (offset 1.016))
+				(exclude_from_sim no)
+				(in_bom yes)
+				(on_board yes)
+				(property "Reference" "U" (at 0 10.16 0) (effects (font (size 1.27 1.27))))
+				(property "Value" "AMC1302DWVR" (at 0 -10.16 0) (effects (font (size 1.27 1.27))))
+				(property "Footprint" "Custom:TI_DWV0008A_SOIC-8-Wide" (at 0 0 0) (effects (font (size 1.27 1.27)) hide))
+				(property "Datasheet" "" (at 0 0 0) (effects (font (size 1.27 1.27)) hide))
+				(property "Description" "TI Reinforced Isolated Shunt Amplifier +/-50mV" (at 0 0 0) (effects (font (size 1.27 1.27)) hide))
+				(symbol "AMC1302DWVR_0_1"
+					(rectangle (start -8.89 -7.62) (end 8.89 7.62) (stroke (width 0.254) (type default)) (fill (type background)))
+				)
+				(symbol "AMC1302DWVR_1_1"
+					(pin power_in line (at -12.70 5.08 0) (length 3.81) (name "VDD1" (effects (font (size 1.016 1.016)))) (number "1" (effects (font (size 1.016 1.016)))))
+					(pin input line (at -12.70 2.54 0) (length 3.81) (name "INP" (effects (font (size 1.016 1.016)))) (number "2" (effects (font (size 1.016 1.016)))))
+					(pin input line (at -12.70 -2.54 0) (length 3.81) (name "INN" (effects (font (size 1.016 1.016)))) (number "3" (effects (font (size 1.016 1.016)))))
+					(pin power_in line (at -12.70 -5.08 0) (length 3.81) (name "GND1" (effects (font (size 1.016 1.016)))) (number "4" (effects (font (size 1.016 1.016)))))
+					(pin power_in line (at 12.70 -5.08 180) (length 3.81) (name "GND2" (effects (font (size 1.016 1.016)))) (number "5" (effects (font (size 1.016 1.016)))))
+					(pin output line (at 12.70 -2.54 180) (length 3.81) (name "OUTN" (effects (font (size 1.016 1.016)))) (number "6" (effects (font (size 1.016 1.016)))))
+					(pin output line (at 12.70 2.54 180) (length 3.81) (name "OUTP" (effects (font (size 1.016 1.016)))) (number "7" (effects (font (size 1.016 1.016)))))
+					(pin power_in line (at 12.70 5.08 180) (length 3.81) (name "VDD2" (effects (font (size 1.016 1.016)))) (number "8" (effects (font (size 1.016 1.016)))))
+				)
+			)
+		(symbol "Custom:TLV9001IDBVR"
+				(pin_names (offset 1.016))
+				(exclude_from_sim no)
+				(in_bom yes)
+				(on_board yes)
+				(property "Reference" "U" (at 0 8.89 0) (effects (font (size 1.27 1.27))))
+				(property "Value" "TLV9001IDBVR" (at 0 -8.89 0) (effects (font (size 1.27 1.27))))
+				(property "Footprint" "Package_TO_SOT_SMD:SOT-23-5" (at 0 0 0) (effects (font (size 1.27 1.27)) hide))
+				(property "Datasheet" "" (at 0 0 0) (effects (font (size 1.27 1.27)) hide))
+				(property "Description" "TI Low-Voltage Rail-to-Rail Op-Amp SOT-23-5" (at 0 0 0) (effects (font (size 1.27 1.27)) hide))
+				(symbol "TLV9001IDBVR_0_1"
+					(rectangle (start -6.35 -6.35) (end 6.35 6.35) (stroke (width 0.254) (type default)) (fill (type background)))
+				)
+				(symbol "TLV9001IDBVR_1_1"
+					(pin output line (at 10.16 0.00 180) (length 3.81) (name "OUT" (effects (font (size 1.016 1.016)))) (number "1" (effects (font (size 1.016 1.016)))))
+					(pin power_in line (at 0.00 -10.16 90) (length 3.81) (name "V-" (effects (font (size 1.016 1.016)))) (number "2" (effects (font (size 1.016 1.016)))))
+					(pin input line (at -10.16 2.54 0) (length 3.81) (name "IN+" (effects (font (size 1.016 1.016)))) (number "3" (effects (font (size 1.016 1.016)))))
+					(pin input line (at -10.16 -2.54 0) (length 3.81) (name "IN-" (effects (font (size 1.016 1.016)))) (number "4" (effects (font (size 1.016 1.016)))))
+					(pin power_in line (at 0.00 10.16 270) (length 3.81) (name "V+" (effects (font (size 1.016 1.016)))) (number "5" (effects (font (size 1.016 1.016)))))
+				)
+			)
+		(symbol "Device:R"
+				(pin_numbers
+					(hide yes)
+				)
+				(pin_names
+					(offset 0)
+				)
+				(exclude_from_sim no)
+				(in_bom yes)
+				(on_board yes)
+				(in_pos_files yes)
+				(duplicate_pin_numbers_are_jumpers no)
+				(property "Reference" "R"
+					(at 2.032 0 90)
+					(show_name no)
+					(do_not_autoplace no)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(property "Value" "R"
+					(at 0 0 90)
+					(show_name no)
+					(do_not_autoplace no)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(property "Footprint" ""
+					(at -1.778 0 90)
+					(show_name no)
+					(do_not_autoplace no)
+					(hide yes)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(property "Datasheet" ""
+					(at 0 0 0)
+					(show_name no)
+					(do_not_autoplace no)
+					(hide yes)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(property "Description" "Resistor"
+					(at 0 0 0)
+					(show_name no)
+					(do_not_autoplace no)
+					(hide yes)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(property "ki_keywords" "R res resistor"
+					(at 0 0 0)
+					(show_name no)
+					(do_not_autoplace no)
+					(hide yes)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(property "ki_fp_filters" "R_*"
+					(at 0 0 0)
+					(show_name no)
+					(do_not_autoplace no)
+					(hide yes)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(symbol "R_0_1"
+					(rectangle
+						(start -1.016 -2.54)
+						(end 1.016 2.54)
+						(stroke
+							(width 0.254)
+							(type default)
+						)
+						(fill
+							(type none)
+						)
+					)
+				)
+				(symbol "R_1_1"
+					(pin passive line
+						(at 0 3.81 270)
+						(length 1.27)
+						(name ""
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+						(number "1"
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+					)
+					(pin passive line
+						(at 0 -3.81 90)
+						(length 1.27)
+						(name ""
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+						(number "2"
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+					)
+				)
+				(embedded_fonts no)
+			)
+		(symbol "Device:C"
+				(pin_numbers
+					(hide yes)
+				)
+				(pin_names
+					(offset 0.254)
+				)
+				(exclude_from_sim no)
+				(in_bom yes)
+				(on_board yes)
+				(in_pos_files yes)
+				(duplicate_pin_numbers_are_jumpers no)
+				(property "Reference" "C"
+					(at 0.635 2.54 0)
+					(show_name no)
+					(do_not_autoplace no)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+						(justify left)
+					)
+				)
+				(property "Value" "C"
+					(at 0.635 -2.54 0)
+					(show_name no)
+					(do_not_autoplace no)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+						(justify left)
+					)
+				)
+				(property "Footprint" ""
+					(at 0.9652 -3.81 0)
+					(show_name no)
+					(do_not_autoplace no)
+					(hide yes)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(property "Datasheet" ""
+					(at 0 0 0)
+					(show_name no)
+					(do_not_autoplace no)
+					(hide yes)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(property "Description" "Unpolarized capacitor"
+					(at 0 0 0)
+					(show_name no)
+					(do_not_autoplace no)
+					(hide yes)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(property "ki_keywords" "cap capacitor"
+					(at 0 0 0)
+					(show_name no)
+					(do_not_autoplace no)
+					(hide yes)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(property "ki_fp_filters" "C_*"
+					(at 0 0 0)
+					(show_name no)
+					(do_not_autoplace no)
+					(hide yes)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(symbol "C_0_1"
+					(polyline
+						(pts
+							(xy -2.032 0.762) (xy 2.032 0.762)
+						)
+						(stroke
+							(width 0.508)
+							(type default)
+						)
+						(fill
+							(type none)
+						)
+					)
+					(polyline
+						(pts
+							(xy -2.032 -0.762) (xy 2.032 -0.762)
+						)
+						(stroke
+							(width 0.508)
+							(type default)
+						)
+						(fill
+							(type none)
+						)
+					)
+				)
+				(symbol "C_1_1"
+					(pin passive line
+						(at 0 3.81 270)
+						(length 2.794)
+						(name ""
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+						(number "1"
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+					)
+					(pin passive line
+						(at 0 -3.81 90)
+						(length 2.794)
+						(name ""
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+						(number "2"
+							(effects
+								(font
+									(size 1.27 1.27)
+								)
+							)
+						)
+					)
+				)
+				(embedded_fonts no)
+			)
+	)
+	(text "ISOLATED HV DC-LINK VOLTAGE & 3-PHASE SHUNT CURRENT SENSING" (exclude_from_sim no) (at 20.32 20.32 0) (effects (font (size 2.8 2.8) (bold yes)) (justify left)) (uuid "d0084b7f-4516-4b6f-8503-f5f06bf509da")) 
+	(text "100% Galvanically Isolated HV Front-End (+5V_HV_ISO / HV_GND) | GLV ADC Conditioning (+3V3 / GND)" (exclude_from_sim no) (at 20.32 27.94 0) (effects (font (size 1.5 1.5) ) (justify left)) (uuid "c8fe398a-98db-4724-a2f3-edcc349ed760")) 
+	(text "1. ISOLATED DC-LINK VOLTAGE SENSING (U501 AMC0381D10 + U505 TLV9001, Gain 1.5 V/V -> ADC_VDC)" (exclude_from_sim no) (at 20.32 43.18 0) (effects (font (size 1.8 1.8) (bold yes)) (justify left)) (uuid "a5caa687-a69f-4e36-8a9e-f0aa57c413c5")) 
+	(symbol
+		(lib_id "Custom:AMC0381D10DFXR")
+		(at 81.28 86.36 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced no)
+		(uuid "43c6abe6-f97f-46d8-aca0-9b11779daeb5")
+		(property "Reference" "U501"
+			(at 74.93 72.39 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "AMC0381D10DFXR"
+			(at 74.93 104.14 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Custom:TI_DFX0015A_SSOP-15_P0.65mm"
+			(at 81.28 86.36 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" ""
+			(at 81.28 86.36 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Description" ""
+			(at 81.28 86.36 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "1"
+			(uuid "add846f8-6e20-49c0-86b5-1bc6b17ee1f8")
+		)
+		(pin "2"
+			(uuid "8d6694db-0dda-40c4-9f7e-7ca0fcbd72c1")
+		)
+		(pin "3"
+			(uuid "d3a4e052-64a1-457e-bd21-00423d6febb0")
+		)
+		(pin "4"
+			(uuid "a71023f9-978d-46b1-b5c8-030f427eee2e")
+		)
+		(pin "5"
+			(uuid "3fbc7a1b-aa81-4876-b7cd-ab7ac6f0cae8")
+		)
+		(pin "6"
+			(uuid "dc884f8b-ee20-4657-bad7-929790a14ad0")
+		)
+		(pin "7"
+			(uuid "a5f979a5-d124-4899-9325-e7a9ee7254f2")
+		)
+		(pin "8"
+			(uuid "11ef975d-2f17-4707-8ce5-7e897c3548e4")
+		)
+		(pin "9"
+			(uuid "b4a85dff-c0ab-4ef6-b52a-6cd2cd37e5a0")
+		)
+		(pin "10"
+			(uuid "aa14f6f2-7d71-411b-9245-5b2616a76a46")
+		)
+		(pin "11"
+			(uuid "abfa9735-85f2-482c-97ec-12ee867276a4")
+		)
+		(pin "12"
+			(uuid "77e0640b-e94e-4680-95d5-10f2d02f05d8")
+		)
+		(pin "13"
+			(uuid "edbcc660-bda0-46d9-99f3-22bf36840362")
+		)
+		(pin "14"
+			(uuid "fe5a8d63-b335-4860-b521-659fde25d2c2")
+		)
+		(pin "15"
+			(uuid "8198239c-cc97-4dfd-9a1f-47c7485a9b7b")
+		)
+		(instances
+			(project "600V-FS-MCU"
+				(path "/ecba41b1-aaea-42ff-974f-d32d31949b5a/56c01f7d-fbb3-4890-a1bf-2494d3c40c85"
+					(reference "U501")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(no_connect (at 66.04 83.82) (uuid "222be54f-4204-4820-932c-c00e88b8ebb5"))
+	(no_connect (at 66.04 96.52) (uuid "f30c2ef2-25e4-427e-9c8f-a7aab8642feb"))
+	(no_connect (at 96.52 96.52) (uuid "6c7076c9-90ce-4017-8ea6-47419cf230fe"))
+	(no_connect (at 96.52 81.28) (uuid "f06ef5ad-ebbf-4211-888f-90ca19c73658"))
+	(no_connect (at 96.52 78.74) (uuid "8f2699e5-0efc-4780-a2a8-864a973067e5"))
+	(no_connect (at 81.28 101.60) (uuid "7c21ec18-b822-4bf8-a724-bcb85a8ef793"))
+	(wire (pts (xy 66.04 78.74) (xy 40.64 78.74)) (stroke (width 0) (type default)) (uuid "b62fa8a8-ab6b-4fc6-90c1-d1c69c7140ff"))
+	(global_label "+HV_DC" (shape input) (at 40.64 78.74 180) (fields_autoplaced no) (effects (font (size 1.27 1.27)) (justify right)) (uuid "51baa6c7-e27f-4f05-995e-0941aa90728d"))
+	(wire (pts (xy 66.04 81.28) (xy 40.64 81.28)) (stroke (width 0) (type default)) (uuid "352cd3f1-e5fc-4d95-887d-6b191293cf0d"))
+	(global_label "HV_GND" (shape input) (at 40.64 81.28 180) (fields_autoplaced no) (effects (font (size 1.27 1.27)) (justify right)) (uuid "6a5f38cf-13e2-4ecc-8c37-e6bfa97e3a23"))
+	(symbol
+		(lib_id "Device:C")
+		(at 30.48 90.17 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced no)
+		(uuid "8f3ca52e-5e18-4b1d-8217-ab038cf18a80")
+		(property "Reference" "C501"
+			(at 23.50 88.90 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "10nF"
+			(at 23.50 91.44 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 30.48 90.17 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" ""
+			(at 30.48 90.17 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Description" ""
+			(at 30.48 90.17 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "1"
+			(uuid "41b8984e-6597-4ccc-8ffe-58a4f3beca89")
+		)
+		(pin "2"
+			(uuid "7c2a01d4-89aa-4d52-a070-6a1334db87c7")
+		)
+		(instances
+			(project "600V-FS-MCU"
+				(path "/ecba41b1-aaea-42ff-974f-d32d31949b5a/56c01f7d-fbb3-4890-a1bf-2494d3c40c85"
+					(reference "C501")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire (pts (xy 66.04 86.36) (xy 30.48 86.36)) (stroke (width 0) (type default)) (uuid "78edad24-b0c2-4295-a18d-b5d86f6daa10"))
+	(wire (pts (xy 30.48 93.98) (xy 30.48 114.30)) (stroke (width 0) (type default)) (uuid "1af6aa99-24fd-40d4-82e9-5b9b63e88849"))
+	(wire (pts (xy 66.04 91.44) (xy 53.34 91.44)) (stroke (width 0) (type default)) (uuid "f429a1d0-1935-4fba-8534-e194379838fc"))
+	(wire (pts (xy 53.34 91.44) (xy 53.34 104.14)) (stroke (width 0) (type default)) (uuid "0059d4ac-bd29-4d7c-9c44-e7a73478f4c0"))
+	(symbol
+		(lib_id "Device:C")
+		(at 43.18 109.22 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced no)
+		(uuid "52b43e4f-e9be-4aa8-b1c1-57bdc4d67d46")
+		(property "Reference" "C502"
+			(at 36.20 107.95 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "100nF"
+			(at 36.20 110.49 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 43.18 109.22 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" ""
+			(at 43.18 109.22 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Description" ""
+			(at 43.18 109.22 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "1"
+			(uuid "4e1ec65c-fb96-4b96-bbf5-143f5f3a8c0e")
+		)
+		(pin "2"
+			(uuid "c5336aad-fa0d-44aa-a56d-28f05bc367c6")
+		)
+		(instances
+			(project "600V-FS-MCU"
+				(path "/ecba41b1-aaea-42ff-974f-d32d31949b5a/56c01f7d-fbb3-4890-a1bf-2494d3c40c85"
+					(reference "C502")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 53.34 109.22 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced no)
+		(uuid "30adc401-004b-4b8e-a682-c9b9f3ea6ae9")
+		(property "Reference" "C503"
+			(at 55.37 107.95 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "1uF"
+			(at 55.37 110.49 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 53.34 109.22 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" ""
+			(at 53.34 109.22 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Description" ""
+			(at 53.34 109.22 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "1"
+			(uuid "f717cdc4-4505-4211-a1a4-7168fb75bee0")
+		)
+		(pin "2"
+			(uuid "73fccf10-39bc-4388-900f-50d41526a668")
+		)
+		(instances
+			(project "600V-FS-MCU"
+				(path "/ecba41b1-aaea-42ff-974f-d32d31949b5a/56c01f7d-fbb3-4890-a1bf-2494d3c40c85"
+					(reference "C503")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire (pts (xy 35.56 104.14) (xy 43.18 104.14)) (stroke (width 0) (type default)) (uuid "af03d3a6-b640-4a30-a5a6-ba5b52c67d76"))
+	(junction (at 43.18 104.14) (diameter 0) (color 0 0 0 0) (uuid "31154244-05c3-4457-9f5e-1121680dce49"))
+	(wire (pts (xy 43.18 104.14) (xy 53.34 104.14)) (stroke (width 0) (type default)) (uuid "dc477399-abb1-402c-936e-e5b21dbbd707"))
+	(wire (pts (xy 43.18 104.14) (xy 43.18 105.41)) (stroke (width 0) (type default)) (uuid "61130a8c-bc2d-4e69-891f-5967af1097db"))
+	(wire (pts (xy 53.34 104.14) (xy 53.34 105.41)) (stroke (width 0) (type default)) (uuid "34e7d540-ae56-4dfb-b7c1-b5395ac6cad8"))
+	(global_label "+5V_HV_ISO" (shape input) (at 35.56 104.14 180) (fields_autoplaced no) (effects (font (size 1.27 1.27)) (justify right)) (uuid "f4bc135d-01fc-4150-b628-c16c861c6d9b"))
+	(wire (pts (xy 66.04 93.98) (xy 60.96 93.98)) (stroke (width 0) (type default)) (uuid "d30f3cd7-c4c5-49a2-98b7-7d410458917e"))
+	(wire (pts (xy 60.96 93.98) (xy 60.96 114.30)) (stroke (width 0) (type default)) (uuid "dbcb9d28-1c02-4929-84ad-98d24d44c859"))
+	(wire (pts (xy 25.40 114.30) (xy 30.48 114.30)) (stroke (width 0) (type default)) (uuid "56a7eb4c-ab25-4efa-936c-6dadd723af03"))
+	(junction (at 30.48 114.30) (diameter 0) (color 0 0 0 0) (uuid "41754b32-1bad-42e9-b90a-8422dc9dce7d"))
+	(wire (pts (xy 30.48 114.30) (xy 43.18 114.30)) (stroke (width 0) (type default)) (uuid "1002e274-8172-4a3f-ad98-741122658a02"))
+	(junction (at 43.18 114.30) (diameter 0) (color 0 0 0 0) (uuid "0aeafde5-94f2-45b7-bf39-4a59781c0142"))
+	(wire (pts (xy 43.18 114.30) (xy 53.34 114.30)) (stroke (width 0) (type default)) (uuid "6ea798e4-f9ae-4b4d-8b6c-105de1d7f90a"))
+	(junction (at 53.34 114.30) (diameter 0) (color 0 0 0 0) (uuid "edfdda8b-7ea5-44ae-8302-618935d912bd"))
+	(wire (pts (xy 53.34 114.30) (xy 60.96 114.30)) (stroke (width 0) (type default)) (uuid "5a66b7d0-5511-4521-8097-730a5f61e2fe"))
+	(wire (pts (xy 43.18 113.03) (xy 43.18 114.30)) (stroke (width 0) (type default)) (uuid "1fe65903-4a74-4a50-b5e3-d594f4c684cd"))
+	(wire (pts (xy 53.34 113.03) (xy 53.34 114.30)) (stroke (width 0) (type default)) (uuid "b8bba8bf-00d5-49ea-a900-c5142eceb5a9"))
+	(global_label "HV_GND" (shape input) (at 25.40 114.30 180) (fields_autoplaced no) (effects (font (size 1.27 1.27)) (justify right)) (uuid "783b6f7a-ffc7-4747-bb5c-f0a8f55e724c"))
+	(wire (pts (xy 96.52 76.20) (xy 96.52 60.96)) (stroke (width 0) (type default)) (uuid "4da20a1b-dc90-469e-b4e5-837b16e07f28"))
+	(wire (pts (xy 96.52 60.96) (xy 104.14 60.96)) (stroke (width 0) (type default)) (uuid "3c055323-ca81-4451-a69c-0f73350733aa"))
+	(junction (at 104.14 60.96) (diameter 0) (color 0 0 0 0) (uuid "8db07957-0b8d-4e47-a99b-316cedc712c7"))
+	(wire (pts (xy 104.14 60.96) (xy 114.30 60.96)) (stroke (width 0) (type default)) (uuid "bd91a32a-c10e-43cd-80b8-726a0e7f5879"))
+	(junction (at 114.30 60.96) (diameter 0) (color 0 0 0 0) (uuid "036c69fc-751f-4c5c-873e-ec7b72af85d2"))
+	(wire (pts (xy 114.30 60.96) (xy 119.38 60.96)) (stroke (width 0) (type default)) (uuid "320dd206-8719-4fed-8248-0e284116fb24"))
+	(global_label "+3V3" (shape input) (at 119.38 60.96 0) (fields_autoplaced no) (effects (font (size 1.27 1.27)) (justify left)) (uuid "6195d3e3-f927-4521-8a62-51b52738bc82"))
+	(symbol
+		(lib_id "Device:C")
+		(at 104.14 66.04 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced no)
+		(uuid "15e8f6bb-5dcb-4bb3-824b-0ae4d94eb777")
+		(property "Reference" "C504"
+			(at 97.16 64.77 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "100nF"
+			(at 97.16 67.31 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 104.14 66.04 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" ""
+			(at 104.14 66.04 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Description" ""
+			(at 104.14 66.04 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "1"
+			(uuid "010dd592-320a-413f-815b-8320cd9f8aaf")
+		)
+		(pin "2"
+			(uuid "96f5c881-20b0-4bef-93a1-41ed8ce5c14d")
+		)
+		(instances
+			(project "600V-FS-MCU"
+				(path "/ecba41b1-aaea-42ff-974f-d32d31949b5a/56c01f7d-fbb3-4890-a1bf-2494d3c40c85"
+					(reference "C504")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 114.30 66.04 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced no)
+		(uuid "4235d533-c7a7-4e06-becc-2986ecf70162")
+		(property "Reference" "C505"
+			(at 116.33 64.77 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "1uF"
+			(at 116.33 67.31 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 114.30 66.04 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" ""
+			(at 114.30 66.04 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Description" ""
+			(at 114.30 66.04 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "1"
+			(uuid "1867854c-6d7e-4ef5-aec2-2ef8b212fa61")
+		)
+		(pin "2"
+			(uuid "bd22d294-4150-444f-bb7c-62a449e87353")
+		)
+		(instances
+			(project "600V-FS-MCU"
+				(path "/ecba41b1-aaea-42ff-974f-d32d31949b5a/56c01f7d-fbb3-4890-a1bf-2494d3c40c85"
+					(reference "C505")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire (pts (xy 104.14 62.23) (xy 104.14 60.96)) (stroke (width 0) (type default)) (uuid "25f0b5c9-f42d-4ab7-8a62-ab0b0aeaf54c"))
+	(wire (pts (xy 114.30 62.23) (xy 114.30 60.96)) (stroke (width 0) (type default)) (uuid "7c80676b-0249-4b39-b02f-a4af7e6397b0"))
+	(wire (pts (xy 104.14 69.85) (xy 104.14 71.12)) (stroke (width 0) (type default)) (uuid "124c0c0e-5d9f-4527-a93d-fdda70d69b3f"))
+	(wire (pts (xy 114.30 69.85) (xy 114.30 71.12)) (stroke (width 0) (type default)) (uuid "996c8227-6211-4304-811b-e2fec69593d3"))
+	(wire (pts (xy 104.14 71.12) (xy 114.30 71.12)) (stroke (width 0) (type default)) (uuid "5c1d9576-7164-4032-86c3-e64f7f7d1638"))
+	(junction (at 114.30 71.12) (diameter 0) (color 0 0 0 0) (uuid "bdb23e01-8754-461c-b8d7-1aeb48593603"))
+	(wire (pts (xy 114.30 71.12) (xy 119.38 71.12)) (stroke (width 0) (type default)) (uuid "5ce7d80a-4fb2-4304-9c7e-369b263147b3"))
+	(global_label "GND" (shape input) (at 119.38 71.12 0) (fields_autoplaced no) (effects (font (size 1.27 1.27)) (justify left)) (uuid "6bb4eaf3-6e39-4f40-b4a1-bac96bc1d4f5"))
+	(wire (pts (xy 96.52 93.98) (xy 104.14 93.98)) (stroke (width 0) (type default)) (uuid "18617d53-afb7-47ed-bec5-b0385a5120cd"))
+	(global_label "GND" (shape input) (at 104.14 93.98 0) (fields_autoplaced no) (effects (font (size 1.27 1.27)) (justify left)) (uuid "57b9c6d1-fbf2-4b5e-aae0-75c8a277106c"))
+	(symbol
+		(lib_id "Custom:TLV9001IDBVR")
+		(at 154.94 86.36 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced no)
+		(uuid "b2c5785a-a682-4c97-9b29-5a5f65fc8282")
+		(property "Reference" "U505"
+			(at 156.21 77.47 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "TLV9001IDBVR"
+			(at 156.21 95.25 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23-5"
+			(at 154.94 86.36 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" ""
+			(at 154.94 86.36 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Description" ""
+			(at 154.94 86.36 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "1"
+			(uuid "6a0926d6-9a96-4e5d-bbf9-651bab99be88")
+		)
+		(pin "2"
+			(uuid "78b28e78-5197-43d3-82b4-2d3dbb84fbbc")
+		)
+		(pin "3"
+			(uuid "286b7a1a-becc-4474-b432-1ea44431517a")
+		)
+		(pin "4"
+			(uuid "0fd5ac2c-09c9-486f-93fe-66d825a54fab")
+		)
+		(pin "5"
+			(uuid "213aa9be-59a4-405d-89ef-8cff4ab1d18c")
+		)
+		(instances
+			(project "600V-FS-MCU"
+				(path "/ecba41b1-aaea-42ff-974f-d32d31949b5a/56c01f7d-fbb3-4890-a1bf-2494d3c40c85"
+					(reference "U505")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 123.19 83.82 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced no)
+		(uuid "15dfcfb3-de94-481a-8968-8f30d269a488")
+		(property "Reference" "R501"
+			(at 118.11 81.28 270)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "10k"
+			(at 124.46 81.28 270)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 123.19 83.82 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" ""
+			(at 123.19 83.82 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Description" ""
+			(at 123.19 83.82 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "1"
+			(uuid "63ff14b0-866a-4385-b81b-f71fe836cd2f")
+		)
+		(pin "2"
+			(uuid "5f40fcdc-a110-491a-89cf-d2b7ff22f34e")
+		)
+		(instances
+			(project "600V-FS-MCU"
+				(path "/ecba41b1-aaea-42ff-974f-d32d31949b5a/56c01f7d-fbb3-4890-a1bf-2494d3c40c85"
+					(reference "R501")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire (pts (xy 96.52 83.82) (xy 119.38 83.82)) (stroke (width 0) (type default)) (uuid "333ae422-d9bc-4ae8-83e7-056648ad6f13"))
+	(wire (pts (xy 127.00 83.82) (xy 134.62 83.82)) (stroke (width 0) (type default)) (uuid "b60f5fa2-b0b0-4927-af8b-42b8b7d00588"))
+	(junction (at 134.62 83.82) (diameter 0) (color 0 0 0 0) (uuid "42f1b4dd-34cc-4a17-a473-c1875c525035"))
+	(wire (pts (xy 134.62 83.82) (xy 144.78 83.82)) (stroke (width 0) (type default)) (uuid "64544647-3cd3-4baa-a5c3-b1ff00d18043"))
+	(symbol
+		(lib_id "Device:R")
+		(at 134.62 74.93 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced no)
+		(uuid "7b0614e0-7317-4b39-bf95-703b05000e1e")
+		(property "Reference" "R502"
+			(at 136.65 73.66 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "15k"
+			(at 136.65 76.20 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 134.62 74.93 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" ""
+			(at 134.62 74.93 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Description" ""
+			(at 134.62 74.93 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "1"
+			(uuid "2049ab87-4cba-4c75-9018-4162cf5118ff")
+		)
+		(pin "2"
+			(uuid "3d62b7d4-db64-454f-871c-a08ce5c1cffd")
+		)
+		(instances
+			(project "600V-FS-MCU"
+				(path "/ecba41b1-aaea-42ff-974f-d32d31949b5a/56c01f7d-fbb3-4890-a1bf-2494d3c40c85"
+					(reference "R502")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire (pts (xy 134.62 83.82) (xy 134.62 78.74)) (stroke (width 0) (type default)) (uuid "5ed3f9f8-f96d-42b9-a000-da0616c1963a"))
+	(wire (pts (xy 134.62 71.12) (xy 134.62 68.58)) (stroke (width 0) (type default)) (uuid "7e34dbdc-734d-4c6a-922e-a6e6d9c8621c"))
+	(global_label "GND" (shape input) (at 134.62 68.58 0) (fields_autoplaced no) (effects (font (size 1.27 1.27)) (justify left)) (uuid "17617c38-9f76-43e4-af15-952400a88ec7"))
+	(symbol
+		(lib_id "Device:R")
+		(at 123.19 88.90 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced no)
+		(uuid "a620157a-46dc-443d-8f11-afae79c8693b")
+		(property "Reference" "R503"
+			(at 118.11 92.08 270)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "10k"
+			(at 124.46 92.08 270)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 123.19 88.90 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" ""
+			(at 123.19 88.90 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Description" ""
+			(at 123.19 88.90 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "1"
+			(uuid "24c6510c-18da-4480-8afb-5dc9c16a6863")
+		)
+		(pin "2"
+			(uuid "edaec110-b42b-4934-9da5-69cb7ded9460")
+		)
+		(instances
+			(project "600V-FS-MCU"
+				(path "/ecba41b1-aaea-42ff-974f-d32d31949b5a/56c01f7d-fbb3-4890-a1bf-2494d3c40c85"
+					(reference "R503")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire (pts (xy 96.52 88.90) (xy 119.38 88.90)) (stroke (width 0) (type default)) (uuid "833bc78e-a5b7-4bc5-8b10-962c1c89053b"))
+	(wire (pts (xy 127.00 88.90) (xy 134.62 88.90)) (stroke (width 0) (type default)) (uuid "7c692624-1152-4134-aaaf-fdd062adf6af"))
+	(junction (at 134.62 88.90) (diameter 0) (color 0 0 0 0) (uuid "c47e28e0-f1f0-4d63-a2ec-af7196c2e52a"))
+	(wire (pts (xy 134.62 88.90) (xy 144.78 88.90)) (stroke (width 0) (type default)) (uuid "c9c9bc41-dbd6-4740-a155-60d52878f58f"))
+	(symbol
+		(lib_id "Device:R")
+		(at 153.67 106.68 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced no)
+		(uuid "e29e5110-a74d-4ec5-b1b8-c72188a27d8f")
+		(property "Reference" "R504"
+			(at 148.59 109.86 270)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "15k"
+			(at 154.94 109.86 270)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 153.67 106.68 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" ""
+			(at 153.67 106.68 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Description" ""
+			(at 153.67 106.68 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "1"
+			(uuid "b0eed372-e079-4db0-b267-576e7ec5680f")
+		)
+		(pin "2"
+			(uuid "5361a2d2-342e-4b28-9ba4-db18c3596395")
+		)
+		(instances
+			(project "600V-FS-MCU"
+				(path "/ecba41b1-aaea-42ff-974f-d32d31949b5a/56c01f7d-fbb3-4890-a1bf-2494d3c40c85"
+					(reference "R504")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire (pts (xy 134.62 88.90) (xy 134.62 106.68)) (stroke (width 0) (type default)) (uuid "e25c58d5-4a85-4ed8-9dc4-445994e01a33"))
+	(wire (pts (xy 134.62 106.68) (xy 149.86 106.68)) (stroke (width 0) (type default)) (uuid "a9ffbc62-71aa-4e50-b1e2-f44c635e966c"))
+	(wire (pts (xy 157.48 106.68) (xy 170.18 106.68)) (stroke (width 0) (type default)) (uuid "503df30a-dfb8-4202-bc09-91426f7260c3"))
+	(wire (pts (xy 170.18 106.68) (xy 170.18 86.36)) (stroke (width 0) (type default)) (uuid "8145df77-0416-4c51-8580-61a66aaa0aa4"))
+	(wire (pts (xy 154.94 96.52) (xy 154.94 99.06)) (stroke (width 0) (type default)) (uuid "e74403a8-c3be-49f6-823d-56c956c978a1"))
+	(wire (pts (xy 154.94 99.06) (xy 157.48 99.06)) (stroke (width 0) (type default)) (uuid "eb402c61-32df-4d0c-bcac-a4911fdc90e4"))
+	(global_label "GND" (shape input) (at 157.48 99.06 0) (fields_autoplaced no) (effects (font (size 1.27 1.27)) (justify left)) (uuid "5ebd50dd-83be-48b2-a8cc-6328265e0e55"))
+	(wire (pts (xy 154.94 76.20) (xy 154.94 63.50)) (stroke (width 0) (type default)) (uuid "996933a2-94ec-4745-a32e-e55c56fd0ddc"))
+	(wire (pts (xy 154.94 63.50) (xy 162.56 63.50)) (stroke (width 0) (type default)) (uuid "55a1b2d3-a5e0-47ab-bc85-6fdcbd45b1d7"))
+	(junction (at 162.56 63.50) (diameter 0) (color 0 0 0 0) (uuid "fc695c74-b935-4b6d-9fb5-9e0f22138d79"))
+	(wire (pts (xy 162.56 63.50) (xy 167.64 63.50)) (stroke (width 0) (type default)) (uuid "238d7baa-7531-44e7-873f-c96f37f4ec41"))
+	(global_label "+3V3" (shape input) (at 167.64 63.50 0) (fields_autoplaced no) (effects (font (size 1.27 1.27)) (justify left)) (uuid "7886d152-25e5-4956-ac0a-390efb2bf356"))
+	(symbol
+		(lib_id "Device:C")
+		(at 162.56 68.58 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced no)
+		(uuid "e3099c09-394a-4686-8378-fb84db43143f")
+		(property "Reference" "C506"
+			(at 164.59 67.31 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "100nF"
+			(at 164.59 69.85 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 162.56 68.58 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" ""
+			(at 162.56 68.58 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Description" ""
+			(at 162.56 68.58 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "1"
+			(uuid "b178f077-e017-49f4-931f-c7fea550d00a")
+		)
+		(pin "2"
+			(uuid "2f22ae1b-3397-42a9-93c9-3589dd4d114a")
+		)
+		(instances
+			(project "600V-FS-MCU"
+				(path "/ecba41b1-aaea-42ff-974f-d32d31949b5a/56c01f7d-fbb3-4890-a1bf-2494d3c40c85"
+					(reference "C506")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire (pts (xy 162.56 64.77) (xy 162.56 63.50)) (stroke (width 0) (type default)) (uuid "bbe95dfe-1112-4e30-9ab8-84188a3b3f03"))
+	(wire (pts (xy 162.56 72.39) (xy 162.56 73.66)) (stroke (width 0) (type default)) (uuid "ba4509c1-622a-498c-abd9-5e4a855dd20e"))
+	(wire (pts (xy 162.56 73.66) (xy 167.64 73.66)) (stroke (width 0) (type default)) (uuid "4a59932e-2805-4d72-8f61-d7f2c0aa72da"))
+	(global_label "GND" (shape input) (at 167.64 73.66 0) (fields_autoplaced no) (effects (font (size 1.27 1.27)) (justify left)) (uuid "e9f849bd-e1ab-49d2-9f73-c773ce77bcbf"))
+	(symbol
+		(lib_id "Device:R")
+		(at 176.53 86.36 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced no)
+		(uuid "3b5b4228-b182-47de-8cbf-7539a9a68d2a")
+		(property "Reference" "R505"
+			(at 171.45 83.82 270)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "100R"
+			(at 177.80 83.82 270)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 176.53 86.36 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" ""
+			(at 176.53 86.36 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Description" ""
+			(at 176.53 86.36 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "1"
+			(uuid "123fb7e5-3bc9-41e3-b1a2-b0eb9d1a6f5d")
+		)
+		(pin "2"
+			(uuid "2751090d-9d55-4ed7-ae31-5f4a5b535003")
+		)
+		(instances
+			(project "600V-FS-MCU"
+				(path "/ecba41b1-aaea-42ff-974f-d32d31949b5a/56c01f7d-fbb3-4890-a1bf-2494d3c40c85"
+					(reference "R505")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire (pts (xy 165.10 86.36) (xy 170.18 86.36)) (stroke (width 0) (type default)) (uuid "10bae6af-3a3f-4687-9768-f19bcf154c7a"))
+	(junction (at 170.18 86.36) (diameter 0) (color 0 0 0 0) (uuid "a627113a-6976-4311-8f93-0748b4a40969"))
+	(wire (pts (xy 170.18 86.36) (xy 172.72 86.36)) (stroke (width 0) (type default)) (uuid "60a25ddb-128f-4358-b971-fc6e63a8fcca"))
+	(wire (pts (xy 180.34 86.36) (xy 185.42 86.36)) (stroke (width 0) (type default)) (uuid "1c15e393-559c-4ce9-bc5c-b3f49e61c44f"))
+	(junction (at 185.42 86.36) (diameter 0) (color 0 0 0 0) (uuid "1ff9a2d8-4e24-4353-9764-d7c53d9005e3"))
+	(wire (pts (xy 185.42 86.36) (xy 190.50 86.36)) (stroke (width 0) (type default)) (uuid "6785007b-8816-4073-9d92-062156169713"))
+	(global_label "ADC_VDC" (shape output) (at 190.50 86.36 0) (fields_autoplaced no) (effects (font (size 1.27 1.27)) (justify left)) (uuid "a308c1fc-4f49-4372-9d61-c91ac6cebd5b"))
+	(symbol
+		(lib_id "Device:C")
+		(at 185.42 92.71 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced no)
+		(uuid "c99a8811-117d-411c-9848-26774d7e42b2")
+		(property "Reference" "C507"
+			(at 187.45 91.44 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "1nF"
+			(at 187.45 93.98 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 185.42 92.71 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" ""
+			(at 185.42 92.71 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Description" ""
+			(at 185.42 92.71 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "1"
+			(uuid "b4feb7cc-d2cb-4204-9011-4637de54d78f")
+		)
+		(pin "2"
+			(uuid "ffe1d4ce-12cf-4a16-a766-12a39e4edcfa")
+		)
+		(instances
+			(project "600V-FS-MCU"
+				(path "/ecba41b1-aaea-42ff-974f-d32d31949b5a/56c01f7d-fbb3-4890-a1bf-2494d3c40c85"
+					(reference "C507")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire (pts (xy 185.42 86.36) (xy 185.42 88.90)) (stroke (width 0) (type default)) (uuid "83537067-36b4-444a-a8f9-f20849e68530"))
+	(wire (pts (xy 185.42 96.52) (xy 185.42 99.06)) (stroke (width 0) (type default)) (uuid "93b55e38-87ac-4f7f-a6e8-fde7fcc4d93e"))
+	(global_label "GND" (shape input) (at 185.42 99.06 0) (fields_autoplaced no) (effects (font (size 1.27 1.27)) (justify left)) (uuid "983a4713-9a4e-43b1-9859-6bdc7ee2c588"))
+	(text "2U. PHASE U ISOLATED SHUNT CURRENT SENSING (U502 AMC1302 + U506 TLV9001, Gain 0.75 V/V + 1.65V -> ADC_IU)" (exclude_from_sim no) (at 20.32 160.02 0) (effects (font (size 1.8 1.8) (bold yes)) (justify left)) (uuid "e354986e-9465-409d-8cab-cf4f13a69949")) 
+	(symbol
+		(lib_id "Custom:AMC1302DWVR")
+		(at 81.28 203.20 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced no)
+		(uuid "237f0f9e-6653-44e7-9d4b-7278c04dd01a")
+		(property "Reference" "U502"
+			(at 76.20 193.04 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "AMC1302DWVR"
+			(at 73.66 213.36 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Custom:TI_DWV0008A_SOIC-8-Wide"
+			(at 81.28 203.20 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" ""
+			(at 81.28 203.20 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Description" ""
+			(at 81.28 203.20 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "1"
+			(uuid "c21e0a47-8792-4a52-9e5e-32ec832e5172")
+		)
+		(pin "2"
+			(uuid "935409e6-ccff-4fd9-ac2a-440138d85d7e")
+		)
+		(pin "3"
+			(uuid "c9264bd0-4a8c-4ede-bda5-f3f395348a00")
+		)
+		(pin "4"
+			(uuid "9376fb5b-b2a0-4a24-9d7a-a75c149bfba1")
+		)
+		(pin "5"
+			(uuid "bee3e52a-8eb3-4f5d-be51-b2f48c0db945")
+		)
+		(pin "6"
+			(uuid "433f3809-1865-4a7f-9261-e524a2aad17e")
+		)
+		(pin "7"
+			(uuid "92b2eb27-fb34-49fe-a0b7-ca1a803faf21")
+		)
+		(pin "8"
+			(uuid "a302fb33-0ab6-45ed-a71a-2e993982afdb")
+		)
+		(instances
+			(project "600V-FS-MCU"
+				(path "/ecba41b1-aaea-42ff-974f-d32d31949b5a/56c01f7d-fbb3-4890-a1bf-2494d3c40c85"
+					(reference "U502")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire (pts (xy 68.58 198.12) (xy 66.04 198.12)) (stroke (width 0) (type default)) (uuid "8f564c25-0427-4329-ac9e-ce2f6502a904"))
+	(wire (pts (xy 66.04 198.12) (xy 66.04 180.34)) (stroke (width 0) (type default)) (uuid "16a44d4b-57bb-4d30-a9db-1593bc608432"))
+	(wire (pts (xy 66.04 180.34) (xy 60.96 180.34)) (stroke (width 0) (type default)) (uuid "919b378a-891a-4523-b21f-c6e402856c7c"))
+	(junction (at 60.96 180.34) (diameter 0) (color 0 0 0 0) (uuid "0321965e-1758-4bc5-bc9f-5a252ffc6f98"))
+	(wire (pts (xy 60.96 180.34) (xy 53.34 180.34)) (stroke (width 0) (type default)) (uuid "1a8a9ef5-26c0-47b3-a7e6-99383ef3a95e"))
+	(junction (at 53.34 180.34) (diameter 0) (color 0 0 0 0) (uuid "804e7856-4dac-4ed8-8854-ea1b4058cfaa"))
+	(wire (pts (xy 53.34 180.34) (xy 45.72 180.34)) (stroke (width 0) (type default)) (uuid "3b10510e-35db-4ce8-8ab4-d54d2f98d306"))
+	(global_label "+5V_HV_ISO" (shape input) (at 45.72 180.34 180) (fields_autoplaced no) (effects (font (size 1.27 1.27)) (justify right)) (uuid "92fc1f5d-ac71-4b42-aa6e-d4dc67583309"))
+	(symbol
+		(lib_id "Device:C")
+		(at 53.34 185.42 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced no)
+		(uuid "b4f46a3d-93ca-4c12-b927-67040e822880")
+		(property "Reference" "C509"
+			(at 46.36 184.15 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "100nF"
+			(at 46.36 186.69 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 53.34 185.42 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" ""
+			(at 53.34 185.42 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Description" ""
+			(at 53.34 185.42 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "1"
+			(uuid "40b2fb43-35d9-47bf-9779-af62ca68d198")
+		)
+		(pin "2"
+			(uuid "c18af345-dbdc-40d2-9cff-31876c7cbbd6")
+		)
+		(instances
+			(project "600V-FS-MCU"
+				(path "/ecba41b1-aaea-42ff-974f-d32d31949b5a/56c01f7d-fbb3-4890-a1bf-2494d3c40c85"
+					(reference "C509")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 60.96 185.42 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced no)
+		(uuid "64e791d4-f63e-4220-9baf-4134f29157d9")
+		(property "Reference" "C510"
+			(at 62.99 184.15 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "1uF"
+			(at 62.99 186.69 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 60.96 185.42 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" ""
+			(at 60.96 185.42 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Description" ""
+			(at 60.96 185.42 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "1"
+			(uuid "b58ba4b1-a144-4633-bbee-99b567fca758")
+		)
+		(pin "2"
+			(uuid "6b2118c8-342d-409f-9ca5-ec7643b0af39")
+		)
+		(instances
+			(project "600V-FS-MCU"
+				(path "/ecba41b1-aaea-42ff-974f-d32d31949b5a/56c01f7d-fbb3-4890-a1bf-2494d3c40c85"
+					(reference "C510")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire (pts (xy 53.34 181.61) (xy 53.34 180.34)) (stroke (width 0) (type default)) (uuid "833baaf2-781f-48da-b8d9-6d5ae4af739a"))
+	(wire (pts (xy 60.96 181.61) (xy 60.96 180.34)) (stroke (width 0) (type default)) (uuid "de8a14a9-5392-449a-81f9-6e5a7a693b3e"))
+	(wire (pts (xy 53.34 189.23) (xy 53.34 190.50)) (stroke (width 0) (type default)) (uuid "bd069db2-d24a-428a-a6e9-8b0bc5a74efa"))
+	(wire (pts (xy 60.96 189.23) (xy 60.96 190.50)) (stroke (width 0) (type default)) (uuid "87e18b36-f1b3-4a4c-abb8-5c0cc35bd257"))
+	(wire (pts (xy 60.96 190.50) (xy 53.34 190.50)) (stroke (width 0) (type default)) (uuid "c2f06920-55cc-4cf8-bc19-bb9be8728d1e"))
+	(junction (at 53.34 190.50) (diameter 0) (color 0 0 0 0) (uuid "0b8764e8-39b2-46c6-ad27-458e6b7536e9"))
+	(wire (pts (xy 53.34 190.50) (xy 45.72 190.50)) (stroke (width 0) (type default)) (uuid "6bf7fc05-904b-4ac8-81dc-bb9b8884cec1"))
+	(global_label "HV_GND" (shape input) (at 45.72 190.50 180) (fields_autoplaced no) (effects (font (size 1.27 1.27)) (justify right)) (uuid "26104f0d-0f37-43e4-afec-c74104c22cbe"))
+	(wire (pts (xy 68.58 208.28) (xy 66.04 208.28)) (stroke (width 0) (type default)) (uuid "6a2ca0dd-88a7-462e-892f-ad03269a9be4"))
+	(wire (pts (xy 66.04 208.28) (xy 66.04 218.44)) (stroke (width 0) (type default)) (uuid "41fd850d-c73d-4d8c-8e82-2f092c9ba2cd"))
+	(wire (pts (xy 66.04 218.44) (xy 58.42 218.44)) (stroke (width 0) (type default)) (uuid "5ebf8990-5854-4a13-9218-492e60819dfc"))
+	(global_label "HV_GND" (shape input) (at 58.42 218.44 180) (fields_autoplaced no) (effects (font (size 1.27 1.27)) (justify right)) (uuid "798c6f97-7274-4b46-bbf0-2d92f857d2a6"))
+	(symbol
+		(lib_id "Device:C")
+		(at 55.88 203.20 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced no)
+		(uuid "eb948f39-acab-4319-b855-6bb39317b904")
+		(property "Reference" "C508"
+			(at 47.62 203.20 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "10nF"
+			(at 58.42 203.20 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 55.88 203.20 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" ""
+			(at 55.88 203.20 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Description" ""
+			(at 55.88 203.20 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "1"
+			(uuid "c476be10-4b8d-409f-bce5-5fe4d3bccd0b")
+		)
+		(pin "2"
+			(uuid "dbea0526-5b27-43bd-8523-77d5d8dd42d8")
+		)
+		(instances
+			(project "600V-FS-MCU"
+				(path "/ecba41b1-aaea-42ff-974f-d32d31949b5a/56c01f7d-fbb3-4890-a1bf-2494d3c40c85"
+					(reference "C508")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 39.37 200.66 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced no)
+		(uuid "b749b90f-c9af-4fac-b23f-73dce6101a0c")
+		(property "Reference" "R506"
+			(at 34.29 198.12 270)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "10R"
+			(at 40.64 198.12 270)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 39.37 200.66 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" ""
+			(at 39.37 200.66 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Description" ""
+			(at 39.37 200.66 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "1"
+			(uuid "7462de03-fdbb-48f7-ba72-fcb71df75a3c")
+		)
+		(pin "2"
+			(uuid "d387aade-0c9f-413a-8770-33e59ef61284")
+		)
+		(instances
+			(project "600V-FS-MCU"
+				(path "/ecba41b1-aaea-42ff-974f-d32d31949b5a/56c01f7d-fbb3-4890-a1bf-2494d3c40c85"
+					(reference "R506")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 39.37 205.74 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced no)
+		(uuid "cee3ff02-b246-4e9e-a054-e334fda35f43")
+		(property "Reference" "R507"
+			(at 34.29 208.92 270)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "10R"
+			(at 40.64 208.92 270)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 39.37 205.74 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" ""
+			(at 39.37 205.74 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Description" ""
+			(at 39.37 205.74 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "1"
+			(uuid "ed418f53-27ad-4c04-ae2c-b01c110d14cb")
+		)
+		(pin "2"
+			(uuid "664ae366-5095-40b4-8840-461156072066")
+		)
+		(instances
+			(project "600V-FS-MCU"
+				(path "/ecba41b1-aaea-42ff-974f-d32d31949b5a/56c01f7d-fbb3-4890-a1bf-2494d3c40c85"
+					(reference "R507")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire (pts (xy 30.48 200.66) (xy 35.56 200.66)) (stroke (width 0) (type default)) (uuid "50eb7170-f400-4888-a470-ecb28430def4"))
+	(wire (pts (xy 43.18 200.66) (xy 55.88 200.66)) (stroke (width 0) (type default)) (uuid "209a1dd7-ae8b-4349-a142-deeedcd5b417"))
+	(junction (at 55.88 200.66) (diameter 0) (color 0 0 0 0) (uuid "13ecff79-c690-4277-9bd8-ae7be7f15ba7"))
+	(wire (pts (xy 55.88 200.66) (xy 68.58 200.66)) (stroke (width 0) (type default)) (uuid "9a478d08-e4a5-491b-8987-6b1184338fda"))
+	(wire (pts (xy 55.88 200.66) (xy 55.88 199.39)) (stroke (width 0) (type default)) (uuid "707e9866-3f5b-4933-8b91-91872e84a485"))
+	(global_label "SHUNT_U_P" (shape input) (at 30.48 200.66 180) (fields_autoplaced no) (effects (font (size 1.27 1.27)) (justify right)) (uuid "dc087952-3647-413f-955d-7d4d4ce2b802"))
+	(wire (pts (xy 30.48 205.74) (xy 35.56 205.74)) (stroke (width 0) (type default)) (uuid "8eddae0b-f507-46bd-b21f-21d77662a987"))
+	(wire (pts (xy 43.18 205.74) (xy 55.88 205.74)) (stroke (width 0) (type default)) (uuid "0af2cfd8-d6f3-45b4-8e8a-0d928db14b70"))
+	(junction (at 55.88 205.74) (diameter 0) (color 0 0 0 0) (uuid "7f5df01a-e826-44eb-8ca0-cb5ff1d23541"))
+	(wire (pts (xy 55.88 205.74) (xy 68.58 205.74)) (stroke (width 0) (type default)) (uuid "6708fc5f-f979-4f5b-ad65-789d9430357e"))
+	(wire (pts (xy 55.88 205.74) (xy 55.88 207.01)) (stroke (width 0) (type default)) (uuid "24396399-524c-4b19-8d43-032bdd473627"))
+	(global_label "SHUNT_U_N" (shape input) (at 30.48 205.74 180) (fields_autoplaced no) (effects (font (size 1.27 1.27)) (justify right)) (uuid "e9384255-5f58-4c21-945e-4f5e3a3dbeb1"))
+	(wire (pts (xy 93.98 198.12) (xy 96.52 198.12)) (stroke (width 0) (type default)) (uuid "04215af4-5799-4a23-b07a-e570931f2085"))
+	(wire (pts (xy 96.52 198.12) (xy 96.52 180.34)) (stroke (width 0) (type default)) (uuid "6082e678-c654-42eb-904d-e69e6c9ae33a"))
+	(wire (pts (xy 96.52 180.34) (xy 104.14 180.34)) (stroke (width 0) (type default)) (uuid "3439dfc8-6f45-424c-a4a0-e6b5f653c098"))
+	(junction (at 104.14 180.34) (diameter 0) (color 0 0 0 0) (uuid "93396da8-517b-4366-808b-08a5d0cda238"))
+	(wire (pts (xy 104.14 180.34) (xy 111.76 180.34)) (stroke (width 0) (type default)) (uuid "2baad8e9-f017-4fe1-8096-e92ab0c1907a"))
+	(global_label "+3V3" (shape input) (at 111.76 180.34 0) (fields_autoplaced no) (effects (font (size 1.27 1.27)) (justify left)) (uuid "f8068713-fa49-432e-9267-0fa16fd45fe2"))
+	(symbol
+		(lib_id "Device:C")
+		(at 104.14 185.42 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced no)
+		(uuid "364d5c3f-5428-46ab-baca-97f162cb9659")
+		(property "Reference" "C511"
+			(at 106.17 184.15 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "100nF"
+			(at 106.17 186.69 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 104.14 185.42 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" ""
+			(at 104.14 185.42 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Description" ""
+			(at 104.14 185.42 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "1"
+			(uuid "1f609953-5624-4d2f-aca1-87efdf4a7c10")
+		)
+		(pin "2"
+			(uuid "feebc768-f805-46f4-ba41-63b31f607ffc")
+		)
+		(instances
+			(project "600V-FS-MCU"
+				(path "/ecba41b1-aaea-42ff-974f-d32d31949b5a/56c01f7d-fbb3-4890-a1bf-2494d3c40c85"
+					(reference "C511")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire (pts (xy 104.14 181.61) (xy 104.14 180.34)) (stroke (width 0) (type default)) (uuid "48922316-a15d-41c3-a155-812593ce5cae"))
+	(wire (pts (xy 104.14 189.23) (xy 104.14 190.50)) (stroke (width 0) (type default)) (uuid "379d6d32-9bc1-4b7e-aacd-e6ec9a3844b6"))
+	(wire (pts (xy 104.14 190.50) (xy 111.76 190.50)) (stroke (width 0) (type default)) (uuid "c67dd185-325a-4003-b752-a537c99423aa"))
+	(global_label "GND" (shape input) (at 111.76 190.50 0) (fields_autoplaced no) (effects (font (size 1.27 1.27)) (justify left)) (uuid "e181f46a-40f4-4ac3-b99d-7265679e4867"))
+	(wire (pts (xy 93.98 208.28) (xy 96.52 208.28)) (stroke (width 0) (type default)) (uuid "53185c30-e48d-430d-867b-bc18674f72a1"))
+	(wire (pts (xy 96.52 208.28) (xy 96.52 215.90)) (stroke (width 0) (type default)) (uuid "1a9a3213-c5e1-4777-9dbb-8519332a318b"))
+	(wire (pts (xy 96.52 215.90) (xy 101.60 215.90)) (stroke (width 0) (type default)) (uuid "df5ab78e-b0f4-442d-9649-30cec0ddc785"))
+	(global_label "GND" (shape input) (at 101.60 215.90 0) (fields_autoplaced no) (effects (font (size 1.27 1.27)) (justify left)) (uuid "0462a3b1-1b2d-4875-8b64-41c978835f85"))
+	(symbol
+		(lib_id "Custom:TLV9001IDBVR")
+		(at 154.94 203.20 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced no)
+		(uuid "125f135d-c396-47fb-b9dd-fe877a3cc809")
+		(property "Reference" "U506"
+			(at 156.21 194.31 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "TLV9001IDBVR"
+			(at 156.21 212.09 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23-5"
+			(at 154.94 203.20 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" ""
+			(at 154.94 203.20 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Description" ""
+			(at 154.94 203.20 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "1"
+			(uuid "036a0c72-351e-4d1d-b223-d5dc41db9eb6")
+		)
+		(pin "2"
+			(uuid "af736002-4e79-4b6d-a715-12cf56af981c")
+		)
+		(pin "3"
+			(uuid "048f380d-3532-4809-ae39-c0b3d8e3098c")
+		)
+		(pin "4"
+			(uuid "008603af-20ab-4674-babe-7af21087f818")
+		)
+		(pin "5"
+			(uuid "09d310f6-cb5b-487e-9172-a89cb27f02da")
+		)
+		(instances
+			(project "600V-FS-MCU"
+				(path "/ecba41b1-aaea-42ff-974f-d32d31949b5a/56c01f7d-fbb3-4890-a1bf-2494d3c40c85"
+					(reference "U506")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 118.11 200.66 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced no)
+		(uuid "2bb202ae-1437-4adb-a7d6-c242ed048b7f")
+		(property "Reference" "R508"
+			(at 113.03 198.12 270)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "20k"
+			(at 119.38 198.12 270)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 118.11 200.66 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" ""
+			(at 118.11 200.66 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Description" ""
+			(at 118.11 200.66 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "1"
+			(uuid "e35e4903-33c8-449a-adb9-83a44c195e60")
+		)
+		(pin "2"
+			(uuid "c111df82-b6a0-4cbd-9d09-f823b96ea780")
+		)
+		(instances
+			(project "600V-FS-MCU"
+				(path "/ecba41b1-aaea-42ff-974f-d32d31949b5a/56c01f7d-fbb3-4890-a1bf-2494d3c40c85"
+					(reference "R508")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire (pts (xy 93.98 200.66) (xy 114.30 200.66)) (stroke (width 0) (type default)) (uuid "f9cd952e-906b-4ad3-b117-b6d10d51c269"))
+	(wire (pts (xy 121.92 200.66) (xy 129.54 200.66)) (stroke (width 0) (type default)) (uuid "9b9c9c23-228a-4b19-9ba0-2b39a0e902ea"))
+	(junction (at 129.54 200.66) (diameter 0) (color 0 0 0 0) (uuid "02ca8024-3d2d-4495-b7c3-74b1c9205787"))
+	(wire (pts (xy 129.54 200.66) (xy 137.16 200.66)) (stroke (width 0) (type default)) (uuid "b14a4d49-9edb-4bc6-9470-86165bba2565"))
+	(junction (at 137.16 200.66) (diameter 0) (color 0 0 0 0) (uuid "f456aa69-ea2b-4007-9c69-074f8943bf90"))
+	(wire (pts (xy 137.16 200.66) (xy 144.78 200.66)) (stroke (width 0) (type default)) (uuid "2509dff9-ea36-4848-8661-5db6ba8056c6"))
+	(symbol
+		(lib_id "Device:R")
+		(at 129.54 191.77 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced no)
+		(uuid "4984873b-2d3a-40cc-a55c-1d45572be512")
+		(property "Reference" "R509"
+			(at 131.57 190.50 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "30k"
+			(at 131.57 193.04 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 129.54 191.77 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" ""
+			(at 129.54 191.77 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Description" ""
+			(at 129.54 191.77 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "1"
+			(uuid "1f7b6820-131a-4791-845a-02e985551d90")
+		)
+		(pin "2"
+			(uuid "71e04515-5ae0-4043-8124-b9a7781ae99e")
+		)
+		(instances
+			(project "600V-FS-MCU"
+				(path "/ecba41b1-aaea-42ff-974f-d32d31949b5a/56c01f7d-fbb3-4890-a1bf-2494d3c40c85"
+					(reference "R509")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire (pts (xy 129.54 200.66) (xy 129.54 195.58)) (stroke (width 0) (type default)) (uuid "76d34fc2-8122-425b-933f-32268b8416b4"))
+	(wire (pts (xy 129.54 187.96) (xy 129.54 185.42)) (stroke (width 0) (type default)) (uuid "a87f3093-5754-4890-b5c7-1b54275c7ed7"))
+	(global_label "+3V3" (shape input) (at 129.54 185.42 0) (fields_autoplaced no) (effects (font (size 1.27 1.27)) (justify left)) (uuid "3463e0d6-b038-423b-a48f-ee8567b091b4"))
+	(symbol
+		(lib_id "Device:R")
+		(at 137.16 214.63 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced no)
+		(uuid "63b2df2d-41cd-4fc9-b0b3-283ff9b665f3")
+		(property "Reference" "R510"
+			(at 139.19 213.36 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "30k"
+			(at 139.19 215.90 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 137.16 214.63 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" ""
+			(at 137.16 214.63 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Description" ""
+			(at 137.16 214.63 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "1"
+			(uuid "a20d2462-722d-4d46-aa62-e576290c0b0d")
+		)
+		(pin "2"
+			(uuid "15a1781e-2e63-4ad8-8402-05412ab0cc29")
+		)
+		(instances
+			(project "600V-FS-MCU"
+				(path "/ecba41b1-aaea-42ff-974f-d32d31949b5a/56c01f7d-fbb3-4890-a1bf-2494d3c40c85"
+					(reference "R510")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire (pts (xy 137.16 200.66) (xy 137.16 210.82)) (stroke (width 0) (type default)) (uuid "5db3a535-152e-431e-8f05-b6fa4e65ab7f"))
+	(wire (pts (xy 137.16 218.44) (xy 137.16 220.98)) (stroke (width 0) (type default)) (uuid "c15e4314-ecae-4245-b8a6-d5c13fabb6e6"))
+	(global_label "GND" (shape input) (at 137.16 220.98 0) (fields_autoplaced no) (effects (font (size 1.27 1.27)) (justify left)) (uuid "c5f766fa-89f0-49f6-8bcd-4aea62df2c48"))
+	(symbol
+		(lib_id "Device:R")
+		(at 118.11 205.74 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced no)
+		(uuid "7a465394-abe6-479b-8080-8cd6f097bbc3")
+		(property "Reference" "R511"
+			(at 113.03 208.92 270)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "20k"
+			(at 119.38 208.92 270)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 118.11 205.74 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" ""
+			(at 118.11 205.74 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Description" ""
+			(at 118.11 205.74 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "1"
+			(uuid "62b027e5-64d2-4a08-bd7f-5fa83d2efbf7")
+		)
+		(pin "2"
+			(uuid "c69ff89c-6a87-4f19-9bbe-366eb94609ab")
+		)
+		(instances
+			(project "600V-FS-MCU"
+				(path "/ecba41b1-aaea-42ff-974f-d32d31949b5a/56c01f7d-fbb3-4890-a1bf-2494d3c40c85"
+					(reference "R511")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire (pts (xy 93.98 205.74) (xy 114.30 205.74)) (stroke (width 0) (type default)) (uuid "4778d4a3-c535-4bdd-8382-ab6cafb0ee5d"))
+	(wire (pts (xy 121.92 205.74) (xy 127.00 205.74)) (stroke (width 0) (type default)) (uuid "b4227dfd-7ad7-4c90-8e7c-a641b9a5419b"))
+	(junction (at 127.00 205.74) (diameter 0) (color 0 0 0 0) (uuid "35ddcd81-3753-4dc2-9a1f-d7b64e9de480"))
+	(wire (pts (xy 127.00 205.74) (xy 144.78 205.74)) (stroke (width 0) (type default)) (uuid "d6d0a6ce-2c37-48fc-951f-8852dbd9c846"))
+	(symbol
+		(lib_id "Device:R")
+		(at 151.13 226.06 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced no)
+		(uuid "755fe04f-96c5-40a4-ab93-46ac42de3e2f")
+		(property "Reference" "R512"
+			(at 146.05 229.24 270)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "15k"
+			(at 152.40 229.24 270)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 151.13 226.06 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" ""
+			(at 151.13 226.06 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Description" ""
+			(at 151.13 226.06 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "1"
+			(uuid "3a763865-d9a6-4559-a667-a5211f221759")
+		)
+		(pin "2"
+			(uuid "f0b8224b-43f6-4f8a-afb5-56e7d3fd11e3")
+		)
+		(instances
+			(project "600V-FS-MCU"
+				(path "/ecba41b1-aaea-42ff-974f-d32d31949b5a/56c01f7d-fbb3-4890-a1bf-2494d3c40c85"
+					(reference "R512")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire (pts (xy 127.00 205.74) (xy 127.00 226.06)) (stroke (width 0) (type default)) (uuid "e09b1470-c27c-4e24-a7b2-afa34972d5bc"))
+	(wire (pts (xy 127.00 226.06) (xy 147.32 226.06)) (stroke (width 0) (type default)) (uuid "b4c155a0-4cad-48b0-aab8-1b2b9e6496a7"))
+	(wire (pts (xy 154.94 226.06) (xy 170.18 226.06)) (stroke (width 0) (type default)) (uuid "a19183f6-3568-4e74-b41e-8f33674fbd97"))
+	(wire (pts (xy 170.18 226.06) (xy 170.18 203.20)) (stroke (width 0) (type default)) (uuid "44bc08ab-eab7-41fa-8e38-2ee4b4c973d7"))
+	(wire (pts (xy 154.94 213.36) (xy 154.94 215.90)) (stroke (width 0) (type default)) (uuid "5ccacb64-d38a-483f-818e-0a1729cf6663"))
+	(wire (pts (xy 154.94 215.90) (xy 157.48 215.90)) (stroke (width 0) (type default)) (uuid "02cb380b-c790-4d51-9df8-3172b58f38ad"))
+	(global_label "GND" (shape input) (at 157.48 215.90 0) (fields_autoplaced no) (effects (font (size 1.27 1.27)) (justify left)) (uuid "1565cb2d-b301-4e99-b6b2-103b3d3d41ee"))
+	(wire (pts (xy 154.94 193.04) (xy 154.94 180.34)) (stroke (width 0) (type default)) (uuid "72809c4c-c333-4639-9b0d-4684cc27fa5e"))
+	(wire (pts (xy 154.94 180.34) (xy 162.56 180.34)) (stroke (width 0) (type default)) (uuid "a8669e00-7b5d-47ab-8468-5b687ca45571"))
+	(junction (at 162.56 180.34) (diameter 0) (color 0 0 0 0) (uuid "0611d184-8676-459f-bfed-d1fdbebe4161"))
+	(wire (pts (xy 162.56 180.34) (xy 167.64 180.34)) (stroke (width 0) (type default)) (uuid "241560d6-d443-492f-a0d2-03dcd4f972d0"))
+	(global_label "+3V3" (shape input) (at 167.64 180.34 0) (fields_autoplaced no) (effects (font (size 1.27 1.27)) (justify left)) (uuid "c50ccae4-ec54-4522-b0d4-a4ed494d50e4"))
+	(symbol
+		(lib_id "Device:C")
+		(at 162.56 185.42 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced no)
+		(uuid "488e07df-2682-47de-8526-7bbd82de7034")
+		(property "Reference" "C512"
+			(at 164.59 184.15 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "100nF"
+			(at 164.59 186.69 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 162.56 185.42 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" ""
+			(at 162.56 185.42 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Description" ""
+			(at 162.56 185.42 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "1"
+			(uuid "40503636-7933-46e8-aa7a-b94021537288")
+		)
+		(pin "2"
+			(uuid "44a86a0d-67c0-47f5-851f-793b773301dd")
+		)
+		(instances
+			(project "600V-FS-MCU"
+				(path "/ecba41b1-aaea-42ff-974f-d32d31949b5a/56c01f7d-fbb3-4890-a1bf-2494d3c40c85"
+					(reference "C512")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire (pts (xy 162.56 181.61) (xy 162.56 180.34)) (stroke (width 0) (type default)) (uuid "b51006e2-b579-4a3d-9ffd-94e9f773e8c0"))
+	(wire (pts (xy 162.56 189.23) (xy 162.56 190.50)) (stroke (width 0) (type default)) (uuid "309252a6-772d-412b-86e3-3b739a2a473c"))
+	(wire (pts (xy 162.56 190.50) (xy 167.64 190.50)) (stroke (width 0) (type default)) (uuid "d3ee4462-d16a-4777-aa09-72fe275ca3ba"))
+	(global_label "GND" (shape input) (at 167.64 190.50 0) (fields_autoplaced no) (effects (font (size 1.27 1.27)) (justify left)) (uuid "8a35ce3a-f70e-473a-a38e-c838ed40af32"))
+	(symbol
+		(lib_id "Device:R")
+		(at 176.53 203.20 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced no)
+		(uuid "db6808df-f5bc-4b5f-9760-d3c05c7a9e41")
+		(property "Reference" "R513"
+			(at 171.45 200.66 270)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "100R"
+			(at 177.80 200.66 270)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 176.53 203.20 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" ""
+			(at 176.53 203.20 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Description" ""
+			(at 176.53 203.20 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "1"
+			(uuid "33dcc0af-f953-4241-9020-33dc0ad24f8f")
+		)
+		(pin "2"
+			(uuid "d7094753-802b-415a-93fc-373a67693cb6")
+		)
+		(instances
+			(project "600V-FS-MCU"
+				(path "/ecba41b1-aaea-42ff-974f-d32d31949b5a/56c01f7d-fbb3-4890-a1bf-2494d3c40c85"
+					(reference "R513")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire (pts (xy 165.10 203.20) (xy 170.18 203.20)) (stroke (width 0) (type default)) (uuid "c212775f-5e22-4459-b3a1-b1583b1585d1"))
+	(junction (at 170.18 203.20) (diameter 0) (color 0 0 0 0) (uuid "2476462f-b86e-4291-9fc7-f14b16f56afe"))
+	(wire (pts (xy 170.18 203.20) (xy 172.72 203.20)) (stroke (width 0) (type default)) (uuid "8f1cdcee-bef2-48a3-a7bc-6f35b19610f8"))
+	(wire (pts (xy 180.34 203.20) (xy 185.42 203.20)) (stroke (width 0) (type default)) (uuid "e42a3e69-9cfa-43e0-b61a-821c30766792"))
+	(junction (at 185.42 203.20) (diameter 0) (color 0 0 0 0) (uuid "6c6c75ed-9264-4316-bca9-2f4a4283097e"))
+	(wire (pts (xy 185.42 203.20) (xy 190.50 203.20)) (stroke (width 0) (type default)) (uuid "43b68d3a-2a1d-441e-8e3b-92f97a604284"))
+	(global_label "ADC_IU" (shape output) (at 190.50 203.20 0) (fields_autoplaced no) (effects (font (size 1.27 1.27)) (justify left)) (uuid "1aeb3e61-53fa-473d-96b0-144d2c658fdd"))
+	(symbol
+		(lib_id "Device:C")
+		(at 185.42 209.55 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced no)
+		(uuid "ed86b9d1-2b4d-4829-8c20-2e6e643c999b")
+		(property "Reference" "C513"
+			(at 187.45 208.28 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "1nF"
+			(at 187.45 210.82 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 185.42 209.55 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" ""
+			(at 185.42 209.55 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Description" ""
+			(at 185.42 209.55 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "1"
+			(uuid "97eaeed1-c976-4060-ba76-20cf45d05844")
+		)
+		(pin "2"
+			(uuid "eeef851c-3899-4d5b-a391-3208b2325eed")
+		)
+		(instances
+			(project "600V-FS-MCU"
+				(path "/ecba41b1-aaea-42ff-974f-d32d31949b5a/56c01f7d-fbb3-4890-a1bf-2494d3c40c85"
+					(reference "C513")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire (pts (xy 185.42 203.20) (xy 185.42 205.74)) (stroke (width 0) (type default)) (uuid "ed00326f-d406-4f0b-a218-7a4be840b269"))
+	(wire (pts (xy 185.42 213.36) (xy 185.42 215.90)) (stroke (width 0) (type default)) (uuid "78e125d6-6529-4ad3-93c1-bcdbf9911512"))
+	(global_label "GND" (shape input) (at 185.42 215.90 0) (fields_autoplaced no) (effects (font (size 1.27 1.27)) (justify left)) (uuid "d5ac8cf6-8535-4c2b-97eb-ac38071a702b"))
+	(text "2V. PHASE V ISOLATED SHUNT CURRENT SENSING (U503 AMC1302 + U507 TLV9001, Gain 0.75 V/V + 1.65V -> ADC_IV)" (exclude_from_sim no) (at 215.90 43.18 0) (effects (font (size 1.8 1.8) (bold yes)) (justify left)) (uuid "3a99a49f-eedb-4b79-bfcc-8b4f8fade9a0")) 
+	(symbol
+		(lib_id "Custom:AMC1302DWVR")
+		(at 276.86 86.36 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced no)
+		(uuid "e8aa5e94-070c-4726-b132-66729a6bfea9")
+		(property "Reference" "U503"
+			(at 271.78 76.20 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "AMC1302DWVR"
+			(at 269.24 96.52 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Custom:TI_DWV0008A_SOIC-8-Wide"
+			(at 276.86 86.36 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" ""
+			(at 276.86 86.36 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Description" ""
+			(at 276.86 86.36 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "1"
+			(uuid "8a5a22a2-ab5c-40d0-a19f-828a123146f1")
+		)
+		(pin "2"
+			(uuid "f5f1318b-3b91-4652-bbbf-45a4125296a0")
+		)
+		(pin "3"
+			(uuid "2ee96c1e-1eb6-4219-8e8a-cf8d59204c3a")
+		)
+		(pin "4"
+			(uuid "040097a1-5b75-4722-9e37-c8f74e4da19e")
+		)
+		(pin "5"
+			(uuid "4a5e567c-eb2c-4e76-9d0b-800f172d4233")
+		)
+		(pin "6"
+			(uuid "596188eb-7618-41ad-ab6b-8985e57f772c")
+		)
+		(pin "7"
+			(uuid "163481c9-b517-42d8-bd13-88b6aef50a26")
+		)
+		(pin "8"
+			(uuid "a5a76b6b-bb23-438d-ae22-484a598a5c97")
+		)
+		(instances
+			(project "600V-FS-MCU"
+				(path "/ecba41b1-aaea-42ff-974f-d32d31949b5a/56c01f7d-fbb3-4890-a1bf-2494d3c40c85"
+					(reference "U503")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire (pts (xy 264.16 81.28) (xy 261.62 81.28)) (stroke (width 0) (type default)) (uuid "ce831aae-bdd1-40f7-972f-66a0a232ec1b"))
+	(wire (pts (xy 261.62 81.28) (xy 261.62 63.50)) (stroke (width 0) (type default)) (uuid "94b353c8-29ea-45d9-a3a3-0c69304bf700"))
+	(wire (pts (xy 261.62 63.50) (xy 256.54 63.50)) (stroke (width 0) (type default)) (uuid "4ea0cb85-cbe1-42c3-b4bb-ba7b34231840"))
+	(junction (at 256.54 63.50) (diameter 0) (color 0 0 0 0) (uuid "6d44e2e0-752d-4734-82da-0faaef9ce3f5"))
+	(wire (pts (xy 256.54 63.50) (xy 248.92 63.50)) (stroke (width 0) (type default)) (uuid "c392a4cb-df9b-4297-a596-5fb721375dd2"))
+	(junction (at 248.92 63.50) (diameter 0) (color 0 0 0 0) (uuid "a796a65f-b60b-4881-9f16-73d9b46e3dc6"))
+	(wire (pts (xy 248.92 63.50) (xy 241.30 63.50)) (stroke (width 0) (type default)) (uuid "4ec42a79-3c13-433d-9690-5a81063b7619"))
+	(global_label "+5V_HV_ISO" (shape input) (at 241.30 63.50 180) (fields_autoplaced no) (effects (font (size 1.27 1.27)) (justify right)) (uuid "a8fbcfde-8832-4569-96be-3342d784074b"))
+	(symbol
+		(lib_id "Device:C")
+		(at 248.92 68.58 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced no)
+		(uuid "1225f51a-52b4-471f-9c72-5a2f5da9d79a")
+		(property "Reference" "C515"
+			(at 241.94 67.31 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "100nF"
+			(at 241.94 69.85 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 248.92 68.58 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" ""
+			(at 248.92 68.58 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Description" ""
+			(at 248.92 68.58 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "1"
+			(uuid "e25b9629-968d-415f-9c3b-ca9362a7b080")
+		)
+		(pin "2"
+			(uuid "bbde3c3b-23f1-48aa-8fb3-8810587b6b35")
+		)
+		(instances
+			(project "600V-FS-MCU"
+				(path "/ecba41b1-aaea-42ff-974f-d32d31949b5a/56c01f7d-fbb3-4890-a1bf-2494d3c40c85"
+					(reference "C515")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 256.54 68.58 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced no)
+		(uuid "135b800b-84fa-4215-b3b5-b72456fd7dfa")
+		(property "Reference" "C516"
+			(at 258.57 67.31 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "1uF"
+			(at 258.57 69.85 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 256.54 68.58 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" ""
+			(at 256.54 68.58 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Description" ""
+			(at 256.54 68.58 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "1"
+			(uuid "efff57cf-01d2-49c5-adf1-e48ee39fe29e")
+		)
+		(pin "2"
+			(uuid "0612b9cf-5a9f-4d3b-a637-73261d737366")
+		)
+		(instances
+			(project "600V-FS-MCU"
+				(path "/ecba41b1-aaea-42ff-974f-d32d31949b5a/56c01f7d-fbb3-4890-a1bf-2494d3c40c85"
+					(reference "C516")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire (pts (xy 248.92 64.77) (xy 248.92 63.50)) (stroke (width 0) (type default)) (uuid "7586ff81-09fe-4cda-b1ab-ff584d511b96"))
+	(wire (pts (xy 256.54 64.77) (xy 256.54 63.50)) (stroke (width 0) (type default)) (uuid "5edad05f-b58d-4298-a798-43a5b7d20df4"))
+	(wire (pts (xy 248.92 72.39) (xy 248.92 73.66)) (stroke (width 0) (type default)) (uuid "186fcb39-c6e8-459d-9e66-dff533621a3f"))
+	(wire (pts (xy 256.54 72.39) (xy 256.54 73.66)) (stroke (width 0) (type default)) (uuid "c8357bcd-c32d-419b-8741-b9331c0eb7af"))
+	(wire (pts (xy 256.54 73.66) (xy 248.92 73.66)) (stroke (width 0) (type default)) (uuid "e2ddfe36-9bfc-44bc-95de-8899e992e492"))
+	(junction (at 248.92 73.66) (diameter 0) (color 0 0 0 0) (uuid "51640481-4020-4761-afb5-5735c45691fb"))
+	(wire (pts (xy 248.92 73.66) (xy 241.30 73.66)) (stroke (width 0) (type default)) (uuid "2dbea28b-4d25-4886-b859-6944d4d096f6"))
+	(global_label "HV_GND" (shape input) (at 241.30 73.66 180) (fields_autoplaced no) (effects (font (size 1.27 1.27)) (justify right)) (uuid "eb1dca8d-896c-424d-9e77-8f3144a3443b"))
+	(wire (pts (xy 264.16 91.44) (xy 261.62 91.44)) (stroke (width 0) (type default)) (uuid "a4e4b4ef-cadf-4e91-932c-478c3783857d"))
+	(wire (pts (xy 261.62 91.44) (xy 261.62 101.60)) (stroke (width 0) (type default)) (uuid "cff1bac3-45dd-4a61-bd85-344e81e58378"))
+	(wire (pts (xy 261.62 101.60) (xy 254.00 101.60)) (stroke (width 0) (type default)) (uuid "78fb27e6-2ce2-45ef-b42e-a389b4459689"))
+	(global_label "HV_GND" (shape input) (at 254.00 101.60 180) (fields_autoplaced no) (effects (font (size 1.27 1.27)) (justify right)) (uuid "28a9b14c-321f-4e79-88d1-14740f230609"))
+	(symbol
+		(lib_id "Device:C")
+		(at 251.46 86.36 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced no)
+		(uuid "5365f98f-c61b-4203-8751-71cb21965a26")
+		(property "Reference" "C514"
+			(at 243.21 86.36 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "10nF"
+			(at 254.00 86.36 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 251.46 86.36 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" ""
+			(at 251.46 86.36 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Description" ""
+			(at 251.46 86.36 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "1"
+			(uuid "edd81a1e-f6b9-45bd-9747-84a02d31514f")
+		)
+		(pin "2"
+			(uuid "d4aef917-9768-41ef-8b82-bf35002f6651")
+		)
+		(instances
+			(project "600V-FS-MCU"
+				(path "/ecba41b1-aaea-42ff-974f-d32d31949b5a/56c01f7d-fbb3-4890-a1bf-2494d3c40c85"
+					(reference "C514")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 234.95 83.82 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced no)
+		(uuid "ead52c66-2462-4c06-9fac-d473c43ef191")
+		(property "Reference" "R514"
+			(at 229.87 81.28 270)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "10R"
+			(at 236.22 81.28 270)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 234.95 83.82 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" ""
+			(at 234.95 83.82 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Description" ""
+			(at 234.95 83.82 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "1"
+			(uuid "ed92a45f-e7b6-4f56-b68e-d26bf9add728")
+		)
+		(pin "2"
+			(uuid "b2252684-efd4-402a-a9a6-d57f95dd27a8")
+		)
+		(instances
+			(project "600V-FS-MCU"
+				(path "/ecba41b1-aaea-42ff-974f-d32d31949b5a/56c01f7d-fbb3-4890-a1bf-2494d3c40c85"
+					(reference "R514")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 234.95 88.90 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced no)
+		(uuid "496c58e9-02a4-4451-ab43-131e6eb13cb2")
+		(property "Reference" "R515"
+			(at 229.87 92.08 270)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "10R"
+			(at 236.22 92.08 270)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 234.95 88.90 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" ""
+			(at 234.95 88.90 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Description" ""
+			(at 234.95 88.90 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "1"
+			(uuid "97a1bbf0-a899-4162-8ae5-63a900ad006d")
+		)
+		(pin "2"
+			(uuid "951e5900-5195-4046-af60-69cb64e173fc")
+		)
+		(instances
+			(project "600V-FS-MCU"
+				(path "/ecba41b1-aaea-42ff-974f-d32d31949b5a/56c01f7d-fbb3-4890-a1bf-2494d3c40c85"
+					(reference "R515")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire (pts (xy 226.06 83.82) (xy 231.14 83.82)) (stroke (width 0) (type default)) (uuid "6190303d-eb8f-43f3-b20b-3e236d7b2f9c"))
+	(wire (pts (xy 238.76 83.82) (xy 251.46 83.82)) (stroke (width 0) (type default)) (uuid "208e7cf7-90ed-4a10-9d0b-cb0dfcc7280d"))
+	(junction (at 251.46 83.82) (diameter 0) (color 0 0 0 0) (uuid "570b5459-7419-4035-b2ff-70685e166ef4"))
+	(wire (pts (xy 251.46 83.82) (xy 264.16 83.82)) (stroke (width 0) (type default)) (uuid "11c4100f-9327-47d8-93c5-248aae605420"))
+	(wire (pts (xy 251.46 83.82) (xy 251.46 82.55)) (stroke (width 0) (type default)) (uuid "69a5e444-8759-497f-9344-74f0c910276b"))
+	(global_label "SHUNT_V_P" (shape input) (at 226.06 83.82 180) (fields_autoplaced no) (effects (font (size 1.27 1.27)) (justify right)) (uuid "d10efcb2-0800-4920-a354-a46134b6cf6b"))
+	(wire (pts (xy 226.06 88.90) (xy 231.14 88.90)) (stroke (width 0) (type default)) (uuid "a9fc9213-8d72-4bdf-afc6-d905bf6c414a"))
+	(wire (pts (xy 238.76 88.90) (xy 251.46 88.90)) (stroke (width 0) (type default)) (uuid "5e4194c2-3d6c-42ae-9dc6-ed720568d021"))
+	(junction (at 251.46 88.90) (diameter 0) (color 0 0 0 0) (uuid "5b9703a3-e933-4efd-8036-fa392718bf79"))
+	(wire (pts (xy 251.46 88.90) (xy 264.16 88.90)) (stroke (width 0) (type default)) (uuid "c8d1bb28-5c7a-47b4-b1b4-2746a0e1fc30"))
+	(wire (pts (xy 251.46 88.90) (xy 251.46 90.17)) (stroke (width 0) (type default)) (uuid "d6eeed1c-51bf-4b24-9b92-8007be1a376b"))
+	(global_label "SHUNT_V_N" (shape input) (at 226.06 88.90 180) (fields_autoplaced no) (effects (font (size 1.27 1.27)) (justify right)) (uuid "d223ad0c-0cd7-40af-8d22-4b2e2990d528"))
+	(wire (pts (xy 289.56 81.28) (xy 292.10 81.28)) (stroke (width 0) (type default)) (uuid "9927da7a-ba6a-44b2-a655-692d216ec3ea"))
+	(wire (pts (xy 292.10 81.28) (xy 292.10 63.50)) (stroke (width 0) (type default)) (uuid "ba23e7be-bc1b-4edd-80f3-fa763ba8b6d5"))
+	(wire (pts (xy 292.10 63.50) (xy 299.72 63.50)) (stroke (width 0) (type default)) (uuid "34b4d37b-8837-4e33-a036-31b3939c4211"))
+	(junction (at 299.72 63.50) (diameter 0) (color 0 0 0 0) (uuid "6e5eadf3-dffb-4ce5-a3ec-dfb9fafd7221"))
+	(wire (pts (xy 299.72 63.50) (xy 307.34 63.50)) (stroke (width 0) (type default)) (uuid "169742cf-265b-4949-81b8-80378e42dbcd"))
+	(global_label "+3V3" (shape input) (at 307.34 63.50 0) (fields_autoplaced no) (effects (font (size 1.27 1.27)) (justify left)) (uuid "b7e61638-739f-4c0e-8091-88326315f663"))
+	(symbol
+		(lib_id "Device:C")
+		(at 299.72 68.58 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced no)
+		(uuid "87d022f5-2afa-4e79-93a9-018f5893667f")
+		(property "Reference" "C517"
+			(at 301.75 67.31 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "100nF"
+			(at 301.75 69.85 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 299.72 68.58 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" ""
+			(at 299.72 68.58 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Description" ""
+			(at 299.72 68.58 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "1"
+			(uuid "80a05d11-7c35-469a-ab5c-224a13d5e9d4")
+		)
+		(pin "2"
+			(uuid "997be649-b560-43d2-a85b-ba1f4ed13458")
+		)
+		(instances
+			(project "600V-FS-MCU"
+				(path "/ecba41b1-aaea-42ff-974f-d32d31949b5a/56c01f7d-fbb3-4890-a1bf-2494d3c40c85"
+					(reference "C517")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire (pts (xy 299.72 64.77) (xy 299.72 63.50)) (stroke (width 0) (type default)) (uuid "4c291662-4fe9-4a04-93f6-77ae3e060be9"))
+	(wire (pts (xy 299.72 72.39) (xy 299.72 73.66)) (stroke (width 0) (type default)) (uuid "f4e10382-4329-4976-ad0a-726e64c28384"))
+	(wire (pts (xy 299.72 73.66) (xy 307.34 73.66)) (stroke (width 0) (type default)) (uuid "9ee16140-41b3-464d-b219-c67dcde03ebd"))
+	(global_label "GND" (shape input) (at 307.34 73.66 0) (fields_autoplaced no) (effects (font (size 1.27 1.27)) (justify left)) (uuid "a2208727-7715-40d9-9c05-06ebe87c1b28"))
+	(wire (pts (xy 289.56 91.44) (xy 292.10 91.44)) (stroke (width 0) (type default)) (uuid "d03370a7-84fb-439a-a059-8020d52a25ac"))
+	(wire (pts (xy 292.10 91.44) (xy 292.10 99.06)) (stroke (width 0) (type default)) (uuid "ba23b2f6-6cac-4b8d-a7ac-77db439d80a3"))
+	(wire (pts (xy 292.10 99.06) (xy 297.18 99.06)) (stroke (width 0) (type default)) (uuid "13397149-34a0-450e-bdb9-ac08b871cbde"))
+	(global_label "GND" (shape input) (at 297.18 99.06 0) (fields_autoplaced no) (effects (font (size 1.27 1.27)) (justify left)) (uuid "450699c2-5ea2-49e0-8973-ec6bdbe8ff05"))
+	(symbol
+		(lib_id "Custom:TLV9001IDBVR")
+		(at 350.52 86.36 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced no)
+		(uuid "d7d1194d-4a38-4b1a-aef2-f7d29a7d748b")
+		(property "Reference" "U507"
+			(at 351.79 77.47 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "TLV9001IDBVR"
+			(at 351.79 95.25 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23-5"
+			(at 350.52 86.36 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" ""
+			(at 350.52 86.36 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Description" ""
+			(at 350.52 86.36 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "1"
+			(uuid "0ac7cef3-6b61-4e06-8901-91d306d691b5")
+		)
+		(pin "2"
+			(uuid "3f5247bf-09ca-4a7e-a408-56136c1b738d")
+		)
+		(pin "3"
+			(uuid "91cbbb8b-3d0e-4305-9e63-e2fed76f37f8")
+		)
+		(pin "4"
+			(uuid "aa93adaa-5634-46f4-a312-c2b322e6fb0c")
+		)
+		(pin "5"
+			(uuid "5e4ee6f6-4185-4e3d-99cc-491ef4c63895")
+		)
+		(instances
+			(project "600V-FS-MCU"
+				(path "/ecba41b1-aaea-42ff-974f-d32d31949b5a/56c01f7d-fbb3-4890-a1bf-2494d3c40c85"
+					(reference "U507")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 313.69 83.82 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced no)
+		(uuid "cc4e5be0-9b8d-4c44-b4be-aa31921ad296")
+		(property "Reference" "R516"
+			(at 308.61 81.28 270)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "20k"
+			(at 314.96 81.28 270)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 313.69 83.82 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" ""
+			(at 313.69 83.82 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Description" ""
+			(at 313.69 83.82 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "1"
+			(uuid "1022693c-9e47-4259-8816-f121d6f569b9")
+		)
+		(pin "2"
+			(uuid "b38e9885-1c70-4f4f-b8f4-8439790928fd")
+		)
+		(instances
+			(project "600V-FS-MCU"
+				(path "/ecba41b1-aaea-42ff-974f-d32d31949b5a/56c01f7d-fbb3-4890-a1bf-2494d3c40c85"
+					(reference "R516")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire (pts (xy 289.56 83.82) (xy 309.88 83.82)) (stroke (width 0) (type default)) (uuid "c653da07-6879-4ad7-b3cf-acfcc01e1521"))
+	(wire (pts (xy 317.50 83.82) (xy 325.12 83.82)) (stroke (width 0) (type default)) (uuid "9ca083d6-dd41-49db-b8d9-6eb4f427a368"))
+	(junction (at 325.12 83.82) (diameter 0) (color 0 0 0 0) (uuid "8fd4db0d-3f92-476f-b181-97062df9a0ed"))
+	(wire (pts (xy 325.12 83.82) (xy 332.74 83.82)) (stroke (width 0) (type default)) (uuid "85f08564-3493-4b78-a251-f2d860c7fcf5"))
+	(junction (at 332.74 83.82) (diameter 0) (color 0 0 0 0) (uuid "575f7057-0391-4696-9211-b68a664e40c4"))
+	(wire (pts (xy 332.74 83.82) (xy 340.36 83.82)) (stroke (width 0) (type default)) (uuid "93b3c366-6ac4-435c-ac30-95573b5869dd"))
+	(symbol
+		(lib_id "Device:R")
+		(at 325.12 74.93 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced no)
+		(uuid "e4860f53-6642-494e-90c1-a57955dd1ca6")
+		(property "Reference" "R517"
+			(at 327.15 73.66 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "30k"
+			(at 327.15 76.20 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 325.12 74.93 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" ""
+			(at 325.12 74.93 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Description" ""
+			(at 325.12 74.93 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "1"
+			(uuid "86eb9fb8-56ba-4ca3-ab8c-e63ed40a3e87")
+		)
+		(pin "2"
+			(uuid "20e6c1f0-7086-4561-8746-bf627476fe10")
+		)
+		(instances
+			(project "600V-FS-MCU"
+				(path "/ecba41b1-aaea-42ff-974f-d32d31949b5a/56c01f7d-fbb3-4890-a1bf-2494d3c40c85"
+					(reference "R517")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire (pts (xy 325.12 83.82) (xy 325.12 78.74)) (stroke (width 0) (type default)) (uuid "411253e2-4bf7-4a2f-977f-a39384fe2d8c"))
+	(wire (pts (xy 325.12 71.12) (xy 325.12 68.58)) (stroke (width 0) (type default)) (uuid "6762cd78-3ca8-4c7e-b2ed-e3a7ce2e5244"))
+	(global_label "+3V3" (shape input) (at 325.12 68.58 0) (fields_autoplaced no) (effects (font (size 1.27 1.27)) (justify left)) (uuid "a81f2e05-76a4-400b-99b9-0f3916c5fdf3"))
+	(symbol
+		(lib_id "Device:R")
+		(at 332.74 97.79 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced no)
+		(uuid "5b47d70f-bf47-4486-8fca-6a617f9e9670")
+		(property "Reference" "R518"
+			(at 334.77 96.52 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "30k"
+			(at 334.77 99.06 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 332.74 97.79 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" ""
+			(at 332.74 97.79 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Description" ""
+			(at 332.74 97.79 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "1"
+			(uuid "34e15a9d-e57d-466c-8855-1e2b7621fe68")
+		)
+		(pin "2"
+			(uuid "2d7bb1dd-4308-4487-91ef-3c52ad6a5339")
+		)
+		(instances
+			(project "600V-FS-MCU"
+				(path "/ecba41b1-aaea-42ff-974f-d32d31949b5a/56c01f7d-fbb3-4890-a1bf-2494d3c40c85"
+					(reference "R518")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire (pts (xy 332.74 83.82) (xy 332.74 93.98)) (stroke (width 0) (type default)) (uuid "da23bd72-5e8b-49fb-9c8d-ec1de8007e91"))
+	(wire (pts (xy 332.74 101.60) (xy 332.74 104.14)) (stroke (width 0) (type default)) (uuid "08a4bf6f-30d8-49bc-bfdf-dc53b55363f4"))
+	(global_label "GND" (shape input) (at 332.74 104.14 0) (fields_autoplaced no) (effects (font (size 1.27 1.27)) (justify left)) (uuid "c7f5c45a-2511-40c4-b5de-a270d68fdc48"))
+	(symbol
+		(lib_id "Device:R")
+		(at 313.69 88.90 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced no)
+		(uuid "7bf890fe-6f27-48f2-8ee1-71322fac951e")
+		(property "Reference" "R519"
+			(at 308.61 92.08 270)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "20k"
+			(at 314.96 92.08 270)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 313.69 88.90 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" ""
+			(at 313.69 88.90 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Description" ""
+			(at 313.69 88.90 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "1"
+			(uuid "0338c1df-e275-47dc-906d-b722e7c28a36")
+		)
+		(pin "2"
+			(uuid "bc021437-40a9-4f9b-b693-d811268ee6c7")
+		)
+		(instances
+			(project "600V-FS-MCU"
+				(path "/ecba41b1-aaea-42ff-974f-d32d31949b5a/56c01f7d-fbb3-4890-a1bf-2494d3c40c85"
+					(reference "R519")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire (pts (xy 289.56 88.90) (xy 309.88 88.90)) (stroke (width 0) (type default)) (uuid "8dd7c120-5bda-4b6b-a9f6-37d0b9b339ac"))
+	(wire (pts (xy 317.50 88.90) (xy 322.58 88.90)) (stroke (width 0) (type default)) (uuid "58c8912c-7b1e-4763-a046-124c519d0be7"))
+	(junction (at 322.58 88.90) (diameter 0) (color 0 0 0 0) (uuid "1b2e6729-7922-4c75-b1b6-eea28b9df1af"))
+	(wire (pts (xy 322.58 88.90) (xy 340.36 88.90)) (stroke (width 0) (type default)) (uuid "54058a30-ae5b-407a-a852-c01c3555e828"))
+	(symbol
+		(lib_id "Device:R")
+		(at 346.71 109.22 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced no)
+		(uuid "41519f23-91b0-4d04-bf0a-a342b6b3cb12")
+		(property "Reference" "R520"
+			(at 341.63 112.39 270)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "15k"
+			(at 347.98 112.39 270)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 346.71 109.22 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" ""
+			(at 346.71 109.22 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Description" ""
+			(at 346.71 109.22 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "1"
+			(uuid "68f7a592-df43-40be-bb5a-01be493a2077")
+		)
+		(pin "2"
+			(uuid "d97edb4a-9d28-4d6b-ab91-67711018e072")
+		)
+		(instances
+			(project "600V-FS-MCU"
+				(path "/ecba41b1-aaea-42ff-974f-d32d31949b5a/56c01f7d-fbb3-4890-a1bf-2494d3c40c85"
+					(reference "R520")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire (pts (xy 322.58 88.90) (xy 322.58 109.22)) (stroke (width 0) (type default)) (uuid "96579c92-fa06-4eaa-8fc3-69dc4871ce28"))
+	(wire (pts (xy 322.58 109.22) (xy 342.90 109.22)) (stroke (width 0) (type default)) (uuid "4ccb3593-dc50-4046-b4a9-47ef60773e0b"))
+	(wire (pts (xy 350.52 109.22) (xy 365.76 109.22)) (stroke (width 0) (type default)) (uuid "2b61524e-f10d-47d2-b4e7-8a33d2bde68a"))
+	(wire (pts (xy 365.76 109.22) (xy 365.76 86.36)) (stroke (width 0) (type default)) (uuid "b449b616-2cdb-412c-b3cc-7976dbcb57c2"))
+	(wire (pts (xy 350.52 96.52) (xy 350.52 99.06)) (stroke (width 0) (type default)) (uuid "090ebc95-caed-4222-b18a-0eb3f9e4fbfa"))
+	(wire (pts (xy 350.52 99.06) (xy 353.06 99.06)) (stroke (width 0) (type default)) (uuid "5f8a05a4-446b-488e-b1d9-bdbb4a642da3"))
+	(global_label "GND" (shape input) (at 353.06 99.06 0) (fields_autoplaced no) (effects (font (size 1.27 1.27)) (justify left)) (uuid "e1649270-0359-4f72-9d3d-ade5d93a94f3"))
+	(wire (pts (xy 350.52 76.20) (xy 350.52 63.50)) (stroke (width 0) (type default)) (uuid "8d6f7aab-b741-4d99-909c-9e681d3d9042"))
+	(wire (pts (xy 350.52 63.50) (xy 358.14 63.50)) (stroke (width 0) (type default)) (uuid "a35c67ab-657c-480d-8ef7-6aa79cb71b94"))
+	(junction (at 358.14 63.50) (diameter 0) (color 0 0 0 0) (uuid "acb5f812-2300-4a50-83b0-251d5e787a85"))
+	(wire (pts (xy 358.14 63.50) (xy 363.22 63.50)) (stroke (width 0) (type default)) (uuid "31a1e43a-7b81-4ec2-9964-9765e2df0598"))
+	(global_label "+3V3" (shape input) (at 363.22 63.50 0) (fields_autoplaced no) (effects (font (size 1.27 1.27)) (justify left)) (uuid "433016e2-32dd-41f7-89b8-bcc040802811"))
+	(symbol
+		(lib_id "Device:C")
+		(at 358.14 68.58 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced no)
+		(uuid "1841a516-234e-4297-b869-3a80a98c64e6")
+		(property "Reference" "C518"
+			(at 360.17 67.31 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "100nF"
+			(at 360.17 69.85 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 358.14 68.58 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" ""
+			(at 358.14 68.58 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Description" ""
+			(at 358.14 68.58 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "1"
+			(uuid "fb1190d0-c9cb-4c6e-babf-74c6b22b858a")
+		)
+		(pin "2"
+			(uuid "5cd6d92e-64a9-4fed-bc82-968fe8f6ecbe")
+		)
+		(instances
+			(project "600V-FS-MCU"
+				(path "/ecba41b1-aaea-42ff-974f-d32d31949b5a/56c01f7d-fbb3-4890-a1bf-2494d3c40c85"
+					(reference "C518")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire (pts (xy 358.14 64.77) (xy 358.14 63.50)) (stroke (width 0) (type default)) (uuid "74779f85-1f6e-4564-8d08-49b4a107937c"))
+	(wire (pts (xy 358.14 72.39) (xy 358.14 73.66)) (stroke (width 0) (type default)) (uuid "0dac8d38-345e-4020-babc-1909e81a5e82"))
+	(wire (pts (xy 358.14 73.66) (xy 363.22 73.66)) (stroke (width 0) (type default)) (uuid "a4d9baca-fcf9-419f-a8fa-f7fc5f6c6276"))
+	(global_label "GND" (shape input) (at 363.22 73.66 0) (fields_autoplaced no) (effects (font (size 1.27 1.27)) (justify left)) (uuid "44c5d9b9-8870-4e22-ad02-916db6f66896"))
+	(symbol
+		(lib_id "Device:R")
+		(at 372.11 86.36 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced no)
+		(uuid "00c1816d-d3da-4272-b4ef-f0b2a670d7e7")
+		(property "Reference" "R521"
+			(at 367.03 83.82 270)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "100R"
+			(at 373.38 83.82 270)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 372.11 86.36 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" ""
+			(at 372.11 86.36 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Description" ""
+			(at 372.11 86.36 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "1"
+			(uuid "97780be2-7cc9-4a59-8b46-c34eea03ed0d")
+		)
+		(pin "2"
+			(uuid "cc183a8a-4a9d-45d8-9d80-85f2387fe542")
+		)
+		(instances
+			(project "600V-FS-MCU"
+				(path "/ecba41b1-aaea-42ff-974f-d32d31949b5a/56c01f7d-fbb3-4890-a1bf-2494d3c40c85"
+					(reference "R521")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire (pts (xy 360.68 86.36) (xy 365.76 86.36)) (stroke (width 0) (type default)) (uuid "160c1195-c0eb-45f0-8c1d-b581ba40a16b"))
+	(junction (at 365.76 86.36) (diameter 0) (color 0 0 0 0) (uuid "6ad87638-4ed6-4ebb-9e1b-c553d8d21b7a"))
+	(wire (pts (xy 365.76 86.36) (xy 368.30 86.36)) (stroke (width 0) (type default)) (uuid "ffe66e57-9a4b-4a50-9edb-ca4cda12cad0"))
+	(wire (pts (xy 375.92 86.36) (xy 381.00 86.36)) (stroke (width 0) (type default)) (uuid "d8b9c856-100b-44b7-9244-78c8f19c8d2c"))
+	(junction (at 381.00 86.36) (diameter 0) (color 0 0 0 0) (uuid "14654887-ac0b-4d09-bcfa-5004b676bb3c"))
+	(wire (pts (xy 381.00 86.36) (xy 386.08 86.36)) (stroke (width 0) (type default)) (uuid "6f8eecd3-4ae1-4e3f-b3a1-d823229de465"))
+	(global_label "ADC_IV" (shape output) (at 386.08 86.36 0) (fields_autoplaced no) (effects (font (size 1.27 1.27)) (justify left)) (uuid "02a11444-70d7-460f-bded-6213252a62d1"))
+	(symbol
+		(lib_id "Device:C")
+		(at 381.00 92.71 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced no)
+		(uuid "9471b52d-33c3-46d2-9d3b-168c723daf54")
+		(property "Reference" "C519"
+			(at 383.03 91.44 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "1nF"
+			(at 383.03 93.98 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 381.00 92.71 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" ""
+			(at 381.00 92.71 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Description" ""
+			(at 381.00 92.71 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "1"
+			(uuid "ab95258c-7f65-46a4-9ccc-54d869cf626d")
+		)
+		(pin "2"
+			(uuid "bffc53f2-cbb2-4dfa-baab-9a8e77a37d7f")
+		)
+		(instances
+			(project "600V-FS-MCU"
+				(path "/ecba41b1-aaea-42ff-974f-d32d31949b5a/56c01f7d-fbb3-4890-a1bf-2494d3c40c85"
+					(reference "C519")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire (pts (xy 381.00 86.36) (xy 381.00 88.90)) (stroke (width 0) (type default)) (uuid "452c8546-922c-476a-9a84-cd7f664f5174"))
+	(wire (pts (xy 381.00 96.52) (xy 381.00 99.06)) (stroke (width 0) (type default)) (uuid "59c3e5c3-a434-43cd-8fc6-62d12c8bb167"))
+	(global_label "GND" (shape input) (at 381.00 99.06 0) (fields_autoplaced no) (effects (font (size 1.27 1.27)) (justify left)) (uuid "69b084ce-91bd-4a15-bd56-161df42714d5"))
+	(text "2W. PHASE W ISOLATED SHUNT CURRENT SENSING (U504 AMC1302 + U508 TLV9001, Gain 0.75 V/V + 1.65V -> ADC_IW)" (exclude_from_sim no) (at 215.90 160.02 0) (effects (font (size 1.8 1.8) (bold yes)) (justify left)) (uuid "3299ccae-47c2-4040-8c61-bc0be6ae6035")) 
+	(symbol
+		(lib_id "Custom:AMC1302DWVR")
+		(at 276.86 203.20 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced no)
+		(uuid "f154c3ba-3fc5-4020-a603-0b413adfd88d")
+		(property "Reference" "U504"
+			(at 271.78 193.04 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "AMC1302DWVR"
+			(at 269.24 213.36 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Custom:TI_DWV0008A_SOIC-8-Wide"
+			(at 276.86 203.20 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" ""
+			(at 276.86 203.20 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Description" ""
+			(at 276.86 203.20 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "1"
+			(uuid "1040faf0-0ec3-4994-ae2b-010beca05f34")
+		)
+		(pin "2"
+			(uuid "731ac668-5d7d-4c7d-b6ed-e3a4ae0b5e5b")
+		)
+		(pin "3"
+			(uuid "908c0035-213a-4633-b54a-d238c67129cb")
+		)
+		(pin "4"
+			(uuid "26e40ef2-41e1-4834-98c9-605830349cfe")
+		)
+		(pin "5"
+			(uuid "b39812f9-28b7-4aea-adc6-8627f279b29a")
+		)
+		(pin "6"
+			(uuid "58ac6f1c-f299-44c2-96b1-debda33c6f48")
+		)
+		(pin "7"
+			(uuid "fbd5a7c1-0099-4d13-a330-769042919dab")
+		)
+		(pin "8"
+			(uuid "ba269b70-2cd5-43a0-915c-22781e8699db")
+		)
+		(instances
+			(project "600V-FS-MCU"
+				(path "/ecba41b1-aaea-42ff-974f-d32d31949b5a/56c01f7d-fbb3-4890-a1bf-2494d3c40c85"
+					(reference "U504")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire (pts (xy 264.16 198.12) (xy 261.62 198.12)) (stroke (width 0) (type default)) (uuid "33529e70-66a9-4bf3-8bd3-917451624306"))
+	(wire (pts (xy 261.62 198.12) (xy 261.62 180.34)) (stroke (width 0) (type default)) (uuid "78dee18a-c342-43b5-8741-3f4fa964d62d"))
+	(wire (pts (xy 261.62 180.34) (xy 256.54 180.34)) (stroke (width 0) (type default)) (uuid "78d35053-9c1f-4107-aab9-6b03c6a191fa"))
+	(junction (at 256.54 180.34) (diameter 0) (color 0 0 0 0) (uuid "8047148e-61ce-42a2-aaf3-57892382654c"))
+	(wire (pts (xy 256.54 180.34) (xy 248.92 180.34)) (stroke (width 0) (type default)) (uuid "9ab221de-f434-41c7-80df-7029e2a3c9d0"))
+	(junction (at 248.92 180.34) (diameter 0) (color 0 0 0 0) (uuid "f8396d12-5665-42b4-a806-cb8fda46e52f"))
+	(wire (pts (xy 248.92 180.34) (xy 241.30 180.34)) (stroke (width 0) (type default)) (uuid "4f56f9a7-f413-40d8-a410-ccd18d160369"))
+	(global_label "+5V_HV_ISO" (shape input) (at 241.30 180.34 180) (fields_autoplaced no) (effects (font (size 1.27 1.27)) (justify right)) (uuid "25fc3a10-02b8-4c8a-baee-15261fdf9f3f"))
+	(symbol
+		(lib_id "Device:C")
+		(at 248.92 185.42 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced no)
+		(uuid "f63f4dbf-ae98-450c-a915-17a0036a9617")
+		(property "Reference" "C521"
+			(at 241.94 184.15 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "100nF"
+			(at 241.94 186.69 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 248.92 185.42 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" ""
+			(at 248.92 185.42 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Description" ""
+			(at 248.92 185.42 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "1"
+			(uuid "4ac870c9-8343-4b53-9858-35e8518c2a88")
+		)
+		(pin "2"
+			(uuid "b56de270-9cfb-473d-a127-c44460def400")
+		)
+		(instances
+			(project "600V-FS-MCU"
+				(path "/ecba41b1-aaea-42ff-974f-d32d31949b5a/56c01f7d-fbb3-4890-a1bf-2494d3c40c85"
+					(reference "C521")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 256.54 185.42 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced no)
+		(uuid "93b85ead-c2ee-4c91-ab05-491f567fd677")
+		(property "Reference" "C522"
+			(at 258.57 184.15 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "1uF"
+			(at 258.57 186.69 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 256.54 185.42 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" ""
+			(at 256.54 185.42 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Description" ""
+			(at 256.54 185.42 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "1"
+			(uuid "92a46851-2da5-473e-ab15-b51bda5eb822")
+		)
+		(pin "2"
+			(uuid "57fba277-d8e1-4471-a009-f386ca498776")
+		)
+		(instances
+			(project "600V-FS-MCU"
+				(path "/ecba41b1-aaea-42ff-974f-d32d31949b5a/56c01f7d-fbb3-4890-a1bf-2494d3c40c85"
+					(reference "C522")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire (pts (xy 248.92 181.61) (xy 248.92 180.34)) (stroke (width 0) (type default)) (uuid "a9cf5cae-88e7-445a-94e9-3a40b18a35ba"))
+	(wire (pts (xy 256.54 181.61) (xy 256.54 180.34)) (stroke (width 0) (type default)) (uuid "1a77149b-770e-4cf0-b70f-1ae03d65fddd"))
+	(wire (pts (xy 248.92 189.23) (xy 248.92 190.50)) (stroke (width 0) (type default)) (uuid "5cc3acc0-fe2b-45dd-b012-9ad316a175e7"))
+	(wire (pts (xy 256.54 189.23) (xy 256.54 190.50)) (stroke (width 0) (type default)) (uuid "aac3162f-54b4-46e7-b7a9-69209c082411"))
+	(wire (pts (xy 256.54 190.50) (xy 248.92 190.50)) (stroke (width 0) (type default)) (uuid "50048400-6ed0-4f1f-90cb-67286b29cd08"))
+	(junction (at 248.92 190.50) (diameter 0) (color 0 0 0 0) (uuid "f60be070-a76c-45ab-9c2e-78cec68fff48"))
+	(wire (pts (xy 248.92 190.50) (xy 241.30 190.50)) (stroke (width 0) (type default)) (uuid "751edb7b-e645-42e0-bccb-27ab190d495f"))
+	(global_label "HV_GND" (shape input) (at 241.30 190.50 180) (fields_autoplaced no) (effects (font (size 1.27 1.27)) (justify right)) (uuid "5376b958-a510-4a81-9245-eb33ee45cd3e"))
+	(wire (pts (xy 264.16 208.28) (xy 261.62 208.28)) (stroke (width 0) (type default)) (uuid "bf3ee5a5-d97a-44da-9b4a-a44cf9d1eb6e"))
+	(wire (pts (xy 261.62 208.28) (xy 261.62 218.44)) (stroke (width 0) (type default)) (uuid "3dcaddf0-909f-4710-b472-4dc4e5eb2910"))
+	(wire (pts (xy 261.62 218.44) (xy 254.00 218.44)) (stroke (width 0) (type default)) (uuid "c761adf0-77d8-4a91-a49d-9cd8864fde82"))
+	(global_label "HV_GND" (shape input) (at 254.00 218.44 180) (fields_autoplaced no) (effects (font (size 1.27 1.27)) (justify right)) (uuid "d8074fb4-ecd7-4fe4-a70e-76b4de3127a9"))
+	(symbol
+		(lib_id "Device:C")
+		(at 251.46 203.20 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced no)
+		(uuid "90f32f2e-490f-4692-85c7-bd29f33134c8")
+		(property "Reference" "C520"
+			(at 243.21 203.20 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "10nF"
+			(at 254.00 203.20 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 251.46 203.20 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" ""
+			(at 251.46 203.20 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Description" ""
+			(at 251.46 203.20 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "1"
+			(uuid "2fc5735a-6f0d-4c70-977e-917f0d01034c")
+		)
+		(pin "2"
+			(uuid "86c3b237-8710-47f1-b22c-2f855375c975")
+		)
+		(instances
+			(project "600V-FS-MCU"
+				(path "/ecba41b1-aaea-42ff-974f-d32d31949b5a/56c01f7d-fbb3-4890-a1bf-2494d3c40c85"
+					(reference "C520")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 234.95 200.66 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced no)
+		(uuid "377404ae-7e87-40fc-bd69-3e6393d611db")
+		(property "Reference" "R522"
+			(at 229.87 198.12 270)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "10R"
+			(at 236.22 198.12 270)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 234.95 200.66 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" ""
+			(at 234.95 200.66 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Description" ""
+			(at 234.95 200.66 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "1"
+			(uuid "0032d77f-8b5d-49a5-8eed-89b89e4ef2cf")
+		)
+		(pin "2"
+			(uuid "db092a4e-a8b8-4dd0-80d6-e1c1d88f7972")
+		)
+		(instances
+			(project "600V-FS-MCU"
+				(path "/ecba41b1-aaea-42ff-974f-d32d31949b5a/56c01f7d-fbb3-4890-a1bf-2494d3c40c85"
+					(reference "R522")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 234.95 205.74 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced no)
+		(uuid "eb685c66-89e7-4376-8159-6b2a0597538b")
+		(property "Reference" "R523"
+			(at 229.87 208.92 270)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "10R"
+			(at 236.22 208.92 270)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 234.95 205.74 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" ""
+			(at 234.95 205.74 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Description" ""
+			(at 234.95 205.74 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "1"
+			(uuid "c6755000-190c-4b81-84c2-a3c90c7438cc")
+		)
+		(pin "2"
+			(uuid "527c152b-c205-4d01-a1a2-1a460213ccd7")
+		)
+		(instances
+			(project "600V-FS-MCU"
+				(path "/ecba41b1-aaea-42ff-974f-d32d31949b5a/56c01f7d-fbb3-4890-a1bf-2494d3c40c85"
+					(reference "R523")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire (pts (xy 226.06 200.66) (xy 231.14 200.66)) (stroke (width 0) (type default)) (uuid "f4dd8210-5e88-4461-971b-044458ab1013"))
+	(wire (pts (xy 238.76 200.66) (xy 251.46 200.66)) (stroke (width 0) (type default)) (uuid "472ce435-9f63-4c64-bc51-75f696bed245"))
+	(junction (at 251.46 200.66) (diameter 0) (color 0 0 0 0) (uuid "aefa4c3d-09c9-43a7-9e99-5fbaa073aa13"))
+	(wire (pts (xy 251.46 200.66) (xy 264.16 200.66)) (stroke (width 0) (type default)) (uuid "9bd7c30e-1d6a-465c-856f-d2c43d720582"))
+	(wire (pts (xy 251.46 200.66) (xy 251.46 199.39)) (stroke (width 0) (type default)) (uuid "dc2a5702-1cf1-4968-a131-a53ca036d440"))
+	(global_label "SHUNT_W_P" (shape input) (at 226.06 200.66 180) (fields_autoplaced no) (effects (font (size 1.27 1.27)) (justify right)) (uuid "da190434-48be-4f65-8826-507f5180f0e1"))
+	(wire (pts (xy 226.06 205.74) (xy 231.14 205.74)) (stroke (width 0) (type default)) (uuid "6825575a-ad66-4e0a-ac20-37d09b1d434f"))
+	(wire (pts (xy 238.76 205.74) (xy 251.46 205.74)) (stroke (width 0) (type default)) (uuid "0a41b405-40a2-4132-93ed-87a2de69c753"))
+	(junction (at 251.46 205.74) (diameter 0) (color 0 0 0 0) (uuid "654ab0c8-0fc0-487f-b21b-fce82df4d380"))
+	(wire (pts (xy 251.46 205.74) (xy 264.16 205.74)) (stroke (width 0) (type default)) (uuid "17dec2e9-0e29-4bd9-bd23-bea19f02e4c9"))
+	(wire (pts (xy 251.46 205.74) (xy 251.46 207.01)) (stroke (width 0) (type default)) (uuid "b2651df1-beaf-4562-8c9c-05c26ea5da6e"))
+	(global_label "SHUNT_W_N" (shape input) (at 226.06 205.74 180) (fields_autoplaced no) (effects (font (size 1.27 1.27)) (justify right)) (uuid "a47cce69-6675-477b-b8b0-0b4a3b29d024"))
+	(wire (pts (xy 289.56 198.12) (xy 292.10 198.12)) (stroke (width 0) (type default)) (uuid "ec26192f-b00e-4390-ac0c-d9b5fb3cc674"))
+	(wire (pts (xy 292.10 198.12) (xy 292.10 180.34)) (stroke (width 0) (type default)) (uuid "2a73ed3d-f287-4a97-8669-56a9b08e38b9"))
+	(wire (pts (xy 292.10 180.34) (xy 299.72 180.34)) (stroke (width 0) (type default)) (uuid "b1a16b30-d00f-48d1-afce-663edce6aa90"))
+	(junction (at 299.72 180.34) (diameter 0) (color 0 0 0 0) (uuid "b0cd6809-a6ca-4d2f-a823-098be934249d"))
+	(wire (pts (xy 299.72 180.34) (xy 307.34 180.34)) (stroke (width 0) (type default)) (uuid "67ac6b9d-e02c-428b-b22e-eafc5b18eafd"))
+	(global_label "+3V3" (shape input) (at 307.34 180.34 0) (fields_autoplaced no) (effects (font (size 1.27 1.27)) (justify left)) (uuid "b1fd2958-5461-4374-a626-8f6166add4bd"))
+	(symbol
+		(lib_id "Device:C")
+		(at 299.72 185.42 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced no)
+		(uuid "b42280a5-ad1c-40a7-bcac-589f9bc82b93")
+		(property "Reference" "C523"
+			(at 301.75 184.15 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "100nF"
+			(at 301.75 186.69 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 299.72 185.42 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" ""
+			(at 299.72 185.42 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Description" ""
+			(at 299.72 185.42 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "1"
+			(uuid "8767d480-0b4c-41b9-b4be-49e09b9dd762")
+		)
+		(pin "2"
+			(uuid "c37fbc3c-65c9-4cc8-ba32-614e8485fa21")
+		)
+		(instances
+			(project "600V-FS-MCU"
+				(path "/ecba41b1-aaea-42ff-974f-d32d31949b5a/56c01f7d-fbb3-4890-a1bf-2494d3c40c85"
+					(reference "C523")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire (pts (xy 299.72 181.61) (xy 299.72 180.34)) (stroke (width 0) (type default)) (uuid "a977e665-8578-4995-a364-290056759e25"))
+	(wire (pts (xy 299.72 189.23) (xy 299.72 190.50)) (stroke (width 0) (type default)) (uuid "7f00707e-099c-4acd-8289-9333eb117278"))
+	(wire (pts (xy 299.72 190.50) (xy 307.34 190.50)) (stroke (width 0) (type default)) (uuid "b1ae073a-fe73-4b85-b78b-d7de9f1e8bd4"))
+	(global_label "GND" (shape input) (at 307.34 190.50 0) (fields_autoplaced no) (effects (font (size 1.27 1.27)) (justify left)) (uuid "353702b1-30d2-4ba5-b7a2-e1a625e5e9a2"))
+	(wire (pts (xy 289.56 208.28) (xy 292.10 208.28)) (stroke (width 0) (type default)) (uuid "24e33ba0-9312-431d-962f-df466cd52321"))
+	(wire (pts (xy 292.10 208.28) (xy 292.10 215.90)) (stroke (width 0) (type default)) (uuid "259cb158-316a-4d0b-9127-a26da7d192eb"))
+	(wire (pts (xy 292.10 215.90) (xy 297.18 215.90)) (stroke (width 0) (type default)) (uuid "c8bd2a31-f3f1-4e9d-84a8-a4ef37d97167"))
+	(global_label "GND" (shape input) (at 297.18 215.90 0) (fields_autoplaced no) (effects (font (size 1.27 1.27)) (justify left)) (uuid "934f4933-aee1-4b78-8ca0-8d2d71763814"))
+	(symbol
+		(lib_id "Custom:TLV9001IDBVR")
+		(at 350.52 203.20 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced no)
+		(uuid "cba9fc64-5208-4219-80de-aee7b2e8f109")
+		(property "Reference" "U508"
+			(at 351.79 194.31 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "TLV9001IDBVR"
+			(at 351.79 212.09 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23-5"
+			(at 350.52 203.20 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" ""
+			(at 350.52 203.20 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Description" ""
+			(at 350.52 203.20 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "1"
+			(uuid "cf62a77b-823a-44e0-b6eb-5a47a10d4620")
+		)
+		(pin "2"
+			(uuid "ebc621cf-cae0-4fe9-9fee-1ed9b64a3293")
+		)
+		(pin "3"
+			(uuid "a07ba129-1f87-41c7-9109-87b2179f10c9")
+		)
+		(pin "4"
+			(uuid "5aced49f-0fce-4112-8ad7-5373c52c3dce")
+		)
+		(pin "5"
+			(uuid "db8d767f-5171-4082-87af-190171603e1c")
+		)
+		(instances
+			(project "600V-FS-MCU"
+				(path "/ecba41b1-aaea-42ff-974f-d32d31949b5a/56c01f7d-fbb3-4890-a1bf-2494d3c40c85"
+					(reference "U508")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 313.69 200.66 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced no)
+		(uuid "5b31a163-fbf8-493a-815b-3004665206e4")
+		(property "Reference" "R524"
+			(at 308.61 198.12 270)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "20k"
+			(at 314.96 198.12 270)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 313.69 200.66 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" ""
+			(at 313.69 200.66 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Description" ""
+			(at 313.69 200.66 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "1"
+			(uuid "0af86f6f-f1f4-48ac-ba97-9a1ba6c77b04")
+		)
+		(pin "2"
+			(uuid "974b5932-52d3-4b3f-a7e6-e5fc8a2ff0eb")
+		)
+		(instances
+			(project "600V-FS-MCU"
+				(path "/ecba41b1-aaea-42ff-974f-d32d31949b5a/56c01f7d-fbb3-4890-a1bf-2494d3c40c85"
+					(reference "R524")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire (pts (xy 289.56 200.66) (xy 309.88 200.66)) (stroke (width 0) (type default)) (uuid "7f35035b-586f-4177-a917-17d0beec3fb5"))
+	(wire (pts (xy 317.50 200.66) (xy 325.12 200.66)) (stroke (width 0) (type default)) (uuid "d437d5ed-7c42-400e-bc10-ac7c310a74d3"))
+	(junction (at 325.12 200.66) (diameter 0) (color 0 0 0 0) (uuid "96e51f89-0763-4cb0-ae47-0c3ba6c2d0dc"))
+	(wire (pts (xy 325.12 200.66) (xy 332.74 200.66)) (stroke (width 0) (type default)) (uuid "86a11e93-ac7a-43e3-80e6-19137a34fff6"))
+	(junction (at 332.74 200.66) (diameter 0) (color 0 0 0 0) (uuid "5b9154dc-7650-44a5-a74a-2383a4197e3f"))
+	(wire (pts (xy 332.74 200.66) (xy 340.36 200.66)) (stroke (width 0) (type default)) (uuid "16975bde-81b7-4223-88ca-827a15f81696"))
+	(symbol
+		(lib_id "Device:R")
+		(at 325.12 191.77 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced no)
+		(uuid "f7550f56-2134-4cba-b3f9-fa838c29b2fc")
+		(property "Reference" "R525"
+			(at 327.15 190.50 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "30k"
+			(at 327.15 193.04 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 325.12 191.77 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" ""
+			(at 325.12 191.77 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Description" ""
+			(at 325.12 191.77 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "1"
+			(uuid "7246457c-77c4-43ea-8406-d6f98f45b9b3")
+		)
+		(pin "2"
+			(uuid "2b56cd12-a8d3-40e4-8633-a467ef1ee183")
+		)
+		(instances
+			(project "600V-FS-MCU"
+				(path "/ecba41b1-aaea-42ff-974f-d32d31949b5a/56c01f7d-fbb3-4890-a1bf-2494d3c40c85"
+					(reference "R525")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire (pts (xy 325.12 200.66) (xy 325.12 195.58)) (stroke (width 0) (type default)) (uuid "f3a2bc2f-98a2-4b35-813c-7f12848e9b3f"))
+	(wire (pts (xy 325.12 187.96) (xy 325.12 185.42)) (stroke (width 0) (type default)) (uuid "0aad03c5-2425-4861-9893-d0bfa84e3962"))
+	(global_label "+3V3" (shape input) (at 325.12 185.42 0) (fields_autoplaced no) (effects (font (size 1.27 1.27)) (justify left)) (uuid "d55bb7f0-11a4-4e17-b1cb-5924aee0339d"))
+	(symbol
+		(lib_id "Device:R")
+		(at 332.74 214.63 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced no)
+		(uuid "5e484b59-c354-4ff3-ac2a-3f994857b46d")
+		(property "Reference" "R526"
+			(at 334.77 213.36 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "30k"
+			(at 334.77 215.90 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 332.74 214.63 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" ""
+			(at 332.74 214.63 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Description" ""
+			(at 332.74 214.63 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "1"
+			(uuid "b666c183-a659-4d2b-9b25-5e773ba23870")
+		)
+		(pin "2"
+			(uuid "7397bbf1-3053-4a96-b166-849304a62ab9")
+		)
+		(instances
+			(project "600V-FS-MCU"
+				(path "/ecba41b1-aaea-42ff-974f-d32d31949b5a/56c01f7d-fbb3-4890-a1bf-2494d3c40c85"
+					(reference "R526")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire (pts (xy 332.74 200.66) (xy 332.74 210.82)) (stroke (width 0) (type default)) (uuid "db702a0b-269c-4569-ba46-98687fb6fce4"))
+	(wire (pts (xy 332.74 218.44) (xy 332.74 220.98)) (stroke (width 0) (type default)) (uuid "c3f33058-4d90-49ae-9cf5-9e115d83c13e"))
+	(global_label "GND" (shape input) (at 332.74 220.98 0) (fields_autoplaced no) (effects (font (size 1.27 1.27)) (justify left)) (uuid "aa8548a8-6aca-4630-b956-786da0237e41"))
+	(symbol
+		(lib_id "Device:R")
+		(at 313.69 205.74 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced no)
+		(uuid "8b550bd1-c8d7-4f9d-8be0-aa22b71717d3")
+		(property "Reference" "R527"
+			(at 308.61 208.92 270)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "20k"
+			(at 314.96 208.92 270)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 313.69 205.74 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" ""
+			(at 313.69 205.74 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Description" ""
+			(at 313.69 205.74 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "1"
+			(uuid "2b145de1-010b-47fd-ade1-4592df4ace58")
+		)
+		(pin "2"
+			(uuid "caccf3e9-59c8-4ef7-9a5b-cce42f6e8a64")
+		)
+		(instances
+			(project "600V-FS-MCU"
+				(path "/ecba41b1-aaea-42ff-974f-d32d31949b5a/56c01f7d-fbb3-4890-a1bf-2494d3c40c85"
+					(reference "R527")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire (pts (xy 289.56 205.74) (xy 309.88 205.74)) (stroke (width 0) (type default)) (uuid "9e4d1217-6d6a-487a-bc92-1b9d7bb7f792"))
+	(wire (pts (xy 317.50 205.74) (xy 322.58 205.74)) (stroke (width 0) (type default)) (uuid "f68ba2a5-cd8d-4dda-9fdb-6602c27b4bd4"))
+	(junction (at 322.58 205.74) (diameter 0) (color 0 0 0 0) (uuid "3b74a8a1-c9aa-4016-ba66-e167b1a255dd"))
+	(wire (pts (xy 322.58 205.74) (xy 340.36 205.74)) (stroke (width 0) (type default)) (uuid "585050f1-a17d-47b7-a136-63e5e6b2ab1f"))
+	(symbol
+		(lib_id "Device:R")
+		(at 346.71 226.06 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced no)
+		(uuid "f776502f-418e-440f-808f-0e800aefa06b")
+		(property "Reference" "R528"
+			(at 341.63 229.24 270)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "15k"
+			(at 347.98 229.24 270)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 346.71 226.06 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" ""
+			(at 346.71 226.06 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Description" ""
+			(at 346.71 226.06 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "1"
+			(uuid "d3628035-f7fe-416d-bb79-531e0342a95e")
+		)
+		(pin "2"
+			(uuid "790ec68e-0066-42b1-bd3c-1c7ab2e5d730")
+		)
+		(instances
+			(project "600V-FS-MCU"
+				(path "/ecba41b1-aaea-42ff-974f-d32d31949b5a/56c01f7d-fbb3-4890-a1bf-2494d3c40c85"
+					(reference "R528")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire (pts (xy 322.58 205.74) (xy 322.58 226.06)) (stroke (width 0) (type default)) (uuid "980819e6-e6b4-4731-a91d-465bc3503456"))
+	(wire (pts (xy 322.58 226.06) (xy 342.90 226.06)) (stroke (width 0) (type default)) (uuid "523de31a-404a-4eed-a7c6-e6d1886a3ab2"))
+	(wire (pts (xy 350.52 226.06) (xy 365.76 226.06)) (stroke (width 0) (type default)) (uuid "e557a19e-bf48-4446-9cb2-b5aa802990ed"))
+	(wire (pts (xy 365.76 226.06) (xy 365.76 203.20)) (stroke (width 0) (type default)) (uuid "7efd2334-27fd-4334-a09e-d423f94e8654"))
+	(wire (pts (xy 350.52 213.36) (xy 350.52 215.90)) (stroke (width 0) (type default)) (uuid "e1c6868a-1383-4a0e-b8e4-1f48bcb2541c"))
+	(wire (pts (xy 350.52 215.90) (xy 353.06 215.90)) (stroke (width 0) (type default)) (uuid "d11f3f4c-def4-4c2f-9124-47989addb343"))
+	(global_label "GND" (shape input) (at 353.06 215.90 0) (fields_autoplaced no) (effects (font (size 1.27 1.27)) (justify left)) (uuid "b5921cbc-6420-472b-a78f-855d55455a88"))
+	(wire (pts (xy 350.52 193.04) (xy 350.52 180.34)) (stroke (width 0) (type default)) (uuid "cc4caa64-3f6b-4717-b622-8ef2cf2e6615"))
+	(wire (pts (xy 350.52 180.34) (xy 358.14 180.34)) (stroke (width 0) (type default)) (uuid "006e8545-ce25-4506-933a-9c0b61918b8b"))
+	(junction (at 358.14 180.34) (diameter 0) (color 0 0 0 0) (uuid "f704e714-171c-44c9-b535-9ff6514ed0e7"))
+	(wire (pts (xy 358.14 180.34) (xy 363.22 180.34)) (stroke (width 0) (type default)) (uuid "61d05870-0dfe-42f8-a044-8b030eb15c92"))
+	(global_label "+3V3" (shape input) (at 363.22 180.34 0) (fields_autoplaced no) (effects (font (size 1.27 1.27)) (justify left)) (uuid "b12fbedd-381f-48de-9ec2-4e4c06024ed9"))
+	(symbol
+		(lib_id "Device:C")
+		(at 358.14 185.42 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced no)
+		(uuid "abbcbbae-4b60-4428-a5ca-cb9acd5dbd93")
+		(property "Reference" "C524"
+			(at 360.17 184.15 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "100nF"
+			(at 360.17 186.69 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 358.14 185.42 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" ""
+			(at 358.14 185.42 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Description" ""
+			(at 358.14 185.42 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "1"
+			(uuid "a66dbb1e-e6ab-4a75-a0d5-682ed71aca8c")
+		)
+		(pin "2"
+			(uuid "a40f4466-98bf-49ef-8365-95f738d340e0")
+		)
+		(instances
+			(project "600V-FS-MCU"
+				(path "/ecba41b1-aaea-42ff-974f-d32d31949b5a/56c01f7d-fbb3-4890-a1bf-2494d3c40c85"
+					(reference "C524")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire (pts (xy 358.14 181.61) (xy 358.14 180.34)) (stroke (width 0) (type default)) (uuid "dfcfd974-2257-4368-8510-5c8701a587d2"))
+	(wire (pts (xy 358.14 189.23) (xy 358.14 190.50)) (stroke (width 0) (type default)) (uuid "ad0036c5-60f9-47ae-ba84-e15330188a93"))
+	(wire (pts (xy 358.14 190.50) (xy 363.22 190.50)) (stroke (width 0) (type default)) (uuid "ead7e8e8-e430-4126-b052-19781e177ecb"))
+	(global_label "GND" (shape input) (at 363.22 190.50 0) (fields_autoplaced no) (effects (font (size 1.27 1.27)) (justify left)) (uuid "9b9fd0f7-34c2-480e-b0d4-f9c496e32d0b"))
+	(symbol
+		(lib_id "Device:R")
+		(at 372.11 203.20 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced no)
+		(uuid "ec9937b5-9676-4d2c-bf7c-21edaa61e52b")
+		(property "Reference" "R529"
+			(at 367.03 200.66 270)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "100R"
+			(at 373.38 200.66 270)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 372.11 203.20 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" ""
+			(at 372.11 203.20 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Description" ""
+			(at 372.11 203.20 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "1"
+			(uuid "3db9f48b-f738-4f82-b1cf-dd29ea1931a4")
+		)
+		(pin "2"
+			(uuid "4525d6e5-b9c6-4fa9-9b53-0e811f57ae62")
+		)
+		(instances
+			(project "600V-FS-MCU"
+				(path "/ecba41b1-aaea-42ff-974f-d32d31949b5a/56c01f7d-fbb3-4890-a1bf-2494d3c40c85"
+					(reference "R529")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire (pts (xy 360.68 203.20) (xy 365.76 203.20)) (stroke (width 0) (type default)) (uuid "83f0dec3-d88b-4a02-a074-2797f987cb66"))
+	(junction (at 365.76 203.20) (diameter 0) (color 0 0 0 0) (uuid "2526b705-f8dd-4656-82a1-35e6f7683f77"))
+	(wire (pts (xy 365.76 203.20) (xy 368.30 203.20)) (stroke (width 0) (type default)) (uuid "47b8afec-caf9-4630-821f-eba6380594b6"))
+	(wire (pts (xy 375.92 203.20) (xy 381.00 203.20)) (stroke (width 0) (type default)) (uuid "e4c0aed8-d296-4500-ae2b-0fd70279803c"))
+	(junction (at 381.00 203.20) (diameter 0) (color 0 0 0 0) (uuid "f666635a-c90a-480c-b5dd-16e9d43ab32e"))
+	(wire (pts (xy 381.00 203.20) (xy 386.08 203.20)) (stroke (width 0) (type default)) (uuid "c8172bad-cf83-43c9-a154-a9ab5cb3ccbe"))
+	(global_label "ADC_IW" (shape output) (at 386.08 203.20 0) (fields_autoplaced no) (effects (font (size 1.27 1.27)) (justify left)) (uuid "14ebc297-bf38-4070-8477-8e783b8b487a"))
+	(symbol
+		(lib_id "Device:C")
+		(at 381.00 209.55 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced no)
+		(uuid "7d5cde91-25f1-401f-abb7-89e2f583f771")
+		(property "Reference" "C525"
+			(at 383.03 208.28 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "1nF"
+			(at 383.03 210.82 0)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 381.00 209.55 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Datasheet" ""
+			(at 381.00 209.55 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(property "Description" ""
+			(at 381.00 209.55 0)
+			(effects (font (size 1.27 1.27)) (hide yes))
+		)
+		(pin "1"
+			(uuid "681650c3-55df-41a9-b76e-baa0b31d4fe5")
+		)
+		(pin "2"
+			(uuid "158aa8df-819c-4808-b0b4-4f3a9993fbe4")
+		)
+		(instances
+			(project "600V-FS-MCU"
+				(path "/ecba41b1-aaea-42ff-974f-d32d31949b5a/56c01f7d-fbb3-4890-a1bf-2494d3c40c85"
+					(reference "C525")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire (pts (xy 381.00 203.20) (xy 381.00 205.74)) (stroke (width 0) (type default)) (uuid "43521c51-9574-4404-be35-5fd43fc8327d"))
+	(wire (pts (xy 381.00 213.36) (xy 381.00 215.90)) (stroke (width 0) (type default)) (uuid "4e8ab98a-3e2c-45f5-a6c6-4a23b817e1c6"))
+	(global_label "GND" (shape input) (at 381.00 215.90 0) (fields_autoplaced no) (effects (font (size 1.27 1.27)) (justify left)) (uuid "c130b734-23b8-4f54-9f56-dde8d280d8b4"))
+	(sheet_instances
+		(path "/"
+			(page "6")
+		)
+	)
+	(embedded_fonts no)
+)

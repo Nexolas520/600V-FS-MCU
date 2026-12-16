@@ -657,8 +657,24 @@
       "Root"
     ],
     [
-      "c0f5baed-2e6b-44db-b702-628d45736f21",
+      "4f9044dd-85fc-48df-b158-56f47c8950a0",
       "Microcontroller"
+    ],
+    [
+      "cbc429e0-7a23-4cb7-85a8-f101cc2c8f00",
+      "Power_Supply"
+    ],
+    [
+      "84464972-64fd-4dd6-a4e5-723b9fea6384",
+      "Gate_Drivers"
+    ],
+    [
+      "6ba7939c-9980-42f1-ad35-a71f37ad3917",
+      "Inverter_Power_Stage"
+    ],
+    [
+      "56c01f7d-fbb3-4890-a1bf-2494d3c40c85",
+      "Sensing"
     ]
   ],
   "text_variables": {},

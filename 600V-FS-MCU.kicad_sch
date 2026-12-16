@@ -1,63 +1,235 @@
 (kicad_sch
-	(version 20260306)
+	(version 20250114)
 	(generator "eeschema")
 	(generator_version "10.0")
 	(uuid "ecba41b1-aaea-42ff-974f-d32d31949b5a")
-	(paper "A4")
+	(paper "A3")
 	(lib_symbols)
+	(text "600V-FS-MCU: ISOLATED 3-PHASE SiC INVERTER (C3M0016120K + F280049CPMS)"
+		(exclude_from_sim no)
+		(at 30 25 0)
+		(effects (font (size 3.0 3.0) (bold yes)) (justify left))
+		(uuid "7c43a6cc-12ce-41c1-8db0-90626ce5d243")
+	)
+	(text "Phase UVW | Full 600V Isolation | TS2620N21E11 Resolver + Isolated Emrax Temp + Hall/Encoder | ISO1050 CAN | RFE/FRG | Fused TSMP"
+		(exclude_from_sim no)
+		(at 30 33 0)
+		(effects (font (size 1.4 1.4)) (justify left))
+		(uuid "ba0bf2cf-b4ac-4f46-87ac-73ffcee1a3a4")
+	)
 	(sheet
-		(at 215.265 37.465)
-		(size 24.13 12.7)
+		(at 30 45)
+		(size 75 38)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(fill
-			(color 0 0 0 0)
-		)
-		(uuid "c0f5baed-2e6b-44db-b702-628d45736f21")
+		(stroke (width 0.254) (type solid))
+		(fill (color 0 0 0 0))
+		(uuid "4f9044dd-85fc-48df-b158-56f47c8950a0")
 		(property "Sheetname" "Microcontroller"
-			(at 215.265 36.7534 0)
-			(show_name no)
+			(at 30 43.0 0)
+			(show_name yes)
 			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
+			(effects (font (size 1.8 1.8) (bold yes)) (justify left bottom))
 		)
 		(property "Sheetfile" "MCU.kicad_sch"
-			(at 215.265 50.7496 0)
-			(show_name no)
+			(at 30 85.0 0)
+			(show_name yes)
 			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Field2" ""
-			(at 215.265 37.465 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
+			(effects (font (size 1.4 1.4)) (justify left top))
 		)
 		(instances
 			(project "600V-FS-MCU"
 				(path "/ecba41b1-aaea-42ff-974f-d32d31949b5a"
 					(page "2")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 125 45)
+		(size 75 38)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke (width 0.254) (type solid))
+		(fill (color 0 0 0 0))
+		(uuid "cbc429e0-7a23-4cb7-85a8-f101cc2c8f00")
+		(property "Sheetname" "Power_Supply"
+			(at 125 43.0 0)
+			(show_name yes)
+			(do_not_autoplace no)
+			(effects (font (size 1.8 1.8) (bold yes)) (justify left bottom))
+		)
+		(property "Sheetfile" "Power_Supply.kicad_sch"
+			(at 125 85.0 0)
+			(show_name yes)
+			(do_not_autoplace no)
+			(effects (font (size 1.4 1.4)) (justify left top))
+		)
+		(instances
+			(project "600V-FS-MCU"
+				(path "/ecba41b1-aaea-42ff-974f-d32d31949b5a"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 220 45)
+		(size 75 38)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke (width 0.254) (type solid))
+		(fill (color 0 0 0 0))
+		(uuid "84464972-64fd-4dd6-a4e5-723b9fea6384")
+		(property "Sheetname" "Gate_Drivers"
+			(at 220 43.0 0)
+			(show_name yes)
+			(do_not_autoplace no)
+			(effects (font (size 1.8 1.8) (bold yes)) (justify left bottom))
+		)
+		(property "Sheetfile" "Gate_Drivers.kicad_sch"
+			(at 220 85.0 0)
+			(show_name yes)
+			(do_not_autoplace no)
+			(effects (font (size 1.4 1.4)) (justify left top))
+		)
+		(instances
+			(project "600V-FS-MCU"
+				(path "/ecba41b1-aaea-42ff-974f-d32d31949b5a"
+					(page "4")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 315 45)
+		(size 75 38)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke (width 0.254) (type solid))
+		(fill (color 0 0 0 0))
+		(uuid "6ba7939c-9980-42f1-ad35-a71f37ad3917")
+		(property "Sheetname" "Inverter_Power_Stage"
+			(at 315 43.0 0)
+			(show_name yes)
+			(do_not_autoplace no)
+			(effects (font (size 1.8 1.8) (bold yes)) (justify left bottom))
+		)
+		(property "Sheetfile" "Inverter_Power_Stage.kicad_sch"
+			(at 315 85.0 0)
+			(show_name yes)
+			(do_not_autoplace no)
+			(effects (font (size 1.4 1.4)) (justify left top))
+		)
+		(instances
+			(project "600V-FS-MCU"
+				(path "/ecba41b1-aaea-42ff-974f-d32d31949b5a"
+					(page "5")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 30 115)
+		(size 75 38)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke (width 0.254) (type solid))
+		(fill (color 0 0 0 0))
+		(uuid "56c01f7d-fbb3-4890-a1bf-2494d3c40c85")
+		(property "Sheetname" "Sensing"
+			(at 30 113.0 0)
+			(show_name yes)
+			(do_not_autoplace no)
+			(effects (font (size 1.8 1.8) (bold yes)) (justify left bottom))
+		)
+		(property "Sheetfile" "Sensing.kicad_sch"
+			(at 30 155.0 0)
+			(show_name yes)
+			(do_not_autoplace no)
+			(effects (font (size 1.4 1.4)) (justify left top))
+		)
+		(instances
+			(project "600V-FS-MCU"
+				(path "/ecba41b1-aaea-42ff-974f-d32d31949b5a"
+					(page "6")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 125 115)
+		(size 75 38)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke (width 0.254) (type solid))
+		(fill (color 0 0 0 0))
+		(uuid "9a12e840-3c51-4a7b-9d1e-88f4c2107b33")
+		(property "Sheetname" "TS_Distribution"
+			(at 125 113.0 0)
+			(show_name yes)
+			(do_not_autoplace no)
+			(effects (font (size 1.8 1.8) (bold yes)) (justify left bottom))
+		)
+		(property "Sheetfile" "TS_Distribution.kicad_sch"
+			(at 125 155.0 0)
+			(show_name yes)
+			(do_not_autoplace no)
+			(effects (font (size 1.4 1.4)) (justify left top))
+		)
+		(instances
+			(project "600V-FS-MCU"
+				(path "/ecba41b1-aaea-42ff-974f-d32d31949b5a"
+					(page "7")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 220 115)
+		(size 75 38)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke (width 0.254) (type solid))
+		(fill (color 0 0 0 0))
+		(uuid "a7b3c912-5e84-4d2f-b610-39e471c82a55")
+		(property "Sheetname" "Motor_Feedback"
+			(at 220 113.0 0)
+			(show_name yes)
+			(do_not_autoplace no)
+			(effects (font (size 1.8 1.8) (bold yes)) (justify left bottom))
+		)
+		(property "Sheetfile" "Motor_Feedback.kicad_sch"
+			(at 220 155.0 0)
+			(show_name yes)
+			(do_not_autoplace no)
+			(effects (font (size 1.4 1.4)) (justify left top))
+		)
+		(instances
+			(project "600V-FS-MCU"
+				(path "/ecba41b1-aaea-42ff-974f-d32d31949b5a"
+					(page "8")
 				)
 			)
 		)
