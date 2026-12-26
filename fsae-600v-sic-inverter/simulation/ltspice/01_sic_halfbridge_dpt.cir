@@ -1,0 +1,105 @@
+* ============================================================================
+* 01_sic_halfbridge_dpt.cir — 600V SiC Half-Bridge Double-Pulse Test (DPT)
+* FSAE 600V SiC Inverter — Step 2 Verification
+* 2x Parallel Wolfspeed C3M0016120K (TO-247-4 Kelvin Source) per switch
+* Gate Drive: +15V / -4V (UCC21750-Q1), Rg_on = 4.7 ohm, Rg_off = 2.2 ohm
+* Active Miller Clamp: R_clmp = 0.8 ohm engaged when Vgs < -1.0V
+* ============================================================================
+
+.param V_DC=600
+.param L_LOAD=120u
+.param L_KS=1.0n
+.param RG_ON=4.7
+.param RG_OFF=2.2
+
+* --- DC-Link Supply & Local Film Capacitor Bank + Phase-Leg Snubber ---
+Vbus dc_src 0 {V_DC}
+Rbus dc_src dc_cap_p 5m
+Lbus dc_cap_p dc_p 12n
+Cdc_bank dc_cap_p 0 480u Rser=0.475m Lser=8n
+* Local phase-leg low-ESL 100nF 1200V film/C0G snubber right across half-bridge
+Csnub dc_p sn_mid 100n
+Rsnub sn_mid dc_n 0.5
+L_dc_ret dc_n 0 6n
+
+* --- Clamped Inductive DPT Load Inductor (from DC+ to SW node) ---
+* First pulse (1us -> 57us = 56us) charges L_LOAD to ~280 A (600V * 56us / 120uH = 280 A)
+Lload dc_p sw_node {L_LOAD} Rser=2m
+
+* --- High-Side Switch (2x Parallel C3M0016120K, Held OFF at -4V w/ Active Miller Clamp) ---
+L_hd1 dc_p hd1 2n
+L_hd2 dc_p hd2 2n
+X_QH1 hd1 hg1 sw_node hks1 C3M0016120K_MOD PARAMS: RON_SCALE=1.00
+X_QH2 hd2 hg2 sw_node hks2 C3M0016120K_MOD PARAMS: RON_SCALE=1.03
+L_hks1 hks1 hs_com {L_KS}
+L_hks2 hks2 hs_com {L_KS}
+L_hs_s sw_node hs_com 2n
+
+Vhs_off hs_drv hs_com -4
+Rhg1 hs_drv hg1 {RG_OFF}
+Rhg2 hs_drv hg2 {RG_OFF}
+* Active Miller Clamp (UCC21750 CLMPI clamps gate directly to VEE=-4V when Vgs < -1.0V)
+S_hclmp1 hg1 hs_drv hclmp_ctl 0 SW_CLMP
+S_hclmp2 hg2 hs_drv hclmp_ctl 0 SW_CLMP
+B_hclmp hclmp_ctl 0 V=if(V(hg1,hs_com) < -1.0, 5, 0)
+
+* --- Low-Side Switch (2x Parallel C3M0016120K, Active DPT Switch) ---
+* Realistic 5% Rds(on) and 0.5nH layout asymmetry to verify parallel current sharing
+L_ld1 sw_node ld1 3.0n
+L_ld2 sw_node ld2 3.5n
+X_QL1 ld1 lg1 ls1 lks1 C3M0016120K_MOD PARAMS: RON_SCALE=1.00
+X_QL2 ld2 lg2 ls2 lks2 C3M0016120K_MOD PARAMS: RON_SCALE=1.05
+L_ls1 ls1 dc_n 3.0n
+L_ls2 ls2 dc_n 3.5n
+L_lks1 lks1 ls_com {L_KS}
+L_lks2 lks2 ls_com {L_KS}
+* Tie ls_com reference tightly to Kelvin star point
+R_ks_ref ls_com dc_n 10
+
+* Low-Side Gate Driver (+15V / -4V, split OUTH / OUTL)
+B_lsdrv ls_drv_raw ls_com V=if((time>=1u & time<=57u) | (time>=62u & time<=66u), 15, -4)
+R_drv_int ls_drv_raw ls_drv 0.5
+C_drv_slew ls_drv ls_com 1n
+
+* Split Turn-On / Turn-Off paths + individual Rg_on / Rg_off per parallel MOSFET
+D_on1 ls_drv lg1_on D_IDEAL
+R_gon1 lg1_on lg1 {RG_ON}
+D_off1 lg1_off ls_drv D_IDEAL
+R_goff1 lg1 lg1_off {RG_OFF}
+
+D_on2 ls_drv lg2_on D_IDEAL
+R_gon2 lg2_on lg2 {RG_ON}
+D_off2 lg2_off ls_drv D_IDEAL
+R_goff2 lg2 lg2_off {RG_OFF}
+
+* --- Behavioral Physics Model for Wolfspeed C3M0016120K (1200V, 22mohm @ 125C) ---
+.subckt C3M0016120K_MOD D G S KS PARAMS: RON_SCALE=1.0
+Rg_int G g_int 2.6
+Cgs g_int KS 5.4n
+Cgd_hi D g_int 25p
+Cgd_lo D g_int Q=380p*15*atan(x/15)
+Cds D S 260p
+M1 D g_int S S SIC_16M_NMOS W={1/RON_SCALE} L=1
+Dbody S D SIC_BODY_D
+L_bond S KS 0.5n
+.ends
+
+.model SIC_16M_NMOS VDMOS(Rg=0.1 Vto=2.4 Rd=0.011 Rs=0.011 Rb=0.02 Kp=120 Lambda=0.002 Cgdmax=0 Cgdmin=0 Cgs=0 Cjo=0)
+.model SIC_BODY_D D(Is=1e-12 N=4.5 Rs=0.018 Cjo=150p M=0.5 Vj=2.8 Tt=22n)
+.model D_IDEAL D(Ron=0.05 Roff=10Meg Vfwd=0.3)
+.model SW_CLMP SW(Ron=0.8 Roff=10Meg Vt=2.5 Vh=0.2)
+
+* --- Transient Analysis (Tstart=0 so all .meas absolute timestamps match!) ---
+.tran 0 68u 0 5n
+.options reltol=1e-3 abstol=1e-9 vntol=1e-4
+
+.meas TRAN I_load_57u FIND I(Lload) AT=56.9u
+.meas TRAN I_QL1_pk MAX I(L_ld1) FROM=56.5u TO=57.1u
+.meas TRAN I_QL2_pk MAX I(L_ld2) FROM=56.5u TO=57.1u
+.meas TRAN Vds_off_pk MAX V(sw_node,dc_n) FROM=56.9u TO=58.5u
+.meas TRAN Vgs_HS_miller_pk MAX V(hg1,hs_com) FROM=61.9u TO=63.0u
+.meas TRAN Vgs_HS_miller_min MIN V(hg1,hs_com) FROM=56.9u TO=58.5u
+.meas TRAN Vgs_LS_on FIND V(lg1,ls_com) AT=56.5u
+.meas TRAN E_off_tot_mJ INTEG (V(ld1,ls1)*I(L_ld1) + V(ld2,ls2)*I(L_ld2))*1e3 FROM=56.98u TO=57.6u
+.meas TRAN E_on_tot_mJ INTEG (V(ld1,ls1)*I(L_ld1) + V(ld2,ls2)*I(L_ld2))*1e3 FROM=61.98u TO=62.6u
+.end

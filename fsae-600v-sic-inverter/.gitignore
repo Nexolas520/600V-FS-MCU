@@ -1,0 +1,32 @@
+# KiCad backups, autosaves, and temporary files
+*.kicad_pcb-bak
+*.kicad_sch-bak
+*-backups/
+fp-info-cache
+*.lck
+*.tmp
+~*
+
+# LTspice simulation outputs (keep .asc, .asy, .plt, .lib)
+*.raw
+*.log
+*.fft
+*.op.raw
+
+# MATLAB temporary files
+*.asv
+*.mex*
+slprj/
+*.slxc
+
+# TI Code Composer Studio build outputs
+firmware/ccs_project/Debug/
+firmware/ccs_project/Release/
+firmware/ccs_project/CPU1_FLASH/
+firmware/ccs_project/CPU1_RAM/
+.metadata/
+
+# OS & Editor files
+.DS_Store
+Thumbs.db
+*.swp

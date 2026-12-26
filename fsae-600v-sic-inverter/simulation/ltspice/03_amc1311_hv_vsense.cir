@@ -1,0 +1,45 @@
+* ============================================================================
+* 03_amc1311_hv_vsense.cir — Isolated 0-650V HV DC-Link Voltage Sense
+* FSAE 600V SiC Inverter — Step 2 Verification
+* Chain: 4x 220kOhm (880kOhm) / 2.70kOhm HV Divider -> TI AMC1311-Q1 (G=1.0)
+*        -> TI OPA365 Diff-to-Single-Ended (G=1.50, fc=48.2kHz) -> 0-3.0V ADC
+* ============================================================================
+
+* --- HV DC-Link Input & 4-Stage 1206 HV Resistor Divider (880k / 2.70k) ---
+V_hv hv_p 0 600 AC 1
+R_hv1 hv_p n1 220k
+R_hv2 n1 n2 220k
+R_hv3 n2 n3 220k
+R_hv4 n3 hv_in 220k
+R_bot hv_in 0 2.70k
+C_hv_filt hv_in 0 1n
+
+* --- TI AMC1311-Q1 Reinforced Isolated Amplifier (0-2.0V Linear Input, G=1.0, Vcm=1.44V) ---
+B_outp amc_p 0 V=1.44 + 0.5*limit(V(hv_in), -0.1, 2.05)
+B_outn amc_n 0 V=1.44 - 0.5*limit(V(hv_in), -0.1, 2.05)
+
+* --- TI OPA365 Differential-to-Single-Ended Stage (G = Rf/Rin = 15k/10k = 1.50 V/V) ---
+R_in_p amc_p op_p 10k
+R_gnd_p op_p 0 15k
+C_p op_p 0 220p
+
+R_in_n amc_n op_n 10k
+R_f op_n vdc_adc 15k
+C_f op_n vdc_adc 220p
+
+E_opa op_raw 0 op_p op_n 1e5
+R_op_out op_raw vdc_adc 10
+
+* Post-opamp ADC anti-aliasing RC filter (100 ohm + 4.7 nF -> fc = 338 kHz)
+R_adc vdc_adc vdc_mcu 100
+C_adc vdc_mcu 0 4.7n
+
+* --- DC Sweep from 0V to 650V (covers 120V Phase 1 & 600V Phase 2) ---
+.dc V_hv 0 650 5
+
+.meas DC V_adc_120V FIND V(vdc_mcu) AT=120
+.meas DC V_adc_550V FIND V(vdc_mcu) AT=550
+.meas DC V_adc_600V FIND V(vdc_mcu) AT=600
+.meas DC V_adc_650V FIND V(vdc_mcu) AT=650
+.meas DC V_amcin_650V FIND V(hv_in) AT=650
+.end

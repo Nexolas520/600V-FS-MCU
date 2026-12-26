@@ -1,0 +1,46 @@
+* ============================================================================
+* 04_lem_current_scaling.cir — LEM HO 200-S-0100 Precision Differential Scaling
+* FSAE 600V SiC Inverter — Step 3 Verification (Board 3 Sheet 5)
+* LEM HO 200-S-0100: Vref = 2.50V, Sensitivity = 4.0 mV/A, Range = +/-500 Apeak
+*   Vout = Vref + 0.004 * Ip  (0.50V @ -500A, 2.50V @ 0A, 4.50V @ +500A)
+* TLV9062-Q1 Diff Amp (Rin=20.0k, Rf=12.0k, G=0.600, Vmid=1.500V, Cf=100pF -> fc=132.6kHz):
+*   V_ADC = 1.500V + 0.600*(Vout - Vref)  -> 0.300V @ -500A, 1.500V @ 0A, 2.700V @ +500A
+*   Sensitivity at MCU ADC/CMPSS = 2.40 mV/A (headroom up to +/-625A before 0/3.0V rails!)
+* ============================================================================
+
+* Primary current sweep parameter Ip from -500A to +500A
+V_ip ip_node 0 0 AC 1
+
+* LEM HO 200-S-0100 output model (with realistic +20mV Vref offset drift to verify CMRR!)
+V_lem_ref lem_vref 0 2.52
+B_lem_out lem_vout 0 V=V(lem_vref) + 0.004*V(ip_node)
+
+* Precision 1.500V Midpoint Reference (derived from 3.000V REF3430-Q1 / 2 buffered)
+V_mid v_1v5 0 1.500
+
+* TLV9062-Q1 Differential Scaling Amplifier (G = 12k / 20k = 0.600 V/V)
+R_inp lem_vout op_p 20k
+R_mid op_p v_1v5 12k
+C_p   op_p v_1v5 100p
+
+R_inn lem_vref op_n 20k
+R_fb  op_n op_out 12k
+C_f   op_n op_out 100p
+
+* Ideal rail-to-rail TLV9062 behavioral model (3.3V supply)
+B_opa op_raw 0 V=limit(1e5*(V(op_p)-V(op_n)), 0.01, 3.29)
+R_out op_raw op_out 10
+
+* ADC kickback / anti-alias filter (100 ohm + 1 nF -> fc = 1.59 MHz, fast CMPSS OCP!)
+R_adc op_out adc_in 100
+C_adc adc_in 0 1n
+
+.dc V_ip -500 500 25
+
+.meas DC Vadc_m500A FIND V(adc_in) AT=-500
+.meas DC Vadc_m250A FIND V(adc_in) AT=-250
+.meas DC Vadc_0A    FIND V(adc_in) AT=0
+.meas DC Vadc_p250A FIND V(adc_in) AT=250
+.meas DC Vadc_p350A FIND V(adc_in) AT=350
+.meas DC Vadc_p500A FIND V(adc_in) AT=500
+.end

@@ -1,0 +1,66 @@
+* ============================================================================
+* 02_ucc21750_desat_sto.cir — TI UCC21750-Q1 DESAT Short-Circuit & STO Audit
+* FSAE 600V SiC Inverter — Step 2 Verification
+* Verifies:
+*   1. Normal conduction (Vds = 3.0V @ 300A): V_desat stays ~4.7V << 9.0V (no false trip)
+*   2. Hard short-circuit at t = 4.0us (Vds jumps to 600V in 100ns):
+*      - Blanking cap C_blk = 120 pF absorbs diode Cj*dV/dt spike & trips at ~0.8-1.1 us
+*      - Native SRFLOP latches /FLT LOW and triggers 400 mA Soft Turn-Off (STO) ramp!
+* ============================================================================
+
+.param V_TH_DESAT=9.0
+.param I_CHG=500u
+.param C_BLK=120p
+.param R_DESAT=1k
+
+* --- Simulated SiC MOSFET Drain-Source Voltage Profile ---
+* 0 -> 1us: OFF (Vds=600V); 1 -> 4us: Normal ON (Vds=3.0V); 4 -> 4.1us: Short Circuit -> 600V
+V_vds v_drain 0 PWL(0 600 0.98u 600 1.02u 3.0 4.0u 3.0 4.1u 600 10u 600)
+
+* --- UCC21750-Q1 Internal 500 uA Charge Current & 200 ns LEB (active t >= 1.2us) ---
+I_chg 0 desat_pin PWL(0 0 1.19u 0 1.20u {I_CHG} 10u {I_CHG})
+V_leb leb_ctl 0 PWL(0 5 1.19u 5 1.21u 0 10u 0)
+S_disch desat_pin 0 leb_ctl 0 SW_DISCH
+
+* --- External DESAT Protection Network (Board 2) ---
+Cblk desat_pin 0 {C_BLK}
+Dz_clamp 0 desat_pin DZ10V
+Rdesat desat_pin d_anode {R_DESAT}
+D_hv1 d_anode d_mid STTH112_MOD
+D_hv2 d_mid v_drain STTH112_MOD
+
+* --- Sticky Fault Latch using LTspice Native SRFLOP (zero chatter!) ---
+* Comparator outputs 5V when V(desat_pin) >= 9.0V
+B_cmp cmp_hi 0 V=2.5*(1 + tanh((V(desat_pin) - {V_TH_DESAT})/0.05))
+V_rst rst_in 0 0
+A_lat cmp_hi rst_in 0 0 0 flt_q_bar latch_q 0 SRFLOP Vhigh=5 Vlow=0 Ref=2.5 Td=20n Trise=5n
+
+* Open-drain /FLT output (3.3V normal, 0V latched fault)
+V_vcc vcc_3v3 0 3.3
+R_flt_pu vcc_3v3 flt_n 10k
+S_flt flt_n 0 latch_q 0 SW_LATCH
+
+* --- 2x Parallel C3M0016120K Equivalent Gate Node (C_iss_eff = 12 nF) ---
+* Smoothly switches from Normal Gate Drive (+15V, 4 ohm) to 400 mA STO when latch_q goes HIGH
+V_pwm_en pwm_en 0 PWL(0 0 0.99u 0 1.01u 5 10u 5)
+C_gate_eq v_gate 0 12n IC=-4
+* Gate drive current (smooth tanh transitions for fast solver convergence)
+B_gate_drv 0 v_gate I=if(V(pwm_en) < 2.5, (-4 - V(v_gate))/2.0, if(V(latch_q) < 2.5, (15 - V(v_gate))/4.0, -0.40*0.5*(1 + tanh((V(v_gate)+3.8)/0.15))))
+
+.model STTH112_MOD D(Is=1e-9 N=1.7 Rs=0.35 Bv=1200 Ibv=10u Cjo=4p M=0.5 Vj=1.5 Tt=25n)
+.model DZ10V D(Is=1e-11 Rs=5 Bv=10.5 Ibv=1m)
+.model SW_DISCH SW(Ron=10 Roff=100Meg Vt=2.5 Vh=0.2)
+.model SW_LATCH SW(Ron=5 Roff=100Meg Vt=2.5 Vh=0.3)
+
+.tran 0 8u 0 5n uic
+.options reltol=1e-3
+
+.meas TRAN V_desat_norm_3u FIND V(desat_pin) AT=3.0u
+.meas TRAN V_gate_norm_3u FIND V(v_gate) AT=3.0u
+.meas TRAN t_desat_trip WHEN V(desat_pin)=9.0 RISE=1
+.meas TRAN t_sc_detect PARAM t_desat_trip - 4.0u
+.meas TRAN V_flt_latched FIND V(flt_n) AT=6.5u
+.meas TRAN t_sto_gate_2V WHEN V(v_gate)=2.0 FALL=1 TD=4.0u
+.meas TRAN t_sto_ramp PARAM t_sto_gate_2V - t_desat_trip
+.meas TRAN V_gate_final FIND V(v_gate) AT=7.5u
+.end

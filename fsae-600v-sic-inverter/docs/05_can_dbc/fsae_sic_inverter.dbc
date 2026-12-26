@@ -1,0 +1,72 @@
+VERSION ""
+
+NS_ :
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: VCU INV_SIC
+
+BO_ 513 VCU_CMD: 8 VCU
+ SG_ VCU_TorqueCmd_Nm : 0|16@1- (0.1,0) [-150|150] "Nm" INV_SIC
+ SG_ VCU_SpeedLimit_RPM : 16|16@1+ (1,0) [0|8000] "RPM" INV_SIC
+ SG_ VCU_EnableReq : 32|1@1+ (1,0) [0|1] "" INV_SIC
+ SG_ VCU_FaultClearReq : 33|1@1+ (1,0) [0|1] "" INV_SIC
+ SG_ VCU_DirectionRev : 34|1@1+ (1,0) [0|1] "" INV_SIC
+ SG_ VCU_RollingCounter : 40|4@1+ (1,0) [0|15] "" INV_SIC
+ SG_ VCU_XorChecksum : 56|8@1+ (1,0) [0|255] "" INV_SIC
+
+BO_ 528 INV_STATUS_1: 8 INV_SIC
+ SG_ INV_State : 0|8@1+ (1,0) [0|5] "" VCU
+ SG_ INV_FaultFlags_Byte0 : 8|8@1+ (1,0) [0|255] "" VCU
+ SG_ INV_VdcBus_V : 16|16@1+ (0.1,0) [0|700] "V" VCU
+ SG_ INV_TorqueEst_Nm : 32|16@1- (0.1,0) [-150|150] "Nm" VCU
+ SG_ INV_Speed_RPM : 48|16@1- (1,0) [-8000|8000] "RPM" VCU
+
+BO_ 529 INV_STATUS_2: 8 INV_SIC
+ SG_ INV_Id_A : 0|16@1- (0.1,0) [-500|500] "A" VCU
+ SG_ INV_Iq_A : 16|16@1- (0.1,0) [-500|500] "A" VCU
+ SG_ INV_Irms_A : 32|16@1+ (0.1,0) [0|500] "Arms" VCU
+ SG_ INV_ModIndex_Pct : 48|8@1+ (1,0) [0|100] "%" VCU
+
+BO_ 530 INV_TEMPS_FAULT: 8 INV_SIC
+ SG_ INV_TempSiC_C : 0|8@1- (1,0) [-40|150] "degC" VCU
+ SG_ INV_TempMotor_C : 8|8@1- (1,0) [-40|150] "degC" VCU
+ SG_ INV_TempBoard_C : 16|8@1- (1,0) [-40|125] "degC" VCU
+ SG_ INV_V12GLV_V : 24|8@1+ (0.1,0) [0|25.5] "V" VCU
+ SG_ INV_FaultFlags_Hi16 : 32|16@1+ (1,0) [0|65535] "" VCU
+ SG_ INV_DerateFactor_Pct : 48|8@1+ (1,0) [0|100] "%" VCU
+
+CM_ BO_ 513 "VCU Command to 600V SiC Inverter (0x201, 100 Hz, 200 ms timeout, XOR+0xA5 E2E checksum)";
+CM_ BO_ 528 "Inverter Fast Status 1 (0x210, 100 Hz): State, Vdc, Torque, Speed";
+CM_ BO_ 529 "Inverter Fast Status 2 (0x211, 50 Hz): d/q Currents, RMS Current, Modulation Index";
+CM_ BO_ 530 "Inverter Thermal & Diagnostics (0x212, 10 Hz): SiC/Motor/Board Temps, 12V GLV, Derate";
+
+VAL_ 528 INV_State 0 "INIT" 1 "OFFSET_CAL" 2 "STANDBY" 3 "READY" 4 "RUN" 5 "FAULT" ;

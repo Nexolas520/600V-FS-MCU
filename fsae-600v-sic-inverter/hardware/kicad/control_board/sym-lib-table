@@ -1,0 +1,4 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "FSAE_Lib")(type "KiCad")(uri "${KIPRJMOD}/../libs/symbols/FSAE_Lib.kicad_sym")(options "")(descr "FSAE 600V SiC Inverter Shared Symbols"))
+)

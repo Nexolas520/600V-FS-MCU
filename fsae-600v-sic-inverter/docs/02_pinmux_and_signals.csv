@@ -1,0 +1,65 @@
+Pin_64PM,MCU_Terminal_Name,Domain,Signal_Name,Direction,Mux_Pos,Peripheral_Function,Secondary_or_CMPSS_Function,Pull_Hardware,LAUNCHXL_F280049C_Pin,Subsystem,Design_Notes
+1,GPIO29,Digital_IO,UART_TX,O,1,SCIA_TX,None,None,XDS110_VCP (S6=0; J5-44 if S6=1),Debug_Comms,Telemetry UART TX (matches LaunchPad XDS110 VCP default)
+2,GPIO28,Digital_IO,UART_RX,I,1,SCIA_RX,None,10k_PU_Opt,XDS110_VCP (S6=0; J5-43 if S6=1),Debug_Comms,Telemetry UART RX (matches LaunchPad XDS110 VCP default)
+3,XRSn,System,MCU_XRSn,I/OD,Dedicated,Reset_In_WDT_Out,None,4.7k_PU_47nF_GND,J2-16 / J6-56,System_Reset,Driven by TPS3851-Q1 WDT open-drain & cJTAG header (max 100nF per SPRS945H)
+4,VDD,Power_1V2,+1V2_VDD,PWR,Dedicated,Core_1.2V_Supply,None,4.7uF+0.1uF_to_VSS,Internal,Power_MCU,Internal VREG 1.2V core rail (total >=20uF across pins 4/27/44/59)
+5,VSS,Ground,GND_DIG,GND,Dedicated,Digital_Ground,None,Direct_Plane,GND,Power_MCU,Digital ground plane
+6,A6/PGA5_OF,Analog_In,TEMP_MOTOR,I,Analog,ADCINA6 (SOC1),CMP5_HP0 (Opt HW OTP),RC_Filter_1k_100nF,J7-63,Temp_Sense,Universal motor temp front-end (NTC default; R-configurable for PT1000/KTY84)
+7,B2/C6/PGA3_OF,Analog_In,I_PHASE_V,I,Analog,ADCINB2 (SOC0),CMP3_HP0 / CMP3_LP0 (+-OCP),RC_AA_100R_1nF,J3-27,Current_Sense,Phase V LEM HO 200-S-0100 scaled 0-3.0V (1.5V=0A); simultaneous SOC0 + HW OCP
+8,B3/VDAC,Analog_AIO,RES_FLT_n,I,AIO242,Digital_In_AIO242,None,10k_PU_to_3V3,J1-6,Position_Resolver,Wired-OR active-low AD2S1210 DOS/LOT fault (100pF internal cap benign for slow status)
+9,A2/B6/PGA1_OF,Analog_In,I_PHASE_U,I,Analog,ADCINA2 (SOC0),CMP1_HP0 / CMP1_LP0 (+-OCP),RC_AA_100R_1nF,J7-64 (ADCINB6),Current_Sense,Phase U LEM HO 200-S-0100 scaled 0-3.0V (1.5V=0A); simultaneous SOC0 + HW OCP
+10,PGA1/3/5_GND,Analog_GND,GND_ANA,GND,Dedicated,PGA_Ground,None,Direct_to_VSSA,J1-2,Power_Analog,Tie directly to VSSA per SPRS945H Table 5-10
+11,C4/PGA5_IN,Analog_In,TEMP_BOARD_AMB,I,Analog,ADCINC4 (SOC1),None,RC_Filter_1k_100nF,J1-8,Temp_Sense,Control/driver board ambient NTC thermistor
+12,C0/PGA1_IN,Analog_AIO,GD_RDY_ALL,I,AIO237,Digital_In_AIO237,None,10k_PU_to_3V3,J3-28,Gate_Driver_Status,ANDed Power-Good (RDY) of all 6x UCC21750-Q1 drivers via J_CTRL_GD
+13,C2/PGA3_IN,Analog_AIO,SDC_SENSE_n,I,AIO244,Digital_In_AIO244,None,10k_PU_to_3V3,J3-25,Safety_Interlock,Opto-isolated 12V SDC/HVIL loop status readback (LOW=SDC closed/OK; HIGH=Open)
+14,A1/DACB_OUT,Analog_Out,DAC_DBG_B,O,DAC_B,DACB_OUT,Spare_ADCINA1,Test_Point_TP2,J3-30,Debug_Analog,12-bit buffered DAC-B for real-time oscilloscope FOC tuning (Iq / theta_e)
+15,A0/B15/C15/DACA_OUT,Analog_Out,DAC_DBG_A,O,DAC_A,DACA_OUT,Spare_ADCINA0,Test_Point_TP1,J7-70,Debug_Analog,12-bit buffered DAC-A for real-time oscilloscope FOC tuning (Id / speed)
+16,VREFHIA/B/C,Analog_Ref,+3V0_VREFHI,I,Dedicated,ADC_High_Ref_3.000V,External_REF3430-Q1,2.2uF_X7R_to_Pin17,J15 (External Ref),Power_Analog,Ganged VREFHI on 64-PM; driven by REF3430-Q1 (3.000V); configure External Ref mode
+17,VREFLOA/B/C,Analog_Ref,GND_ANA,I,Dedicated,ADC_Low_Ref,None,Direct_to_VSSA,GND,Power_Analog,Ganged VREFLO tied to VSSA right next to Pin 16 cap
+18,C1/PGA2_IN,Analog_In,I_PHASE_W,I,Analog,ADCINC1 (SOC0),CMP2_HP1 / CMP2_LP1 (+-OCP),RC_AA_100R_1nF,J7-66,Current_Sense,Phase W LEM HO 200-S-0100 scaled 0-3.0V (1.5V=0A); simultaneous SOC0 + HW OCP
+19,C3/PGA4_IN,Analog_AIO,LEM_OCD_STAT_n,I,AIO245,Digital_In_AIO245,None,10k_PU_to_3V3,J7-67,Safety_Interlock,Wired-OR active-low OCD of 3x LEM HO 200-S-0100 (also latched in HW Safety Latch)
+20,PGA2/4/6_GND,Analog_GND,GND_ANA,GND,Dedicated,PGA_Ground,None,Direct_to_VSSA,J5-42,Power_Analog,Tie directly to VSSA per SPRS945H Table 5-10
+21,VSSA,Analog_GND,GND_ANA,GND,Dedicated,Analog_Ground,None,Star_Tie_to_VSS,GND,Power_Analog,Single-point star connection to GND_DIG under MCU
+22,VDDA,Power_3V3A,+3V3_VDDA,PWR,Dedicated,Analog_3.3V_Supply,None,FB+2.2uF+0.1uF_VSSA,3.3V_Filtered,Power_Analog,Ferrite-bead isolated 3.3V analog rail
+23,A4/B8/PGA2_OF,Analog_In,V12_GLV_SENSE,I,Analog,ADCINA4 (SOC2),None,Div_10to1_100nF,J5-46,Power_Monitor,12V automotive GLV supply monitor (0-30V -> 0-3.0V)
+24,B4/C8/PGA4_OF,Analog_In,VDC_BUS_SENSE,I,Analog,ADCINB4 (SOC1),CMP4_HP0 (HW_OVP),RC_AA_100R_4.7nF,J5-45,HV_Voltage_Sense,Isolated 0-650V HV DC-link from AMC1311-Q1 + OPA365 (0-3.0V); CMPSS4 HW OVP trip
+25,A10/B1/C10/PGA7_OF,Analog_In,LEM_VREF_MON,I,Analog,ADCINB1 (SOC2),None,RC_Filter_1k_100nF,J3-26,Current_Sense,Scaled LEM 2.5V Vref monitor (1.50V nom) for ratiometric zero-offset compensation
+26,VSS,Ground,GND_DIG,GND,Dedicated,Digital_Ground,None,Direct_Plane,GND,Power_MCU,Digital ground plane
+27,VDD,Power_1V2,+1V2_VDD,PWR,Dedicated,Core_1.2V_Supply,None,4.7uF+0.1uF_to_VSS,Internal,Power_MCU,Internal VREG 1.2V core rail
+28,VDDIO,Power_3V3,+3V3_VDDIO,PWR,Dedicated,Digital_IO_3.3V,None,0.1uF_to_VSS,3.3V,Power_MCU,3.3V digital I/O rail
+29,GPIO13,Digital_IO,POS_I_HALL_W,I,5,EQEP1_INDEX (Emrax),InputXBAR3_eCAP3 (QS Hall W),10k_PU_5V_Schmitt,J1-3,Position_Dual,Dual-mode: AD2S1210 NM index (Emrax) OR Hall W (QS Motor) via 0R/mux
+30,GPIO12,Digital_IO,SAFE_LATCH_RST,O,0,GPIO_Out,None,10k_PD_to_GND,J6-71,Safety_Interlock,Active-high >2us pulse clears HW Safety Latch & UCC21750 RST/EN after fault ack
+31,GPIO11,Digital_IO,DRV_EN_CMD,O,0,GPIO_Out,None,10k_PD_to_GND,J4-39,Safety_Interlock,MCU gate-drive enable request into HW Safety Latch AND gate (safe-off at reset)
+32,GPIO33,Digital_IO,CAN_RX,I,10,CANA_RX,None,Direct_ISO1042_RXD,J14_CAN (S9=0) / J6-73,CAN_Comms,Isolated Classic CAN 2.0B RX (TI ISO1042-Q1); matches LaunchPad J14 CAN
+33,GPIO16,Digital_IO,SPI_MOSI,O,1,SPIA_SIMO,None,33R_Series,J2-15,SPI_Bus,Shared SPI-A MOSI to AD2S1210 SDI & SPI FRAM SI (matches LaunchPad J2-15)
+34,GPIO17,Digital_IO,SPI_MISO,I,1,SPIA_SOMI,None,None,J2-14,SPI_Bus,Shared SPI-A MISO from AD2S1210 SDO & SPI FRAM SO (matches LaunchPad J2-14)
+35,GPIO24,Digital_IO,CS_FRAM_n,O,0,GPIO_Out,BOOT_MODE_PIN1,10k_PU_to_3V3,J6-75,SPI_FRAM_Boot,Active-low SPI FRAM CS; 10k PU guarantees Flash Boot (GPIO24=1) & FRAM idle at reset
+36,TCK,Debug,JTAG_TCK,I,Dedicated,cJTAG_TCK,None,Internal_PU,XDS110_cJTAG,Debug_JTAG,2-pin IEEE 1149.7 cJTAG clock (Tag-Connect TC2050 / TI 14-pin cJTAG)
+37,GPIO37/TDO,Digital_IO,RES_SAMPLE_n,O,0,GPIO_Out,Freed_by_2pin_cJTAG,10k_PU_to_3V3,J1-9 (S3/S4),Position_Resolver,Active-low /SAMPLE strobe to AD2S1210; 10k PU avoids floating TDO per SPRS945H
+38,TMS,Debug,JTAG_TMS,I/O,Dedicated,cJTAG_TMS,None,2.2k_PU_to_VDDIO,XDS110_cJTAG,Debug_JTAG,2-pin cJTAG TMS; mandatory external 2.2k PU to VDDIO (no TRSTn on F28004x)
+39,GPIO35/TDI,Digital_IO,CS_RES_n,O,0,GPIO_Out,Freed_by_2pin_cJTAG,10k_PU_to_3V3,J1-10 (S3/S4),Position_Resolver,Active-low /CS (/WR) to AD2S1210 (A0=A1=3.3V Config Mode); 10k PU avoids floating TDI
+40,GPIO32,Digital_IO,CAN_TX,O,10,CANA_TX,BOOT_MODE_PIN0,10k_PU_to_3V3,J14_CAN (S9=0) / J8-51,CAN_Comms,Isolated CAN 2.0B TX (ISO1042-Q1); 10k PU ensures Flash Boot (GPIO32=1) & CAN recessive idle
+41,GPIO18_X2,Clock,XTAL_X2,I/O,ALT,Crystal_20MHz_X2,DO_NOT_USE_AS_GPIO,18pF_Load_Cap,Onboard_20MHz_XTAL,Clock_System,20.000 MHz automotive quartz crystal (<=30ppm for CAN 2.0B); GPIO18 unavailable with XTAL
+42,X1,Clock,XTAL_X1,I/O,Dedicated,Crystal_20MHz_X1,GPIO19_Unsupported,18pF_Load_Cap,Onboard_20MHz_XTAL,Clock_System,20.000 MHz automotive quartz crystal -> PLL x5 = 100 MHz SYSCLK
+43,VDDIO,Power_3V3,+3V3_VDDIO,PWR,Dedicated,Digital_IO_3.3V,None,0.1uF_to_VSS,3.3V,Power_MCU,3.3V digital I/O rail
+44,VDD,Power_1V2,+1V2_VDD,PWR,Dedicated,Core_1.2V_Supply,None,4.7uF+0.1uF_to_VSS,Internal,Power_MCU,Internal VREG 1.2V core rail
+45,VSS,Ground,GND_DIG,GND,Dedicated,Digital_Ground,None,Direct_Plane,GND,Power_MCU,Digital ground plane
+46,VREGENZ,System,VREGENZ_L,I,Dedicated,Internal_VREG_Enable,Active_Low,Direct_to_VSS,Internal,Power_MCU,Tied directly to VSS to enable internal 1.2V LDO VREG (DCDCEN=0)
+47,GPIO8,Digital_IO,GD_TEMP_APWM,I,0,InputXBAR4_eCAP4,None,10k_PD_Opt,J4-38,Temp_Sense,Isolated SiC heatsink NTC duty-cycle PWM from UCC21750-Q1 APWM via J_CTRL_GD
+48,GPIO4,Digital_IO,PWM_WH,O,1,EPWM3_A,None,10k_PD+SN74HCS_Buf,J4-36,PWM_PowerStage,Phase W High-Side PWM (gated by HW Safety Latch buffer to block power-up glitch)
+49,GPIO3,Digital_IO,PWM_VL,O,1,EPWM2_B,None,10k_PD+SN74HCS_Buf,J8-75,PWM_PowerStage,Phase V Low-Side PWM (gated by HW Safety Latch buffer to block power-up glitch)
+50,GPIO2,Digital_IO,PWM_VH,O,1,EPWM2_A,None,10k_PD+SN74HCS_Buf,J8-76,PWM_PowerStage,Phase V High-Side PWM (gated by HW Safety Latch buffer to block power-up glitch)
+51,GPIO1,Digital_IO,PWM_UL,O,1,EPWM1_B,None,10k_PD+SN74HCS_Buf,J8-79,PWM_PowerStage,Phase U Low-Side PWM (gated by HW Safety Latch buffer to block power-up glitch)
+52,GPIO0,Digital_IO,PWM_UH,O,1,EPWM1_A,None,10k_PD+SN74HCS_Buf,J8-80,PWM_PowerStage,Phase U High-Side PWM (gated by HW Safety Latch buffer to block power-up glitch)
+53,VDDIO_SW,Power_3V3,+3V3_VDDIO,PWR,Dedicated,DCDC_Supply_Unused,None,Tie_to_VDDIO,Internal,Power_MCU,Must tie to VDDIO even with DCDCEN=0 per SPRS945H Table 5-10
+54,GPIO23_VSW,Digital_IO,DISCH_CMD,O,0,GPIO_Out,Clear_GPAAMSEL_23,10k_PD_to_GND,J2-12 (LED4),HV_Discharge,Optional/DNI active HV discharge command (slow signal; 100pF internal cap benign)
+55,VSS_SW,Ground,GND_DIG,GND,Dedicated,DCDC_GND_Unused,None,Tie_to_VSS,Internal,Power_MCU,Must tie to VSS per SPRS945H Table 5-10
+56,GPIO22_VFBSW,Digital_IO,WDT_WDI,O,0,GPIO_Out,Clear_GPAAMSEL_22,10k_PD_to_GND,J5-47,Safety_Interlock,Window watchdog kick pulse (100-500 Hz) to TI TPS3851-Q1 WDI pin
+57,GPIO7,Digital_IO,POS_B_HALL_V,I,5,EQEP1_B (Emrax),InputXBAR2_eCAP2 (QS Hall V),10k_PU_5V_Schmitt,J8-77,Position_Dual,Dual-mode: AD2S1210 B (Emrax) OR Hall V (QS Motor) via 0R/mux
+58,VSS,Ground,GND_DIG,GND,Dedicated,Digital_Ground,None,Direct_Plane,GND,Power_MCU,Digital ground plane
+59,VDD,Power_1V2,+1V2_VDD,PWR,Dedicated,Core_1.2V_Supply,None,10uF+0.1uF_to_VSS,Internal,Power_MCU,Internal VREG 1.2V core rail (total VDD capacitance >=24uF)
+60,VDDIO,Power_3V3,+3V3_VDDIO,PWR,Dedicated,Digital_IO_3.3V,None,0.1uF_to_VSS,3.3V,Power_MCU,3.3V digital I/O rail
+61,GPIO5,Digital_IO,PWM_WL,O,1,EPWM3_B,None,10k_PD+SN74HCS_Buf,J4-35,PWM_PowerStage,Phase W Low-Side PWM (gated by HW Safety Latch buffer to block power-up glitch)
+62,GPIO9,Digital_IO,SPI_CLK,O,7,SPIA_CLK,None,33R_Series,J4-37,SPI_Bus,ONLY free SPIA_CLK on 64-PM with external XTAL (GPIO18 is X2); shared AD2S1210 + FRAM
+63,GPIO10,Digital_IO,TZ_HW_FLT_n,I,0,InputXBAR1_TZ1,OneShot_ePWM_Trip,10k_PU_to_3V3,J4-40,Safety_Interlock,Active-low latched HW fault (DESAT | LEM_OCD | SDC_OPEN | WDT) -> <50ns ePWM TZ1
+64,GPIO6,Digital_IO,POS_A_HALL_U,I,5,EQEP1_A (Emrax),InputXBAR1_eCAP1 (QS Hall U),10k_PU_5V_Schmitt,J8-78,Position_Dual,Dual-mode: AD2S1210 A (Emrax) OR Hall U (QS Motor) via 0R/mux
